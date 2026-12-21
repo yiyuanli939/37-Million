@@ -3,8 +3,9 @@ eul_wid: hto-aa
 title_zh: 印度地理残篇
 author_zh: 史家帕特罗克勒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

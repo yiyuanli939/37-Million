@@ -3,8 +3,9 @@ eul_wid: hyy-aa
 title_zh: 论克诺波斯王的被推翻
 author_zh: 厄律特赖的希庇亚斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

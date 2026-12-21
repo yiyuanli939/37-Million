@@ -3,8 +3,9 @@ eul_wid: mrg-aa
 title_zh: 论忒萨洛尼卡城
 author_zh: 卢基乌斯·利基尼乌斯·卢库卢斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

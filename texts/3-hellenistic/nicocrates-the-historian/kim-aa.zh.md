@@ -3,8 +3,9 @@ eul_wid: kim-aa
 title_zh: 论赫利孔赛会
 author_zh: 史家尼科克拉特斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -14,4 +15,4 @@ translator: Claude (AI)
 〔罗得岛的阿波罗尼奥斯古注，第1卷第831行：〕尼科克拉特斯说，〔爱琴海得名〕源于埃勾斯，他从卫城上纵身投入海中。
 
 ### @3
-〔拜占庭的斯特凡诺斯，“玻俄提亚”条：〕尼科克拉特斯说，他（即波奥托斯）是波塞冬和阿尔涅的儿子。
+〔拜占庭的斯特凡诺斯，“波奥提亚”条：〕尼科克拉特斯说，他（即波奥托斯）是波塞冬和阿尔涅的儿子。

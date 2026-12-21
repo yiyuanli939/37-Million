@@ -3,8 +3,9 @@ eul_wid: lpo-aa
 title_zh: 论阿卡迪亚的选美
 author_zh: 尼西亚的尼基阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

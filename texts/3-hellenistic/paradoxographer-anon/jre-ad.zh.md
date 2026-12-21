@@ -3,8 +3,9 @@ eul_wid: jre-ad
 title_zh: 论变形
 author_zh: 佚名奇闻作家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

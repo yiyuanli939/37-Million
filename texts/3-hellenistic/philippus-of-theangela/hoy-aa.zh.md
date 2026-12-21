@@ -3,8 +3,9 @@ eul_wid: hoy-aa
 title_zh: 论卡里亚人与勒勒格斯人
 author_zh: 泰安格拉的菲利波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: jre-ag
 title_zh: 论朋友
 author_zh: 无名奇事作家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

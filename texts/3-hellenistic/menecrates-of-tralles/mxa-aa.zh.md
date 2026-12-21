@@ -3,8 +3,9 @@ eul_wid: mxa-aa
 title_zh: 论尼西亚的建城
 author_zh: 特拉勒斯的墨涅克拉特斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

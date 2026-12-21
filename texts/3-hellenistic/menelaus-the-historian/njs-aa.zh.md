@@ -3,8 +3,9 @@ eul_wid: njs-aa
 title_zh: 意大利传说残篇
 author_zh: 史家墨涅拉奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

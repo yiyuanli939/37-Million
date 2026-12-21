@@ -3,8 +3,9 @@ eul_wid: mzi-aa
 title_zh: 论埃及众神
 author_zh: 帕罗帕米萨德的赫尔迈奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

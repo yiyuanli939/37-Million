@@ -3,8 +3,9 @@ eul_wid: jre-aa
 title_zh: 哪些家族因女人而覆灭
 author_zh: 佚名奇闻作家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
