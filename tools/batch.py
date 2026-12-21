@@ -136,7 +136,7 @@ def cmd_names(a):
         for sf in d.glob("*.zh.md"):
             t = sf.read_text(encoding="utf-8")
             for old, new in sorted(replace.items(), key=lambda x: -len(x[0])):
-                if old not in new:
+                if len(old) >= 2 and old not in new:
                     t = t.replace(old, new)
             sf.write_text(t, encoding="utf-8")
     write_names(rows)
