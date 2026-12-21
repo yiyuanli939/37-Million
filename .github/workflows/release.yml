@@ -34,7 +34,7 @@ jobs:
           set -euo pipefail
           short=$(git rev-parse --short HEAD)
           commit7=$(grep commit= source.lock | cut -c8-14)
-          grep -v '^\s*#' releases.txt | while read -r vol kind; do
+          { grep -v '^\s*#' releases.txt || true; } | while read -r vol kind; do
             [ -z "$vol" ] && continue
             if [ "$kind" = "sample" ]; then
               tag="sample-$vol-$short"; flags="--allow-partial --skip-untranslated"; pre="--prerelease"
