@@ -3,8 +3,9 @@ eul_wid: cai-aa
 title_zh: 论苏格拉底与欲望残篇
 author_zh: 塞林布里亚的赫罗狄科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 keep_greek: yes
 ---
 
@@ -30,7 +31,7 @@ in Aristarcheos ?
 “动身吧，让附体的缪斯充满你的心灵，
 凭她你将俘获他，把她送进他渴望倾听的耳中；
 因为这是双方友爱的开端，凭此你将留住他，
-向他的听觉献上你心灵揭开面纱时的见面礼。”
+向他的听觉献上袒露你心灵的见面礼。”
 “亲爱的苏格拉底，你为何流泪？是那栖居胸中、
 如霹雳般的渴念在搅动你吗？它从那不可战胜的
 少年的眼中迸裂而出。我已答应为你把他驯服……”
