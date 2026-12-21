@@ -3,8 +3,9 @@ eul_wid: egu-aa
 title_zh: 论僭政残篇
 author_zh: 特拉绪布卢斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

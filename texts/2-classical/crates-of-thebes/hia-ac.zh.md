@@ -3,8 +3,9 @@ eul_wid: hia-ac
 title_zh: 铭体诗
 author_zh: 忒拜的克拉忒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -17,7 +18,7 @@ translator: Claude (AI)
 克拉特斯
 爱欲，饥饿可以止息它；如若不能，还有时间；
 倘若连这些也扑不灭那火焰，
-那么留给你的疗法，就悬着吧——一根绳套。
+那么剩下给你的疗法，就让它悬起来吧——一根绳套。
 
 ### @3
 哲学家克拉特斯
