@@ -29,6 +29,23 @@ NOT_TRANSLATED = {
     "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
 }
 
+# 单元内部分从略时，希腊文同样略去：{(eul_wid, 单元序号): (起始字串, 结束字串；None 表示到单元末)}
+GREEK_CUTS = {
+    ("imk-aa", 66): ("θηλυτέροις δ’ εὖτ’", None),
+    ("imk-aa", 124): ("Ἑρμείας δ’ ἢν τοῖσιν", "κύπριδι κεῖνοι."),
+    ("imk-aa", 166): ("τὴν δ’ ἰδίην ἀκμὴν", "ἀγαπήσει,"),
+    ("leu-ab", 10): ("διαβαλλομένους 〈πρὸσ〉", "ὡς φιλόπαιδας."),
+}
+
+
+def cut_greek(wid, seq, text):
+    cut = GREEK_CUTS.get((wid, seq))
+    if not cut:
+        return text
+    i = text.index(cut[0])
+    j = len(text) if cut[1] is None else text.index(cut[1], i) + len(cut[1])
+    return text[:i] + "〔原文从略〕" + text[j:]
+
 
 def not_translated_note(wid, lo, hi, why):
     return f"〔本段未翻译、未收入：{wid} @{lo}–{hi}（{why}）。原文与译文均从缺。〕"
@@ -193,7 +210,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-                grc += segments(u.text, verse)
+                grc += segments(cut_greek(wid, u.seq, u.text), verse)
             text = "\n".join(body).strip()
             omitted = text in (OMITTED, OMITTED_PROSE)
             if omitted:  # 从略的单元原文与译文都不排
@@ -205,7 +222,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted else "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted else "\n".join(cut_greek(wid, u.seq, u.text) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
@@ -217,7 +234,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "title_zh": tz, "author_grc": r["author_grc"], "title_grc": r["work_grc"],
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
-              "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]}
+              "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]
+              + [f"@{u} 有部分字句涉及未成年人的性内容，原文与译文均从略" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
         works.append(wk)
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
