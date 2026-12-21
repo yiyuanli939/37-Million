@@ -1,5 +1,13 @@
 # 发布队列：每行一卷。"V0001" 正式发布；"V0001 sample" 排试样（预发布）；"V0001 rebuild <批次号>" 删除后按当前译文重排。
 # 改动本文件并推送即触发 .github/workflows/release.yml。已发布的正式卷会跳过。
+# V0139–V0153（放在前面，免得被队列里尚未就绪的卷挡住）
+V0140
+V0150
+V0151
+V0152
+V0153
+V0139 update n4
+V0141 update n4
 V0001
 V0002
 V0003
@@ -273,8 +281,6 @@ V0100 update n4
 V0101 update n4
 V0102 update n4
 V0104 update n4
-V0139 update n4
-V0141 update n4
 V0154 update n4
 V0169 update n4
 V0170 update n4
@@ -329,10 +335,3 @@ V0146
 V0147
 V0148
 V0149
-V0151
-V0152
-V0151 update n4
-V0152 update n4
-V0140
-V0150
-V0153
