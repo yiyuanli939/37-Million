@@ -48,6 +48,10 @@ jobs:
           : > failed.txt
           grep -v '^\s*#' releases.txt | while read -r vol kind rid; do
             [ -z "$vol" ] && continue
+            # 每卷放在子 shell 里：一卷出错（例如还没译完）只记下来，继续排后面的卷
+            set +e
+            (
+            set -e
             redo=""
             if [ "$kind" = "sample" ]; then
               tag="sample-$vol-$short"; flags="--allow-partial --skip-untranslated"; pre="--prerelease"
@@ -57,7 +61,7 @@ jobs:
             # "V0001 rebuild <批次号>"：已发布的卷按当前译文重排一次；发布说明里记下批次号，同一批次不重复重排
             if [ "$kind" = "rebuild" ] && [ -n "$rid" ]; then
               redo="重排批次 $rid。"
-              if gh release view "$tag" --json body -q .body 2>/dev/null | grep -F "$redo" >/dev/null; then echo "$tag 已按批次 $rid 重排，跳过"; continue; fi
+              if gh release view "$tag" --json body -q .body 2>/dev/null | grep -F "$redo" >/dev/null; then echo "$tag 已按批次 $rid 重排，跳过"; exit 0; fi
               gh release delete "$tag" --yes --cleanup-tag 2>/dev/null || true
             fi
             # "V0001 update <批次号>"：按当前译文另发新版（标签 v0001-<批次号>），旧版本保留
@@ -65,7 +69,7 @@ jobs:
               tag="v${vol#V}-$rid"; redo="修订版（$rid）：按当前统一译名修订；旧版本保留。"
             fi
             d=$(awk -v t="$tag" '$1==t{print $2; exit}' existing.tsv)
-            if [ "$d" = "false" ] && [ -z "$redo" -o "$kind" = "update" ]; then echo "$tag 已发布，跳过"; continue; fi
+            if [ "$d" = "false" ] && [ -z "$redo" -o "$kind" = "update" ]; then echo "$tag 已发布，跳过"; exit 0; fi
             if [ "$d" = "true" ]; then echo "$tag 只留下草稿（上次发布中断），删除后重发"; gh release delete "$tag" --yes --cleanup-tag || true; fi
             # GITHUB_TOKEN 每小时只有 1000 次请求，多个分支共用；余量不足就等重置
             while read -r left reset < <(gh api rate_limit -q '.resources.core | "\(.remaining) \(.reset)"'); [ "${left:-999}" -lt 60 ]; do
@@ -85,12 +89,16 @@ jobs:
             if [ -n "$omitted" ]; then notes="$notes"$'\n\n'"$omitted"; fi
             [ "$kind" = "update" ] && title="$title（修订版）"
             if ! gh release create "$tag" out/$vol.pdf out/$vol.jsonl --target "$GITHUB_SHA" --title "$vol $title" --notes "$notes" $pre; then
-              echo "$tag 发布失败" | tee -a failed.txt; continue
+              echo "$tag 发布失败"; exit 1
             fi
             python3 -c "
           import json,sys
           r=json.load(open('releases.json')); r.append({'tagName':sys.argv[1],'isPrerelease':sys.argv[2]!=''})
           json.dump(r,open('releases.json','w'))" "$tag" "$pre"
             if [ -n "${HF_TOKEN:-}" ]; then TAG="$tag" python3 tools/sync_hf.py out releases.json; else echo "没有 HUGGINGFACE_TOKEN，跳过同步"; fi
+            ) </dev/null
+            rc=$?
+            set -e
+            if [ $rc -ne 0 ]; then echo "$vol ${kind:-} ${rid:-} 失败" | tee -a failed.txt; fi
           done
           if [ -s failed.txt ]; then cat failed.txt; exit 1; fi
