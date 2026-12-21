@@ -3,8 +3,9 @@ eul_wid: hps-ae
 title_zh: 《神附身的女子》他处所存残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-12

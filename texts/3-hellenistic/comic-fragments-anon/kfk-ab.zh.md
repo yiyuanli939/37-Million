@@ -3,8 +3,9 @@ eul_wid: kfk-ab
 title_zh: 存疑佚名作品
 author_zh: 佚名喜剧残篇（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

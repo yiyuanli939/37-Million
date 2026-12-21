@@ -3,8 +3,9 @@ eul_wid: ksm-ab
 title_zh: 喜剧宴饮残篇
 author_zh: 阿吕泽亚的阿里斯托墨涅斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

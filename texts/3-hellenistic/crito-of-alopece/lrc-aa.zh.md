@@ -3,8 +3,9 @@ eul_wid: lrc-aa
 title_zh: 提洛讽刺残篇
 author_zh: 喜剧诗人克里同
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

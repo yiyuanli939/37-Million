@@ -3,8 +3,9 @@ eul_wid: ksc-aa
 title_zh: 塞琉古与饮酒残篇
 author_zh: 喜剧诗人埃庇尼科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-5

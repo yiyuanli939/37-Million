@@ -3,8 +3,9 @@ eul_wid: hps-au
 title_zh: 剧名不详的剧作
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6
@@ -27,7 +28,7 @@ translator: Claude (AI)
 孩子，摩斯基翁……
 战神山议事会成员……
 ……
-还有，你的朋友……
+……因为〔我〕仍〔把〕你〔当作〕朋友……
 凯瑞阿斯：
 
 ### @16-20
@@ -76,8 +77,7 @@ translator: Claude (AI)
 拉刻斯：我说是，凯瑞阿斯。
 因为……并不……
 ……
-
-> @46：此处缺五或六行。
+〔此处缺五或六行〕
 
 ### @47-52
 ……曾是……

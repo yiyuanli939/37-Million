@@ -3,8 +3,9 @@ eul_wid: jns-aa
 title_zh: 技艺与财富残篇
 author_zh: 喜剧诗人希帕科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -13,7 +14,7 @@ translator: Claude (AI)
 > 格律普斯：鹰首狮身的神兽。
 
 ### @5-6
-几件波斯货。
+全是波斯那一路的货色。
 乙：见鬼去吧，你这欠鞭子的！
 
 ### @7
@@ -24,7 +25,7 @@ translator: Claude (AI)
 
 ### @10-11
 甲：这个拉布罗尼俄斯是只鸟吗？
-乙：赫拉克勒斯啊，是酒杯，值两百个金币的。
+乙：赫拉克勒斯啊，是酒杯，有两百个金币那么重。
 
 ### @12
 甲：啊，最亲爱的，好一只名扬四方的拉布罗尼俄斯！

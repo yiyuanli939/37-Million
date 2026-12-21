@@ -3,14 +3,15 @@ eul_wid: lpe-ac
 title_zh: 一部喜剧的残篇
 author_zh: 叙拉古的菲勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-11
 在香膏铺旁边，我听见
-有些人说什么“铜人
-像个贼似的转来转去”。
+有些人说什么“有个贼叫
+‘铜人’，正转来转去”。
 我不明白他们说的
 是怎么回事，看见阿里斯托墨得斯打那儿经过，
 就在那儿问他。他立刻朝我扑过来，

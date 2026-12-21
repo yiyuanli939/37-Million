@@ -3,12 +3,13 @@ eul_wid: hps-ai
 title_zh: 《西库昂人》他处所存残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
-他为情人出价买下一个婢女，却没有交给这情人使唤，
+他为情人〔？〕出价买下一个婢女，却没有交给这情人使唤，
 而是另外抚养，照着对自由女子
 合宜的方式。
 
@@ -28,7 +29,7 @@ translator: Claude (AI)
 
 ### @11-12
 相貌丑陋，内里的心思
-也可鄙。
+也可悲。
 
 ### @13-15
 选择与自己相类的人，多半能使

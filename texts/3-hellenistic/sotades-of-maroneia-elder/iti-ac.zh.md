@@ -3,8 +3,9 @@ eul_wid: iti-ac
 title_zh: 论学习与受苦
 author_zh: 老索塔得斯（马罗涅亚）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3

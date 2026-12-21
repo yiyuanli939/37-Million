@@ -3,8 +3,9 @@ eul_wid: hps-ak
 title_zh: 《谄媚者》他处所存残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -13,8 +14,8 @@ translator: Claude (AI)
 让我们向奥林波斯的男神和女神祈祷，
 向所有男神、所有女神——（趁这工夫把舌头拿上）——
 祈求赐给大家
-平安、健康、许多好处，并让大家享用现有的
-和眼下的福分。我们就这样祈祷吧。
+平安、健康、许多好处，并让大家得享眼下
+现有的福分。我们就这样祈祷吧。
 > 献祭时牺牲的舌头另行奉献。
 
 ### @5-12

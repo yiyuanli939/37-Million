@@ -3,15 +3,16 @@ eul_wid: kfk-ad
 title_zh: 佚名旧喜剧
 author_zh: 佚名喜剧残篇（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
 主人
 
 ### @2
-黑翼的冥王们的——这可不吉利；改成“红翼的”吧。
+黑翼者的冥王——这可不吉利；改成“红翼的”吧。
 > 似是戏拟悲剧词句。冥王名普路同。
 
 ### @3

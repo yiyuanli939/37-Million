@@ -3,16 +3,17 @@ eul_wid: lxg-aa
 title_zh: 两代冲突残篇
 author_zh: 喜剧诗人提摩斯特拉托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
 直到如今。
 
 ### @3-5
-有些人把木桩
-运到了山顶堡垒跟前。
+有些人正把栅木
+运往山顶堡垒。
 
 ### @6
 现钱放贷。

@@ -3,8 +3,9 @@ eul_wid: jqk-ab
 title_zh: 喜剧厨师之术
 author_zh: 喜剧诗人尼科马科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6
@@ -36,7 +37,7 @@ translator: Claude (AI)
 有时候一条牛眼鲷竟胜过金枪鱼。
 乙：就算是吧。可几何学跟你又有什么相干？
 
-> 牛眼鲷（βόαξ 所指的小鱼）：寻常的廉价鱼。
+> 牛眼鲷（βόαξ）：一种价贱的小海鱼。
 
 ### @12-14
 甲：我们把厨房设定为一个球体，

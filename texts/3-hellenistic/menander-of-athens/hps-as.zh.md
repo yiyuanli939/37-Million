@@ -3,13 +3,14 @@ eul_wid: hps-as
 title_zh: 存疑残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
-不行，凭赫淮斯托斯起誓，我可不能……
-难道要我抛下我早已爱着的人？
+不行，凭赫淮斯托斯起誓，我实在不能——
+我总不该抛下我早已爱着的人吧。
 ……我白担心了一场。
 
 ### @4-7

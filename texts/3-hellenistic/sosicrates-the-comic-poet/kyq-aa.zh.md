@@ -3,15 +3,16 @@ eul_wid: kyq-aa
 title_zh: 世人愚行残篇（一）
 author_zh: 喜剧诗人索西克拉忒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
 依我看，一个皮肤白净、肥胖、懒散、
 过惯了舒服日子的人，一旦拿起
-五斯塔特尔重的鹤嘴锄，就要喘不上气来。
-> 斯塔特尔：重量单位，用法因地而异。
+五斯塔特重的双齿锄，就要喘不上气来。
+> 斯塔特：重量单位，用法因地而异。
 
 ### @4-6
 一阵轻风，斯基戎的女儿，

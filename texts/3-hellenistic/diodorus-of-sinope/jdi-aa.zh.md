@@ -3,8 +3,9 @@ eul_wid: jdi-aa
 title_zh: 论食客与饮酒
 author_zh: 西诺佩的狄奥多罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

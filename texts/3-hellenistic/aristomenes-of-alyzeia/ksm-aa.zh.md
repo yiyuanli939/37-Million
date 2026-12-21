@@ -3,8 +3,9 @@ eul_wid: ksm-aa
 title_zh: 会饮与烹饪残篇
 author_zh: 阿吕泽亚的阿里斯托墨涅斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -32,7 +33,7 @@ translator: Claude (AI)
 > 奥波尔：雅典小银币。
 
 ### @12
-煮肉的
+煮熟的肉的
 
 ### @13
 书贩

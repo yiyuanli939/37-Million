@@ -3,14 +3,15 @@ eul_wid: jzq-aa
 title_zh: 国王赐村
 author_zh: 喜剧诗人斯忒法诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
 甲：国王向这人敬酒，赠了他一座村庄。
-乙：如今这倒成了件新鲜事——
-是一种酒杯吗？
+乙：这难道是如今新出的
+一种酒杯吗？
 甲：不，是实实在在的一座村庄，
 > 希腊宫廷习俗：敬酒时把酒杯连同礼物赐给对方。
 

@@ -3,8 +3,9 @@ eul_wid: kfu-ah
 title_zh: 喜剧诗人
 author_zh: 佚名喜剧残篇（二）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

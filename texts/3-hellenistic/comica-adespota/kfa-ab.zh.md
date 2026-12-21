@@ -3,13 +3,14 @@ eul_wid: kfa-ab
 title_zh: 家庭生活喜剧残篇
 author_zh: 佚名喜剧诗人
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
-跟这样一个把自家大门向朋友们
-（或者说：向所有人）敞开的人在一起，
+跟这样一个把自家大门向自己的朋友
+（一作：向所有朋友）敞开的人在一起，
 谁还会惦记自己家里的事呢？
 
 ### @5
@@ -19,7 +20,7 @@ translator: Claude (AI)
 你敲的正是门槛。
 
 ### @7
-一只好调味的乳猪
+一只调味得当的乳猪
 
 ### @8
 我要学希波吕托斯。

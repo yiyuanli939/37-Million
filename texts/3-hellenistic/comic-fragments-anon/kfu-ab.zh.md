@@ -3,8 +3,9 @@ eul_wid: kfu-ab
 title_zh: 多里斯人的佚名喜剧
 author_zh: 佚名喜剧残篇（二）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -19,7 +20,7 @@ translator: Claude (AI)
 ……足够……疾病……
 ……卧榻……
 ……闷炉盖……
-……男人的……秤锤〔或：住所〕，在那里，他刚刚
+……男人的……住处〔或：秤锤〕，在那里，他刚刚
 一早起身离了床铺，
 正把昨日的宴食排泄一空……
 

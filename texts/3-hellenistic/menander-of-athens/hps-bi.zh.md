@@ -3,8 +3,9 @@ eul_wid: hps-bi
 title_zh: 佩林托斯女子
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

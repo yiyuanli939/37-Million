@@ -3,13 +3,14 @@ eul_wid: hrq-ab
 title_zh: 饮食残篇
 author_zh: 喜剧诗人狄俄克西波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
 他馋的是些什么吃食啊，多风雅！
-牛百叶肚、母猪子宫、肠子。
+牛皱胃、母猪子宫、肠子。
 
 ### @2-3
 安菲克勒斯匆匆穿过

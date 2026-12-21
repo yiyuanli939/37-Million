@@ -3,8 +3,9 @@ eul_wid: lig-aa
 title_zh: 烹饪与医术对话（一）
 author_zh: 小菲勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -20,7 +21,7 @@ translator: Claude (AI)
 就算数，
 也不是谁把鱼扔进锅里就行；
 这事里头
-还得有一番头脑。
+还得有几分明智（φρόνησις）。
 
 ### @12
 甲：这人是谁？

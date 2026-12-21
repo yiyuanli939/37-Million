@@ -3,8 +3,9 @@ eul_wid: lpe-ae
 title_zh: 论奴役与人性
 author_zh: 叙拉古的菲勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -13,7 +14,7 @@ translator: Claude (AI)
 〔自远古以来，
 那塑造了人类的，给所有人的身体
 都做了同样的安排，
-把他们造成自由的一族。他按本性造人人自由，
+把他们造成自由的一族。他使人人生来自由，
 是贪欲把人改造成了奴隶。〕
 倒是机运又奴役了人的身子。
 

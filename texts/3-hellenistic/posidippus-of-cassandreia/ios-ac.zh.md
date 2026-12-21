@@ -3,8 +3,9 @@ eul_wid: ios-ac
 title_zh: 《被拒之门外的女子》残篇
 author_zh: 卡桑德瑞亚的喜剧诗人波塞狄波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -21,5 +22,5 @@ translator: Claude (AI)
 多多领受……至于你们，在场聚集的诸位，
 请为我们鼓掌吧；愿那爱笑的女神
 尼刻永远和善地与我们同在。
-《被关在门外的女子》
+《被拒之门外的女子》
 波塞狄波斯作

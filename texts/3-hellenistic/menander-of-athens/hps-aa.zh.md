@@ -3,8 +3,9 @@ eul_wid: hps-aa
 title_zh: 《两次行骗》他处所存残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -12,7 +13,7 @@ translator: Claude (AI)
 
 ### @2
 德墨阿斯啊，你拿定主意，抢在先头同我们见了面。
-> 原文措辞费解；“德墨阿斯”这一呼语部分为整理者所补。
+> 原文措辞费解；呼语小词“啊”（ὦ）和“我们的”前的冠词为整理者所补。
 
 ### @3
 站到我身边来；我去敲门，叫他们当中的一个出来。
@@ -22,4 +23,4 @@ translator: Claude (AI)
 
 ### @5
 当上庙祝的那一位，可不是什么墨伽比佐斯。
-> 墨伽比佐斯：以弗所阿耳忒弥斯神庙祭司的称号。
+> 墨伽比佐斯：以弗所阿尔忒弥斯神庙祭司的称号。

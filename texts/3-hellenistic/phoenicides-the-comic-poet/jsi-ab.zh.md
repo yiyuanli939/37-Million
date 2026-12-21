@@ -3,8 +3,9 @@ eul_wid: jsi-ab
 title_zh: 宴饮残篇
 author_zh: 喜剧诗人菲尼基得斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -28,7 +29,7 @@ translator: Claude (AI)
 
 ### @15-16
 凭阿佛洛狄忒起誓，皮提阿斯，我再也忍受不了
-做妓女了。让这行当见鬼去吧！别劝我。我走了霉运。
+做交际花了。让这行当见鬼去吧！别劝我。我走了霉运。
 这事跟我再不相干，我要洗手不干了。
 我刚一入行，就有了一个相好，
 

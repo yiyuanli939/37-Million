@@ -3,8 +3,9 @@ eul_wid: hrg-ab
 title_zh: 守财奴的宴席（二）
 author_zh: 喜剧诗人阿尔刻狄科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

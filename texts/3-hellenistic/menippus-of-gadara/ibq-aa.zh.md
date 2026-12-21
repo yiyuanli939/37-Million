@@ -3,8 +3,9 @@ eul_wid: ibq-aa
 title_zh: 犬儒律法残篇
 author_zh: 伽达拉的墨尼波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

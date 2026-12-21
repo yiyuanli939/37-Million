@@ -3,8 +3,9 @@ eul_wid: hps-ad
 title_zh: 《佩林托斯女子》他处所存残篇
 author_zh: 雅典的米南德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -38,9 +39,9 @@ translator: Claude (AI)
 其余的人身是碰不得的，也不可〈抓走〉。
 
 ### @13-15
-大车上有些
-游行的队伍，
-骂起人来凶得很。
+大车上有的是
+游行时的戏骂，
+骂得可凶啦。
 > 雅典酒神节庆时，乘车游行者可以随意戏骂路人。
 
 ### @16

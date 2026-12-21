@@ -3,8 +3,9 @@ eul_wid: iyi-ab
 title_zh: 雅典宴饮残篇（二）
 author_zh: 萨摩斯的喜剧诗人林叩斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -21,7 +22,7 @@ translator: Claude (AI)
 可是这
 
 ### @12-13
-对肚子一点也不顶事：我只是沾湿了嘴唇，并没有填饱。那么你有些什么？
+对肚子一点也不顶事：我只是在嘴唇上撒了那么一点，并没有填饱。那么你有些什么？
 乙：牡蛎多得很。
 甲：给我
 

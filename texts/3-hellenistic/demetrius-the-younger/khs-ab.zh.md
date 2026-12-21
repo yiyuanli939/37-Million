@@ -3,14 +3,15 @@ eul_wid: khs-ab
 title_zh: 论僭主之术
 author_zh: 小得墨特里奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-7
 我靠这门手艺挣下的家当，
 压根儿没有哪个演员挣到过。
-这门手艺呀，就是一个烟熏火燎的王国。
+这门手艺呀，就是一个烟熏火燎的僭主之位。
 我在塞琉古手下做过酸辣泥酱师傅，
 在西西里人阿加托克利斯那里，
 是我头一个端上了“僭主扁豆羹”。
