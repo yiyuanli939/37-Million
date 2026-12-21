@@ -81,6 +81,17 @@ def parse_text(raw, wid=""):
         elif label is not None:
             buf.append(line)
     flush()
+    # "## Text" 与第一个 "### " 之间常是正文开头（以 "## " 起行）。并入首单元，单元编号不变。
+    pre = []
+    for line in lines[start:end]:
+        if line.startswith("### "):
+            break
+        pre.append(line.removeprefix("## "))
+    pre = "\n".join(pre).strip()
+    if units and GREEK.search(pre):
+        u = units[0]
+        u.text = f"{pre}\n{u.text}".strip()
+        u.words = count_words(u.text)
     return Work(wid or meta.get("eul_wid", ""), meta, units)
 
 
