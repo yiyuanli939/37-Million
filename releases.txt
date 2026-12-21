@@ -78,22 +78,33 @@ V0075
 V0076
 V0077
 V0078
-V0094
-V0095
-V0096
-V0097
-V0098
-V0099
-V0094 update n1
-V0095 update n1
-V0096 update n1
-V0097 update n1
-V0098 update n1
-V0099 update n1
-V0100
-V0101
-V0102
-V0103
+V0109
+V0110
+# 已执行：V0110 rebuild 1
+V0111
+V0112
+V0113
+V0114
+V0115
+V0116
+# 已执行：V0109 rebuild 2
+# 已执行：V0110 rebuild 2
+# 已执行：V0115 rebuild 2
+# 已执行：V0116 rebuild 2
+V0117
+V0118
+V0109 update n1
+V0110 update n1
+V0111 update n1
+V0112 update n1
+V0114 update n1
+V0115 update n1
+V0116 update n1
+V0117 update n1
+V0118 update n1
+V0119
+V0120
+V0121
 # 译名统一修订版（批次 n1）：另发新版，旧版保留
 V0001 update n1
 V0002 update n1
@@ -169,6 +180,106 @@ V0075 update n1
 V0076 update n1
 V0077 update n1
 V0078 update n1
+# 修正专名索引（批次 n2）
+V0001 update n2
+V0002 update n2
+V0003 update n2
+V0004 update n2
+V0005 update n2
+V0006 update n2
+V0007 update n2
+V0008 update n2
+V0009 update n2
+V0010 update n2
+V0011 update n2
+V0012 update n2
+V0013 update n2
+V0014 update n2
+V0015 update n2
+V0016 update n2
+V0017 update n2
+V0018 update n2
+V0019 update n2
+V0020 update n2
+V0021 update n2
+V0022 update n2
+V0023 update n2
+V0024 update n2
+V0025 update n2
+V0026 update n2
+V0027 update n2
+V0028 update n2
+V0029 update n2
+V0030 update n2
+V0031 update n2
+V0032 update n2
+V0033 update n2
+V0034 update n2
+V0036 update n2
+V0037 update n2
+V0038 update n2
+V0039 update n2
+V0040 update n2
+V0041 update n2
+V0042 update n2
+V0043 update n2
+V0044 update n2
+V0046 update n2
+V0047 update n2
+V0048 update n2
+V0049 update n2
+V0050 update n2
+V0051 update n2
+V0052 update n2
+V0053 update n2
+V0054 update n2
+V0055 update n2
+V0056 update n2
+V0058 update n2
+V0059 update n2
+V0060 update n2
+V0063 update n2
+V0065 update n2
+V0066 update n2
+V0067 update n2
+V0068 update n2
+V0071 update n2
+V0072 update n2
+V0073 update n2
+V0074 update n2
+V0075 update n2
+V0076 update n2
+V0077 update n2
+V0078 update n2
+
+V0115 update n2
+V0122
+V0123
+# 福西亚、许卡拉、佩尔赛奥斯修正（批次 n3）
+V0011 update n3
+V0012 update n3
+V0013 update n3
+V0015 update n3
+V0115 update n3
+V0120 update n3
+V0121 update n3
+V0122 update n3
+V0094
+V0095
+V0096
+V0097
+V0098
+V0099
+V0094 update n1
+V0095 update n1
+V0096 update n1
+V0097 update n1
+V0098 update n1
+V0099 update n1
+V0100
+V0101
+V0102
+V0103
 V0104
 V0105
 V0106
@@ -178,3 +289,10 @@ V0104 update n1
 V0105 update n1
 V0106 update n1
 V0107 update n1
+V0108
+V0097 update n2
+V0098 update n2
+V0099 update n2
+V0100 update n2
+V0101 update n2
+V0102 update n2
