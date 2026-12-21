@@ -3,8 +3,9 @@ eul_wid: okg-ac
 title_zh: 论哲学家尤其应当与当政者交谈
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

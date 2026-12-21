@@ -3,8 +3,9 @@ eul_wid: okg-ah
 title_zh: 希腊与罗马平行史事汇编
 author_zh: 普鲁塔克（托名）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: quy-aa
 title_zh: 真言
 author_zh: 塞尔苏斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

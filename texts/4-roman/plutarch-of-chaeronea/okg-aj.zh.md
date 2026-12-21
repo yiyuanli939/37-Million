@@ -3,8 +3,9 @@ eul_wid: okg-aj
 title_zh: 论灵魂的情感与身体的病苦何者更坏
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

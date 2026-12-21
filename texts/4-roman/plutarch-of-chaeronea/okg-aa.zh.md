@@ -3,8 +3,9 @@ eul_wid: okg-aa
 title_zh: 依照伊壁鸠鲁之说甚至无法快乐地生活
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: okg-ag
 title_zh: 阿里斯托芬与米南德比较论摘要
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

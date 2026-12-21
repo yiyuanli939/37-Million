@@ -3,8 +3,9 @@ eul_wid: rmq-aa
 title_zh: 绪论及注疏残篇
 author_zh: 卡西乌斯·朗吉努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
