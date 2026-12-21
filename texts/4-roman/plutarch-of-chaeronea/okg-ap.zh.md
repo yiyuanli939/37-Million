@@ -3,8 +3,9 @@ eul_wid: okg-ap
 title_zh: 灵魂的受动部分是部分还是能力
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

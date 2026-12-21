@@ -3,8 +3,9 @@ eul_wid: okg-bf
 title_zh: 阿格西劳斯与庞培合论
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

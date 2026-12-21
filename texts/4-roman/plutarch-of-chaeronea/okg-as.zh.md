@@ -3,8 +3,9 @@ eul_wid: okg-as
 title_zh: 陆生动物与水生动物哪一类更聪明
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

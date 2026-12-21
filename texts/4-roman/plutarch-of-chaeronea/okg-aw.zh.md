@@ -3,8 +3,9 @@ eul_wid: okg-aw
 title_zh: 论君主制、民主制与寡头制
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

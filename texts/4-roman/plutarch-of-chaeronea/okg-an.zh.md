@@ -3,8 +3,9 @@ eul_wid: okg-an
 title_zh: 论《蒂迈欧篇》中灵魂的生成
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

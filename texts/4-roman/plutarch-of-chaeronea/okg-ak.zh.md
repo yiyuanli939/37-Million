@@ -3,8 +3,9 @@ eul_wid: okg-ak
 title_zh: 怎样察觉自己在德性上的进步
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
