@@ -3,8 +3,9 @@ eul_wid: elk-ab
 title_zh: 讽亚里士多德铭辞
 author_zh: 希俄斯的忒奥克里托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
