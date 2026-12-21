@@ -3,8 +3,9 @@ eul_wid: hvc-aa
 title_zh: 残篇与篇题
 author_zh: 萨摩斯的埃斯克里翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -22,7 +23,7 @@ translator: Claude (AI)
 > 波吕克拉特斯：雅典智者，不是萨摩斯的同名僭主。
 
 ### @5
-你还发现了克洛诺斯播下的神草。
+你还发现了克洛诺斯播下的神圣狗牙根草。
 
 ### @6
 月亮，天上美丽的新西格马。
@@ -39,4 +40,4 @@ translator: Claude (AI)
 虹闪耀起来，那天上美丽的弓。
 
 ### @10
-还有熬过的沥青，人们用它来涂抹门扇。
+还有熬过的沥青，门扇拿它当香膏涂抹。

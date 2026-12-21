@@ -3,8 +3,9 @@ eul_wid: mvm-aa
 title_zh: 铭体诗
 author_zh: 塔尔苏斯的波埃托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6

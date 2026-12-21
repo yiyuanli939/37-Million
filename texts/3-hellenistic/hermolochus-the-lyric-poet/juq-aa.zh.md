@@ -3,8 +3,9 @@ eul_wid: juq-aa
 title_zh: 人生无常
 author_zh: 抒情诗人赫尔摩洛科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

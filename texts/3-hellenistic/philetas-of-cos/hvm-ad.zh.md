@@ -3,12 +3,13 @@ eul_wid: hvm-ad
 title_zh: 德墨忒尔与地名残篇
 author_zh: 科斯的菲勒塔斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-……弓……菲勒塔斯（？）在《得墨忒耳》中……“……卸下的弓弦……”
+……弓……菲勒塔斯（？）在《得墨忒耳》中……“……裸露的弓弦……”
 > 纸草残片，多处不可读。
 
 ### @2

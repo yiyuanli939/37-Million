@@ -3,8 +3,9 @@ eul_wid: mwq-ac
 title_zh: 四季牧歌对话
 author_zh: 士麦那的彼翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -28,7 +29,7 @@ translator: Claude (AI)
 密尔松：
 凡人不该评判神的造作，
 这些季节全都神圣而可爱；不过为了你，
-克勒俄达摩斯，我就说说哪个对我来说比别的更可爱。我不愿是夏天，因为那时太阳烤我；我不愿是
+克勒俄达摩斯，我就说说哪个对我来说比别的更可爱。我可不盼夏天来，因为那时太阳烤我；也不盼
 秋天，因为时鲜果实招来疾病。严酷的
 冬天带来降雪，我怕那寒霜。
 愿我万分渴望的春天整年

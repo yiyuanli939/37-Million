@@ -3,8 +3,9 @@ eul_wid: idy-aa
 title_zh: 塔尔佩娅残篇
 author_zh: 喜剧诗人西米洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -18,5 +19,5 @@ translator: Claude (AI)
 掷下兵器，作为她惨死的妆饰。
 
 ### @4-5
-呼唤着密西亚人，
-在阿尔甘托涅的溪流旁
+在阿尔甘托涅的密西亚溪流旁
+呼喊着的〔人〕

@@ -3,8 +3,9 @@ eul_wid: mdu-ab
 title_zh: 逃亡的爱神
 author_zh: 叙拉古的摩斯科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -53,8 +54,8 @@ translator: Claude (AI)
 快逃：他的吻是祸害，他的嘴唇是毒药。
 
 ### @28-29
-他若说：'拿去吧，我把我的武器全送给你'，
-你可别碰那些骗人的礼物，因为它们全在火里浸过。“
+他若说：‘拿去吧，我把我的武器全送给你’，
+你可别碰那些骗人的礼物，因为它们全在火里浸过。”
 
 ### @30
 〔哎呀，还有那铁器，它将拘住这火一般的神。〕

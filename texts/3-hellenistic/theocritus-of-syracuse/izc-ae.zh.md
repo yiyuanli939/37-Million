@@ -3,8 +3,9 @@ eul_wid: izc-ae
 title_zh: 排箫
 author_zh: 叙拉古的忒奥克里托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2

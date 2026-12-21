@@ -3,8 +3,9 @@ eul_wid: mje-ab
 title_zh: 蛙鼠之战
 author_zh: 佚名戏仿诗人
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -324,7 +325,7 @@ translator: Claude (AI)
 > 波尔波罗科伊特斯：“卧泥者”。
 
 ### @205-209
-普拉赛奥斯一见，拖住那死鼠的脚，
+普拉赛奥斯一见，拽住〔那老鼠的〕脚，拖得他丧命，
 扼住脖筋，把他按在湖中溺毙。
 普西卡尔帕克斯为阵亡的伙伴报仇，
 一枪刺进普拉赛奥斯腹部，直贯肝中，

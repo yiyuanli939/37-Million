@@ -3,8 +3,9 @@ eul_wid: kmi-ab
 title_zh: 铭体诗
 author_zh: 叙拉古的忒奥多里达斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -90,7 +91,7 @@ translator: Claude (AI)
 胆气把人送往冥府，也送上天庭；
 它也把索散德罗斯之子多罗特奥斯
 送上了火葬堆：他为佛提亚迎来自由之日，
-自己却在塞科伊与喀迈拉之间丧身。
+自己却在塞科伊与喀墨拉之间丧身。
 
 ### @53-54
 我哭战死的提摩斯忒涅斯，摩罗索斯之子，
@@ -122,7 +123,7 @@ translator: Claude (AI)
 在长跑中凭速度取胜而赢得的。
 
 ### @69-76
-这是普拉泰埃人姆纳萨尔克斯的坟，
+这是普拉蒂亚人姆纳萨尔克斯的坟，
 那位哀歌诗人；
 他的缪斯是从西蒙尼德斯的诗板上
 撕下的一块碎片，

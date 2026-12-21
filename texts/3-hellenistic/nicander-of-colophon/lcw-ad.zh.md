@@ -3,8 +3,9 @@ eul_wid: lcw-ad
 title_zh: 特洛伊史诗系统残篇
 author_zh: 科洛丰的尼坎德罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6
@@ -47,4 +48,4 @@ translator: Claude (AI)
 ### @21-22
 ……盛满海水的舟形杯……又……因为在黄铜矿土中
 ……变化着……
-……装得满满的石榴……舟形杯……
+……水流满溢的……舟形杯……

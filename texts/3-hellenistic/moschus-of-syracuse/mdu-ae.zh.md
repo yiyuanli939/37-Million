@@ -3,8 +3,9 @@ eul_wid: mdu-ae
 title_zh: 欧罗巴
 author_zh: 叙拉古的摩斯科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-5
@@ -80,7 +81,7 @@ translator: Claude (AI)
 ### @46-49
 她四处奔走，蹄踏咸海之路，
 像是在游泳；大海用青蓝的珐琅制成；
-两个男子并立在高高的海岸崖顶，
+人群聚集，立在两岸高高的崖顶，
 凝望着这渡海的母牛。
 
 ### @50-54

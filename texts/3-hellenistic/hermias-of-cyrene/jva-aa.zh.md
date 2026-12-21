@@ -3,8 +3,9 @@ eul_wid: jva-aa
 title_zh: 斥智者残篇
 author_zh: 昔兰尼的赫尔墨亚斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

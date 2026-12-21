@@ -3,8 +3,9 @@ eul_wid: kmi-aa
 title_zh: 残篇与篇题
 author_zh: 叙拉古的忒奥多里达斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -19,7 +20,7 @@ translator: Claude (AI)
 
 ### @4-5
 金枪鱼
-像被牛虻叮刺一般，将在加得拉一路狂奔。
+将像被牛虻叮刺一般，朝加得拉一路狂奔。
 
 ### @6
 用皮制的鼓风囊

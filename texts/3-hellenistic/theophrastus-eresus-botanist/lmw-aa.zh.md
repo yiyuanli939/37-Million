@@ -3,8 +3,9 @@ eul_wid: lmw-aa
 title_zh: 短长格论神圣技艺
 author_zh: 植物学家厄瑞索斯的忒奥弗拉斯托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -140,7 +141,7 @@ translator: Claude (AI)
 第二步将趋向鲜明的紫色，
 它使一切形体光亮，
 染出太阳的样貌：金光灿烂、色如黄金。
-因为置于火中三倍，历时三日，
+因为在火中增至三倍，历时三日，
 整个白化之物将转为稳固的黄色；
 它既已变黄，
 便使一切纯白的形体变黄、转化，

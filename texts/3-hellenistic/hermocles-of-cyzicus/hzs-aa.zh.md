@@ -3,8 +3,9 @@ eul_wid: hzs-aa
 title_zh: 阳具颂歌
 author_zh: 库齐科斯的赫尔摩克勒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -42,8 +43,8 @@ translator: Claude (AI)
 所以我们向你祈求：
 最亲爱的，首先请赐和平，
 因为你是主宰。
-还有那个不只控制忒拜、而是控制全希腊的
-斯芬克斯——
+还有那个斯芬克斯，
+它控制的不是忒拜，而是全希腊——
 
 ### @25-30
 那个蹲在岩石上的埃托利亚人，
@@ -57,4 +58,4 @@ translator: Claude (AI)
 最好是你亲自惩治它；不然，
 就找一位俄狄浦斯，
 把这斯芬克斯推下悬崖，
-或是让它化为石屑。
+或是让它变成石头〔原文此词义有疑〕。

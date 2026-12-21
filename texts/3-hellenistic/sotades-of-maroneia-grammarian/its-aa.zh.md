@@ -3,8 +3,9 @@ eul_wid: its-aa
 title_zh: 神话与流放残篇
 author_zh: 语法学家、马罗涅亚的索塔得斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2

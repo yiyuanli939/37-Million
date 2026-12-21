@@ -3,8 +3,9 @@ eul_wid: mpi-aa
 title_zh: 第二德尔斐颂歌与阿波罗进行曲
 author_zh: 雅典的利墨尼俄斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -36,7 +37,7 @@ translator: Claude (AI)
 你把月桂枝编绕在酒色的发间，用不朽的手拖运无比巨大的基石，主上啊，你遇上了大地那庞然的女儿。
 
 ### @24-25
-而你，勒托那眼睑可爱的后裔啊，用箭射杀了大地的这个凶猛的孩子，同时高声呐喊；
+而你，勒托那眼睑可爱的后裔啊，用箭射杀了大地那凶猛的女儿，同时高声呐喊；
 
 ### @26-28
 ……怀着对亲爱母亲的思念……被你杀死的……嘶嘶声……

@@ -3,8 +3,9 @@ eul_wid: jqu-aa
 title_zh: 海中生物残篇
 author_zh: 阿卡迪亚的潘克拉忒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

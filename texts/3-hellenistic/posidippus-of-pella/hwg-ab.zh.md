@@ -3,8 +3,9 @@ eul_wid: hwg-ab
 title_zh: 铭体诗
 author_zh: 佩拉的波塞狄波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -20,8 +21,8 @@ translator: Claude (AI)
 
 ### @7-10
 小僮，到阿里斯提昂那里去，告诉他，先前
-送来的只有半坛；它能装两库斯，
-确实短了，我看短得还不止这些。快跑吧，
+送来的只有半坛；足足差了两库斯，
+这没错，我看还不止这些。快跑吧，
 我们大家要在第五个时辰聚齐。
 > 库斯：液量单位，约3升多。第五时辰：约上午十一时。
 

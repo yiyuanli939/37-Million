@@ -3,8 +3,9 @@ eul_wid: mje-aa
 title_zh: 蛙鼠之战（拜占庭韵律本）
 author_zh: 佚名戏仿诗人
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2

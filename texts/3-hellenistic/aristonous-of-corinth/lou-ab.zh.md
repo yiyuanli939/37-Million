@@ -3,8 +3,9 @@ eul_wid: lou-ab
 title_zh: 赫斯提亚颂
 author_zh: 科林斯的阿里斯托诺俄斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6
@@ -18,7 +19,7 @@ translator: Claude (AI)
 > 福玻斯：阿波罗的别号。脐石：德尔斐的圣石，希腊人视之为大地的中心。
 
 ### @7-10
-那时，阿波罗弹拨着
+每当阿波罗弹拨着
 七弦的黄金福尔明克斯琴，
 与你一同用颂歌
 荣耀正在欢宴的诸神。

@@ -3,8 +3,9 @@ eul_wid: lou-aa
 title_zh: 阿波罗颂歌
 author_zh: 科林斯的阿里斯托诺俄斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3

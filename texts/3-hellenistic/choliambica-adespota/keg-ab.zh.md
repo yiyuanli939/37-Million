@@ -3,8 +3,9 @@ eul_wid: keg-ab
 title_zh: 跛脚格残篇
 author_zh: 佚名跛脚格诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

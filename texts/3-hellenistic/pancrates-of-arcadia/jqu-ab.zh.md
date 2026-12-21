@@ -3,8 +3,9 @@ eul_wid: jqu-ab
 title_zh: 铭体诗
 author_zh: 阿卡迪亚的潘克拉忒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -15,8 +16,8 @@ translator: Claude (AI)
 
 ### @5-8
 克利俄的两个女儿，阿里斯托狄刻与阿墨伊诺，
-克里特人，女主阿尔忒弥斯啊，来自你那位神庙女侍——
-她们的母亲，年方四岁；女王啊，请看她
+克里特人，年方四岁，女主阿尔忒弥斯啊，
+是你那位神庙女侍所生；女王啊，请看她
 子女何等美好，请让你的神庙侍者由一人变为两人。
 
 ### @9-12

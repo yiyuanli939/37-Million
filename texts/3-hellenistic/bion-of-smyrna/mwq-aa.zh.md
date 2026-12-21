@@ -3,8 +3,9 @@ eul_wid: mwq-aa
 title_zh: 密尔松与吕基达斯
 author_zh: 士麦那的彼翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

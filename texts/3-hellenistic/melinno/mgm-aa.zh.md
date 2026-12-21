@@ -3,8 +3,9 @@ eul_wid: mgm-aa
 title_zh: 致罗马
 author_zh: 墨林诺
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -13,7 +14,7 @@ translator: Claude (AI)
 你居住在大地上庄严的奥林波斯，
     永远不可摧毁。
 唯独对你，最尊贵者啊，命运女神赐予了
-牢不可破的统治那王者的荣耀，
+牢不可破的统治所带来的王者荣耀，
 使你拥有君临的威力，
     引领万方。
 在你坚固皮带系着的轭下，

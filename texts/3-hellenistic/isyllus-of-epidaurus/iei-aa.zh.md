@@ -3,8 +3,9 @@ eul_wid: iei-aa
 title_zh: 残篇（IG 4.950）
 author_zh: 埃皮道鲁斯的伊苏洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -13,7 +14,7 @@ translator: Claude (AI)
 > 苏格拉底：伊苏洛斯之父，与雅典哲学家同名。马勒阿塔斯：阿波罗在厄庇道罗斯的称号。
 
 ### @3-4
-〔甲〕民众若总能妥善地把人引入贵族之列，自身便更强大；因为它凭男子的英勇而挺立。
+〔甲〕民众若总能妥善地把人引入贵族之列，自身便更强大；因为它凭人们的高尚品行而挺立。
 
 ### @5-6
 倘若有人受了妥善的擢升，又去沾染邪恶，民众把他斥退、加以惩治，便更为安稳。

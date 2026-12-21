@@ -3,8 +3,9 @@ eul_wid: jug-ab
 title_zh: 铭体诗
 author_zh: 萨摩斯的赫杜罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -24,7 +25,7 @@ translator: Claude (AI)
 ### @13-18
 束带、紫红的内衣、拉科尼亚式
 长袍，还有金饰上的小管，
-全都随尼科诺厄一起漂走了；因为这姑娘
+从前全都伴着尼科诺厄一同亮相；因为这姑娘
 本是爱神们与美惠女神们的一株神仙嫩枝。
 所以她把这张小鹿皮和这只金壶
 献给评判选美的普里阿普斯。

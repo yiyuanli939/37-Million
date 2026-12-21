@@ -3,8 +3,9 @@ eul_wid: mwq-ab
 title_zh: 阿多尼斯哀歌
 author_zh: 士麦那的彼翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -112,7 +113,7 @@ translator: Claude (AI)
 ### @72-78
 把他安放在他从前安睡的柔软衣衾中，
 那时他同你一起，整夜沉浸在神圣的睡梦里；
-放在纯金的卧榻上；即使阿多尼斯面色惨淡，也仍要爱他。
+放在纯金的卧榻上，虽然面色惨淡，也仍要眷恋阿多尼斯。
 向他抛撒花环和鲜花吧，让一切随他而去：
 既然他死了，所有的花也都凋萎了。
 给他洒上叙利亚的香膏，洒上香油吧；

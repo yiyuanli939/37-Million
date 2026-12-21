@@ -3,8 +3,9 @@ eul_wid: keg-aa
 title_zh: 佚名诗：可耻的利得
 author_zh: 佚名跛脚格诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -89,6 +90,6 @@ translator: Claude (AI)
 而会分给各人应得的一份。
 我嘛，帕尔诺斯啊，但愿自己够用就好，
 被人看作正派人，
-胜过多方钻营，有朝一日只能对仇敌说：
+胜过多方钻营，有朝一日让仇敌说：
 “那船盐从哪儿来，又回哪儿去了。”
 > 末句为谚语：运盐船沉没，盐化归海水，比喻得来之财尽数丧失。
