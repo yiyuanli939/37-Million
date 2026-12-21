@@ -132,6 +132,9 @@ def write_text(st, c, reviewed):
         meta["reviewer"] = "Claude (AI, 独立审校)"
     if batch.keep_greek(r):
         meta["keep_greek"] = "yes"
+    # 术语表定译，子任务偶有出入，写回时统一
+    for old, new in (("审判员", "陪审员"), ("蛮族", "异族"), ("明那", "米那")):
+        units = [(a, b, t.replace(old, new)) for a, b, t in units]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(zh.render(meta, units), encoding="utf-8")
     rv = path.with_name(f"{wid}.review.md")
