@@ -32,6 +32,19 @@ NOT_TRANSLATED = {
 
 # 单元里只删去个别语句：{(eul_wid, 单元): (起句, 止句)}；止句为 None 表示删到单元末尾
 SENTENCE_CUTS = {
+    ("qya-ah", 107): ("«πρὸς αὐτὴν", "ἐξέκλινεν»"),
+    ("qya-ah", 1152): ("μειρακίοις τε", "μειρακίοις τε"),
+    ("qya-ah", 1213): ("τούτους φασὶ", "ἔδει. "),
+    ("qya-ah", 1214): ("«† μίγνυνται", "θεμιτὸν εἶναι"),
+    ("qya-ah", 1255): (None, None),
+    ("qya-ah", 1485): [("κἂν ἀπὸ", "ὡς ἀξιοῦσί τινες"), ("ἐκινήθησαν", "ἀπάτῃ παραχθέντες")],
+    ("qya-ah", 1852): (None, None),
+    ("qya-ah", 1853): (None, None),
+    ("qya-ah", 1854): [("τὸ βαλλάντιον", "συμπλοκῆς. "), ("οὐ μόνον ὡς", "ὡς ἐπιθυμίας), ")],
+    ("qya-ah", 2422): ("οὐδὲ γὰρ", "μολεῖν, "),
+    ("qya-ah", 2423): [("τὴν τοῦδε", "ἀνήρ. "), ("ταχὺς δὲ", "μοιχός.")],
+    ("qya-ah", 2424): ("ὃ δ’ οὔτε", "ἐθόρνυτο. "),
+    ("qya-ah", 3168): ("ὥσπερ παιδερασταῖς", "ὥσπερ παιδερασταῖς"),
     ("kpk-aa", 325): ("Ὁ τοῦ Σοφοκλέους Δημοφῶν", "αὐτὸς εἶχεν· "),
     ("kpk-aa", 330): ("Σοφοκλεῖ λαβὼν", "φίλτατε. "),
     ("mqw-aa", 5): ("Idem XIII: Καρύστιος", None),
@@ -41,12 +54,15 @@ SENTENCE_CUTS = {
 
 
 def greek_of(wid, u):
-    cut = SENTENCE_CUTS.get((wid, u.seq))
-    if not cut:
+    cuts = SENTENCE_CUTS.get((wid, u.seq))
+    if not cuts:
         return u.text
-    i = u.text.index(cut[0])
-    j = len(u.text) if cut[1] is None else u.text.index(cut[1], i) + len(cut[1])
-    return u.text[:i] + "〔原文从略〕 " + u.text[j:]
+    text = u.text
+    for start, end in cuts if isinstance(cuts, list) else [cuts]:
+        i = 0 if start is None else text.index(start)
+        j = len(text) if end is None else text.index(end, i) + len(end)
+        text = text[:i] + "〔原文从略〕 " + text[j:]
+    return text
 
 
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
