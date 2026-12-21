@@ -156,7 +156,7 @@ def cmd_names(a):
         for sf in d.glob("*.zh.md"):
             t = sf.read_text(encoding="utf-8")
             for old, new in sorted(replace.items(), key=lambda x: -len(x[0])):
-                if old not in new:
+                if old not in new and len(old) >= 3:
                     t = t.replace(old, new)
             sf.write_text(t, encoding="utf-8")
     write_names(rows)
@@ -198,7 +198,7 @@ def cmd_assemble(a):
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
-    if keep_greek(r):
+    if scholia_note(a.wid, "translate"):
         meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
@@ -251,8 +251,16 @@ def cmd_review_prompts(a):
         res.append({"wid": a.wid, "start": s, "end": e, "prompt": fill(
             tpl, ROOT=ROOT, AUTHOR=meta.get("author_zh", r["author_en"]),
             TITLE=meta.get("title_zh", r["work_en"]), WID=a.wid, START=s, END=e, FILE=path,
-            REVIEW=path.with_name(f"{a.wid}.review.md")) + (SCHOLIA_NOTE if keep_greek(r) else "")})
+            REVIEW=path.with_name(f"{a.wid}.review.md")) + scholia_note(a.wid, "review")})
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
+
+
+def scholia_note(wid, stage):
+    """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
+        return ""
+    t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
+    return "\n" + t
 
 
 def make_prompts(wid, lo, hi, words=2000):
@@ -275,8 +283,7 @@ def make_prompts(wid, lo, hi, words=2000):
                  START_PLUS=min(e, s + 3), CTX_BEFORE=before or "（无，本段在作品开头）",
                  CTX_AFTER=after or "（无，本段在作品结尾）", PREV_NOTE=prev,
                  OUT=d / f"{s}-{e}.zh.md", OUT_META=d / f"{s}-{e}.meta.json")
-        if keep_greek(r):
-            p += SCHOLIA_NOTE
+        p += scholia_note(wid, "translate")
         f = WORK / f"prompt-{wid}-{s}-{e}.md"
         f.write_text(p, encoding="utf-8")
         out.append({"wid": wid, "start": s, "end": e, "words": w, "file": str(f)})
