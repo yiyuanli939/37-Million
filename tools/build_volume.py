@@ -38,16 +38,29 @@ SENTENCE_CUTS = {
     ("lea-aa", 37): ("Ποιεῖ δὲ καὶ πρὸς τὰ", "τῶν παιδῶν."),
     ("iso-ap", 39): ("μέμβλετο δ’ εἰσπνήλαις", "λάταγας"),
     ("iso-aa", 1): ("αἴθε γὰρ ὦ κούροισιν", "εὔανδρον ἔχοιτε"),
+    ("msa-ab", 1): ("καὶ τοῦτο δὲ τῶν θρυλουμένων", "τοὺς νέους."),
 }
 
 
 def greek_of(wid, u):
     cut = SENTENCE_CUTS.get((wid, u.seq))
-    if not cut:
-        return u.text
-    i = u.text.index(cut[0])
-    j = u.text.index(cut[1], i) + len(cut[1])
-    return u.text[:i] + "〔原文从略〕 " + u.text[j:]
+    return cut_text(u.text, cut) if cut else u.text
+
+
+def cut_text(text, cut):
+    i = text.index(cut[0])
+    j = text.index(cut[1], i) + len(cut[1])
+    return text[:i] + "〔原文从略〕 " + text[j:]
+
+
+def split_greek(wid, u):
+    """超长单元：按原文切节（保持与译文节次一致），切好后再删从略语句。"""
+    cut = SENTENCE_CUTS.get((wid, u.seq))
+    ps = pieces.pieces(u.text)
+    if cut:
+        assert any(cut[0] in p for p in ps), (wid, u.seq)
+        ps = [cut_text(p, cut) if cut[0] in p else p for p in ps]
+    return ps
 
 
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
@@ -213,7 +226,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-                grc += (segments("\n".join(pieces.pieces(u.text)), True) if (wid, u.seq) in pieces.SPLIT_UNITS
+                grc += (segments("\n".join(split_greek(wid, u)), True) if (wid, u.seq) in pieces.SPLIT_UNITS
                          else segments(greek_of(wid, u), verse))
             text = "\n".join(body).strip()
             omitted = omissions.is_omitted(text)
@@ -239,7 +252,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
+                                                        else greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
