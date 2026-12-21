@@ -3,8 +3,9 @@ eul_wid: qay-ab
 title_zh: 荷马与赫西俄德之争（长本）
 author_zh: 佚名
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

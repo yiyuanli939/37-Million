@@ -3,8 +3,9 @@ eul_wid: qhw-aa
 title_zh: 图勒彼岸奇闻（或赫尔皮利斯）
 author_zh: 安东尼奥斯·第欧根尼
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

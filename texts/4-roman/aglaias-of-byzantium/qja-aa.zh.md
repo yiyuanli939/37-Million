@@ -3,8 +3,9 @@ eul_wid: qja-aa
 title_zh: 论初起的目翳
 author_zh: 拜占庭的阿格拉伊阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

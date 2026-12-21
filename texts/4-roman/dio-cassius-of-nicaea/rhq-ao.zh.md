@@ -3,8 +3,9 @@ eul_wid: rhq-ao
 title_zh: 罗马史·位置不明的残篇
 author_zh: 尼西亚的卡西乌斯·狄奥
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

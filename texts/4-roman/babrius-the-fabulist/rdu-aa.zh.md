@@ -3,8 +3,9 @@ eul_wid: rdu-aa
 title_zh: 伊索体寓言
 author_zh: 巴布里乌斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

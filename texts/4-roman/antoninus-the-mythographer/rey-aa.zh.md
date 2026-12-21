@@ -3,8 +3,9 @@ eul_wid: rey-aa
 title_zh: 变形记汇编
 author_zh: 安东尼努斯·利贝拉利斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

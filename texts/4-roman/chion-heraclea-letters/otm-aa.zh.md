@@ -3,8 +3,9 @@ eul_wid: otm-aa
 title_zh: 书信集
 author_zh: 赫拉克利亚的喀翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
