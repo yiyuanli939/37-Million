@@ -3,8 +3,9 @@ eul_wid: hvw-aa
 title_zh: 烹调残篇
 author_zh: 喜剧诗人阿那克西波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -18,7 +19,7 @@ translator: Claude (AI)
 陈旧的、说烂了的调味品
 从书里一笔勾销，还让研钵
 从眼前绝了迹——我指的是
-小茴香、醋、串叶松香草、奶酪、芫荽，
+小茴香、醋、罗盘草、奶酪、芫荽，
 克洛诺斯那时候用的这些佐料，
 他们统统撤掉，还认为
 使用这类东西的人
@@ -31,7 +32,7 @@ translator: Claude (AI)
 > 克洛诺斯：宙斯之父；“克洛诺斯时代的”意为老掉牙的。
 
 ### @11-14
-也正是他们头一个
+也正是他们头一批
 从餐桌上赶走了眼泪、
 连连的喷嚏和口水，
 把食客们的毛孔

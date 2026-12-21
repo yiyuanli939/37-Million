@@ -3,12 +3,13 @@ eul_wid: iie-ac
 title_zh: 论家庭和睦
 author_zh: 卡律斯托斯的阿波罗多洛斯（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
-阿波罗多洛斯：你把财富
+〔阿波罗多洛斯之作〕你把财富
 盘算得不对，克勒……
 丈夫与妻子的和睦……
 从……和睦……

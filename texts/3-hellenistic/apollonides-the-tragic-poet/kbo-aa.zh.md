@@ -3,8 +3,9 @@ eul_wid: kbo-aa
 title_zh: 论男女的德性
 author_zh: 悲剧诗人阿波罗尼德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -15,5 +16,5 @@ translator: Claude (AI)
 那公正的见识、心向正义的思虑。
 
 ### @3-4
-要配得上地颂扬一位女子的德性（ἀρετή），
+要恰如其分地颂扬一位女子的德性（ἀρετή），
 大概得是一位精通言辞的智者才行。

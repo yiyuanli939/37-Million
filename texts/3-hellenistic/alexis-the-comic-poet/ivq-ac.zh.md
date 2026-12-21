@@ -3,8 +3,9 @@ eul_wid: ivq-ac
 title_zh: 仆人与主人残篇
 author_zh: 喜剧诗人阿勒克西斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-6

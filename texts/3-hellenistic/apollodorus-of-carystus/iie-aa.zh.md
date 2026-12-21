@@ -3,8 +3,9 @@ eul_wid: iie-aa
 title_zh: 人生与命运残篇
 author_zh: 卡律斯托斯的阿波罗多洛斯（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -107,7 +108,7 @@ translator: Claude (AI)
 
 ### @44-46
 听说出了件新鲜事：
-开瑞丰不请自到，
+凯瑞丰不请自到，
 溜进了奥菲拉斯的婚宴。
 
 ### @47-48
@@ -124,7 +125,7 @@ translator: Claude (AI)
 
 ### @52
 我出征之际，呼请阿瑞斯和胜利女神，
-也呼请开瑞丰——因为就算我不请，
+也呼请凯瑞丰——因为就算我不请，
 他也会不请自来。
 
 ### @53
