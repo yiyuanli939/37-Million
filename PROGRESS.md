@@ -125,3 +125,9 @@
 - 第 20 波：job-w20-1、3、11 完成；其余（2、4–10、12）已中止，需重跑。中止任务可能留下部分输出，重跑前先用 wave20.json 检查缺哪些段。
 - 恢复时：补跑上述任务 → 组装第 19、20 波（作者先登记 names.tsv，标题写入 .work/w19-titles.tsv / w20-titles.tsv）→ 审校 → 合并 → 检查 V0024–V0030。
 - 译名待办见 .work/glossary-todo.md。
+
+### 2026-12-21 V0024–V0030 完成并排入发布队列（分支 claude/project-thread-lx4v35）
+- 第 19、20 波的旧草稿（.work/，未提交）已丢失，全部重译：约 23 万希腊词（含希罗多德《历史》全书），75 个翻译子任务、49 个审校子任务，均用 Sonnet 5.6。
+- 版式取自分支 claude/project-thread-5l7z9w（build/volume.typ、tools/build_volume.py）。
+- 用户要求：任何未翻译的部分都要在书中原位置和发布说明里注明。做法：原位置加页下注，发布说明写在 `release-notes/Vxxxx.md`（release.yml 会附到发布说明末尾）。
+- 遗留：希罗多德个别专名、术语的统一还可再做一遍；各线程分支的译名表尚未合并。

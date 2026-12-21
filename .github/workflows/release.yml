@@ -54,6 +54,7 @@ jobs:
             title=$(python3 -c "import sys; sys.path.insert(0,'tools'); import build_volume as b; print(b.volume_titles()['$vol'])")
             [ -n "$pre" ] && title="$title（试样）"
             notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。底本 Eulogikon（提交 $commit7）。附对齐数据 JSONL。"
+            if [ -f "release-notes/$vol.md" ]; then notes="$notes"$'\n\n'"$(cat "release-notes/$vol.md")"; fi
             gh release create "$tag" out/$vol.pdf out/$vol.jsonl --target "$GITHUB_SHA" --title "$vol $title" --notes "$notes" $pre
             gh release list --limit 1000 --json tagName,isPrerelease > releases.json
             if [ -n "${HF_TOKEN:-}" ]; then TAG="$tag" python3 tools/sync_hf.py out releases.json; else echo "没有 HUGGINGFACE_TOKEN，跳过同步"; fi
