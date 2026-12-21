@@ -136,7 +136,11 @@ def check_file(path, man, variants):
         for _, _, v, right in find_variants(body, variants):
             errs.append(f"{tag}：异译“{v}”，应为“{right}”")
     if meta.get("status") in ("reviewed", "human-reviewed") and expect - 1 < n:
-        errs.append(f"状态为 {meta['status']}，但只覆盖到 @{expect - 1}/{n}")
+        msg = f"状态为 {meta['status']}，但只覆盖到 @{expect - 1}/{n}"
+        # 跨卷大部头：审校到某一卷的末尾即可标 reviewed（其余部分归后续各卷）
+        ends = {p.split("-")[-1] for v in read_csv(ROOT / "volumes.csv") for p in v["parts"].split(";")
+                if p.startswith(meta.get("eul_wid", "") + "@")}
+        (warns if str(expect - 1) in ends else errs).append(msg)
     return errs, warns
 
 
