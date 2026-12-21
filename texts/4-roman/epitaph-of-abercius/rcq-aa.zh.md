@@ -1,10 +1,11 @@
 ---
 eul_wid: rcq-aa
 title_zh: 墓志铭
-author_zh: 阿贝尔基奥斯墓志铭
+author_zh: 阿贝尔基乌斯墓志铭
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -33,7 +34,7 @@ translator: Claude (AI)
 > 尼西比斯：美索不达米亚北部城市。保罗：指使徒保罗，或指携其书信同行。
 
 ### @13-16
-处处摆给我的食物，是出自泉源的鱼，
+处处摆给我食物，那是出自泉源的鱼，
 硕大而洁净，由一位圣洁的童贞女捕得；
 她把它交给朋友们，让他们常常享用，
 她备有美酒，把调和的酒同饼一起分给人。

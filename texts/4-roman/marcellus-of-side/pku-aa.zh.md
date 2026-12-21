@@ -3,8 +3,9 @@ eul_wid: pku-aa
 title_zh: 论鱼
 author_zh: 锡德的马塞勒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

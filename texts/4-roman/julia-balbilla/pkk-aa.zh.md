@@ -3,14 +3,15 @@ eul_wid: pkk-aa
 title_zh: 铭体诗
 author_zh: 尤利娅·巴尔比拉
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
 刻于门农像左足。《希腊铭文集》第4727号，参见增补卷三第1202页。
 我，巴尔比拉，听见了会说话的石头
-发出门农——或称法墨诺特月——的神圣声音。
+发出门农——或称法墨诺特——的神圣声音。
 > 门农像：埃及忒拜附近阿蒙诺菲斯三世的巨像，古时清晨能发声。
 > 本组诗用仿古的爱奥利斯方言写成。行首拉丁文为整理者所加的题记。
 
