@@ -79,8 +79,10 @@ jobs:
           import csv
           v={r['volume']:r for r in csv.DictReader(open('volumes.csv',encoding='utf-8'))}['$vol']
           print(' '.join(sorted({p.split('@')[0] for p in v['parts'].split(';') if p})))")
-            python3 tools/fetch_source.py $wids
-            rm -rf out && python3 tools/build_volume.py "$vol" --out out $flags
+            # 单卷排版失败（如译文未齐）只记下来，不中断后面各卷
+            if ! { python3 tools/fetch_source.py $wids && rm -rf out && python3 tools/build_volume.py "$vol" --out out $flags; }; then
+              echo "$tag 排版失败" | tee -a failed.txt; continue
+            fi
             title=$(python3 -c "import sys; sys.path.insert(0,'tools'); import build_volume as b; print(b.volume_titles()['$vol'])")
             [ -n "$pre" ] && title="$title（试样）"
             notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。底本 Eulogikon（提交 $commit7）。附对齐数据 JSONL。$redo"
