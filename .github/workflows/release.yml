@@ -49,6 +49,10 @@ jobs:
               if gh release view "$tag" --json body -q .body 2>/dev/null | grep -F "$redo" >/dev/null; then echo "$tag 已按批次 $rid 重排，跳过"; continue; fi
               gh release delete "$tag" --yes --cleanup-tag 2>/dev/null || true
             fi
+            # "V0001 update <批次号>"：按当前译文另发新版（标签 v0001-<批次号>），旧版本保留
+            if [ "$kind" = "update" ]; then
+              tag="v${vol#V}-$rid"; redo="修订版（$rid）：全书译名统一，补齐此前漏收的作品开头；旧版本保留。"
+            fi
             if d=$(gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null); then
               if [ "$d" = "true" ]; then echo "$tag 只留下草稿（上次发布中断），删除后重发"; gh release delete "$tag" --yes --cleanup-tag || true
               else echo "$tag 已发布，跳过"; continue; fi
@@ -69,6 +73,7 @@ jobs:
           o=[r[\"eul_wid\"]+\" @\"+r[\"unit\"] for r in map(json.loads,open(sys.argv[1],encoding=\"utf-8\")) if \"从略未译\" in r[\"zh\"]]
           print(\"未翻译部分（书中原位置已注明）：\"+\"、\".join(o)+\"。\" if o else \"\")" out/$vol.jsonl)
             notes="$notes$omit"
+            [ "$kind" = "update" ] && title="$title（修订版）"
             gh release create "$tag" out/$vol.pdf out/$vol.jsonl --target "$GITHUB_SHA" --title "$vol $title" --notes "$notes" $pre
             gh release list --limit 1000 --json tagName,isPrerelease > releases.json
             if [ -n "${HF_TOKEN:-}" ]; then TAG="$tag" python3 tools/sync_hf.py out releases.json; else echo "没有 HUGGINGFACE_TOKEN，跳过同步"; fi
