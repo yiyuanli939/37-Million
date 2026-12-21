@@ -273,9 +273,9 @@ V0100 update n4
 V0101 update n4
 V0102 update n4
 V0104 update n4
-V0139 update n4
-V0141 update n4
-V0154 update n4
+# 已含从略说明，不另发：V0139 update n4
+# 已含从略说明，不另发：V0141 update n4
+# 已含从略说明，不另发：V0154 update n4
 V0169 update n4
 V0170 update n4
 V0171 update n4
@@ -349,6 +349,26 @@ V0099 update n2
 V0100 update n2
 V0101 update n2
 V0102 update n2
+# V0154–V0168（以下均已发布）
+V0155
+V0156
+V0157
+V0158
+V0159
+V0160
+V0161
+V0162
+V0163
+V0164
+V0165
+V0166
+V0167
+V0168
+V0154 update n6
+V0116 update n5
+V0139 update n4
+V0141 update n4
+V0154 update n4
 V0274
 V0275
 V0276
