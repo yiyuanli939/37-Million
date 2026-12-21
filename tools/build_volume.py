@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import (GROUP_ZH, MANIFEST, PERIOD_ZH, ROOT, VOLUMES, parse_parts, read_csv, zh_path)
 import omissions
 import parse_greek
+import pieces
 import zh
 
 SERIES = "古希腊文献希中对照全译"
@@ -212,7 +213,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-                grc += segments(greek_of(wid, u), verse)
+                grc += (segments("\n".join(pieces.pieces(u.text)), True) if (wid, u.seq) in pieces.SPLIT_UNITS
+                         else segments(greek_of(wid, u), verse))
             text = "\n".join(body).strip()
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
