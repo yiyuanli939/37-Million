@@ -3,8 +3,9 @@ eul_wid: pge-aa
 title_zh: 安提诺乌斯与哈德良残篇
 author_zh: 埃及的潘克拉特斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -57,7 +58,7 @@ translator: Claude (AI)
 安提诺乌斯很快察觉它猛冲过来
 ……骑在马上……
 ……刺破了
-胃的根底和颈部的筋腱，全都割裂开来，
+咽喉的根部和颈部的筋腱，全都割裂开来，
 ……使它迅速向地面……
 ……那位杀兽的神自己的……最后咆哮着
 ……倒在尘土中

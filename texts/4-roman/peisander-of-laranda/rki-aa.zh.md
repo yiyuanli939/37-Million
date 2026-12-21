@@ -3,8 +3,9 @@ eul_wid: rki-aa
 title_zh: 神话人物残篇
 author_zh: 拉兰达的佩桑德罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -23,7 +24,7 @@ translator: Claude (AI)
 两颊刚生出茸毛，小腿健美。
 
 ### @9
-马人身上没有理智。
+马人那里找不到头脑。
 
 ### @10-11
 为保性命而说谎话，也无可非议。

@@ -3,8 +3,9 @@ eul_wid: nsy-aa
 title_zh: 卡德摩斯与阿高厄残篇
 author_zh: 史诗诗人尤利乌斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
