@@ -20,6 +20,7 @@ import parse_greek
 import zh
 
 SERIES = "古希腊文献希中对照全译"
+OMITTED = "〔此处原诗为涉及未成年人的情色内容，本书从略。〕"
 LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
@@ -169,6 +170,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
             text = "\n".join(body).strip()
+            omitted = text == OMITTED
+            if omitted:  # 从略的单元原文与译文都不排
+                grc = [{"k": "t", "v": "〔原文从略〕"}]
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
             pairs = align_lines(grc, text)
             for i, (g, z) in enumerate(pairs):
@@ -176,7 +180,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted else "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
