@@ -1,0 +1,2 @@
+# 发布队列：每行一卷，推送后由 release.yml 排版发布并同步 Hugging Face。
+V0124
