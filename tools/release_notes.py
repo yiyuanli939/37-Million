@@ -23,10 +23,11 @@ def main(vids):
             name = f"{meta.get('author_zh', '')}《{meta.get('title_zh', wid)}》"
             tag = lambda a, b: f"@{a}" + (f"-{b}" if b != a else "")
             units = [u for u in units if u[0] >= lo and u[1] <= hi]
-            om = [tag(a, b) for a, b, t in units if t.strip() == OMITTED]
+            body = lambda t: "\n".join(l for l in t.split("\n") if not l.startswith("> ")).strip()
+            om = [tag(a, b) for a, b, t in units if body(t) == OMITTED]
             if om:
                 lines.append(f"- {name} {'、'.join(om)}：涉及未成年人的情色内容，原文与译文均从略。")
-            mix = [tag(a, b) for a, b, t in units if OMITTED in t and t.strip() != OMITTED]
+            mix = [tag(a, b) for a, b, t in units if OMITTED in t and body(t) != OMITTED]
             if mix:
                 lines.append(f"- {name} {'、'.join(mix)}：其中涉及未成年人情色内容的语句未译，该单元希腊原文整段从略。")
             part = [tag(a, b) for a, b, t in units
