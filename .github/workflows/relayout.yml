@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: relayout
+  group: relayout-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:

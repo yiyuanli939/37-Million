@@ -131,3 +131,9 @@
 - 版式取自分支 claude/project-thread-5l7z9w（build/volume.typ、tools/build_volume.py）。
 - 用户要求：任何未翻译的部分都要在书中原位置和发布说明里注明。做法：原位置加页下注，发布说明写在 `release-notes/Vxxxx.md`（release.yml 会附到发布说明末尾）。
 - 遗留：希罗多德个别专名、术语的统一还可再做一遍；各线程分支的译名表尚未合并。
+
+### 2026-12-21 整合：main 是新的统一基础
+- main 已包含：V0001–V0078 的译文、合并去重后的译名表、新版式与重排版流程、发布说明机制（release-notes/Vxxxx.md）、按分支分开的并发组。新线程请从最新 main 开分支；已在写的分支发布前先 `git merge origin/main`。
+- 译名表合并时同一希腊名有 861 条异译，保留了先出现者，清单在 glossary/merge-conflicts.tsv，待统稿。
+- 《希腊诗选》ajg-aa @16517-17790（涉及未成年人的性描写）在 main 上不带译文，原位置为从略说明；不要从旧分支并回。
+- 全库 check.py 有少量文件未通过（多为合并后译名表带来的异译提示），待统稿。
