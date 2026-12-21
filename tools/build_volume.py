@@ -30,6 +30,7 @@ NOT_TRANSLATED = {
 }
 
 # 单元内部分从略时，希腊文同样略去：{(eul_wid, 单元序号): (起始字串, 结束字串；None 表示到单元末)}
+OMITTED_GENERIC = "〔此处内容本书从略。〕"
 GREEK_CUTS = {
     ("imk-aa", 66): ("θηλυτέροις δ’ εὖτ’", None),
     ("imk-aa", 124): ("Ἑρμείας δ’ ἢν τοῖσιν", "κύπριδι κεῖνοι."),
@@ -41,6 +42,10 @@ GREEK_CUTS = {
     ("lsq-aa", 13): ("κἀγὼ παιδοφιλήσω", "ἐπωφελεῖ."),
     ("kau-ab", 31): ("ἐρωτικῶς δὲ σχόντα", "τοῦ παιδὸς"),
     ("nkm-aa", 8): ("καὶ ἑπτὰ ἐτῶν", "ἐπιδιδόναι τῶι Ἀπόλλωνι,"),
+    ("mia-ab", 7388): ("καὶ ὁ ἐπειγόμενος", None),
+    ("mia-ab", 7389): ("κεστοῦ", "πολυλογεῖ."),
+    ("mia-ab", 8370): ("παρελέξατο λάθρῃ", None),
+    ("mia-ab", 9842): ("δ’ εἰσάμενος", "εὐνῇ."),
 }
 
 
@@ -218,7 +223,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(cut_greek(wid, u.seq, u.text), verse)
             text = "\n".join(body).strip()
-            omitted = text in (OMITTED, OMITTED_PROSE)
+            omitted = text in (OMITTED, OMITTED_PROSE, OMITTED_GENERIC)
             if omitted:  # 从略的单元原文与译文都不排
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
@@ -241,7 +246,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
               "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]
-              + [f"@{u} 有部分字句涉及未成年人的性内容，原文与译文均从略" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
+              + [f"@{u} 有部分字句从略，原文与译文均不收" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
         works.append(wk)
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
