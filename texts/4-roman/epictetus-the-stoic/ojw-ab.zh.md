@@ -3,8 +3,9 @@ eul_wid: ojw-ab
 title_zh: 阿里安致路奇乌斯·格利乌斯书
 author_zh: 爱比克泰德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

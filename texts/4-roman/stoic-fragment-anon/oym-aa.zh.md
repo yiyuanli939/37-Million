@@ -3,8 +3,9 @@ eul_wid: oym-aa
 title_zh: 论标准
 author_zh: 佚名斯多亚派
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: qya-ad
 title_zh: 救主基督颂
 author_zh: 亚历山大里亚的克莱门特
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -50,7 +51,7 @@ translator: Claude (AI)
 无边的永世，
 永恒的光，
 怜悯的泉源，
-歌颂上帝者
+歌颂神者
 以端庄生活实践德性（ἀρετή），
 你是这德性的成就者。
 基督耶稣啊，

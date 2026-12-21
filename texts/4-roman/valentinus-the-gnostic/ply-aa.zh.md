@@ -3,8 +3,9 @@ eul_wid: ply-aa
 title_zh: 瓦伦提努斯颂诗
 author_zh: 诺斯替派瓦伦提努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

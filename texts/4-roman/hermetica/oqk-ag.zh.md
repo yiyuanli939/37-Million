@@ -3,8 +3,9 @@ eul_wid: oqk-ag
 title_zh: 论灵魂受身体情欲之阻
 author_zh: 赫尔墨斯文集
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

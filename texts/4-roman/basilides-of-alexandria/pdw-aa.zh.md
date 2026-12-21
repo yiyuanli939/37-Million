@@ -3,8 +3,9 @@ eul_wid: pdw-aa
 title_zh: 论无形体者
 author_zh: 亚历山大里亚的巴西利德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

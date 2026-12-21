@@ -3,8 +3,9 @@ eul_wid: nso-aa
 title_zh: 论哲学划分残篇
 author_zh: 哲学家欧德罗莫斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

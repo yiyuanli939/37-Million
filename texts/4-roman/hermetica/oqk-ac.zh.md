@@ -3,8 +3,9 @@ eul_wid: oqk-ac
 title_zh: 对神无知是最大的恶
 author_zh: 赫尔墨斯文集
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

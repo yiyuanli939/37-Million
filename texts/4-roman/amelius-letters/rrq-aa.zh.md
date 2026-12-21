@@ -3,8 +3,9 @@ eul_wid: rrq-aa
 title_zh: 阿梅利乌斯书信
 author_zh: 阿梅利乌斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

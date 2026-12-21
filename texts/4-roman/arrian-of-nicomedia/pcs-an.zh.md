@@ -3,8 +3,9 @@ eul_wid: pcs-an
 title_zh: 生平证言
 author_zh: 尼科米底亚的阿里安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

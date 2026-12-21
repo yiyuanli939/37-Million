@@ -3,8 +3,9 @@ eul_wid: pnw-ab
 title_zh: 《苏达》所录残篇
 author_zh: 斯多亚派希洛克勒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
