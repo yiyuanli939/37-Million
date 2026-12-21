@@ -12,8 +12,9 @@
 ## 记录
 
 ### 2026-12-21 V0139–V0153 线程（分支 claude/project-thread-lkqe37）
-- 已完成并排入发布：V0139、V0141–V0147。
-- 断点：V0148 起续做（V0140 单元超长，需按单元内分段翻译，放在最后）。
+- 2026-12-21 23:35 UTC：V0139–V0153 全部译审并发布（V0139、V0141 另有 n4 修订版），已同步 Hugging Face。本线程无遗留。
+- 超长单元用 `tools/pieces.py` 分节翻译和排版（V0140 msa-ab）。
+- 发布任务按 releases.txt 顺序执行，遇到第一个未译完的卷就整体失败，后面的行不会执行。
 - 工具：`tools/jobs.py` 切任务，`tools/prompts/brief.md`、`brief_review.md` 为子任务说明，`tools/assemble_vol.py` 组装，`tools/my_files.py` 列文件。
 - 从略清单见各卷 `release-notes/`。
 
