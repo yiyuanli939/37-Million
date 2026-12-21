@@ -3,12 +3,13 @@ eul_wid: fog-aa
 title_zh: 吕西阿斯德行颂
 author_zh: 米利都的菲利斯科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-〈如今〉啊，卡利俄珀的女儿、言语丰赡的弗隆提斯，
+啊，卡利俄珀的女儿、言语丰赡的弗隆提斯，〈如今〉
 你将显示，你是否有几分见识、有什么过人之处：
 因为那个已经转换成另一种形貌、
 在生命的另一重秩序中得了另一个身躯的人……
