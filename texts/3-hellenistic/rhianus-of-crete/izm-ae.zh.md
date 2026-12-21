@@ -3,8 +3,9 @@ eul_wid: izm-ae
 title_zh: 铭体诗
 author_zh: 克里特的里阿诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -22,7 +23,7 @@ translator: Claude (AI)
 常在松树旁披散她神圣的鬈发，
 常像库柏勒的阉祭司那样高声呼号，
 把沉重的声响从口中送入人耳；
-> 库柏勒：弗里吉亚的大母神，其阉祭司称“伽罗伊”，以狂舞呼号的祭仪著称。
+> 库柏勒：弗里吉亚的大母神，其阉祭司称“伽罗斯”，以狂舞呼号的祭仪著称。
 
 ### @11-12
 如今她把这头发献在山中女神的双扇门旁，

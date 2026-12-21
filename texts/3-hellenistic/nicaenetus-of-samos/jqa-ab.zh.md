@@ -3,8 +3,9 @@ eul_wid: jqa-ab
 title_zh: 铭体诗
 author_zh: 萨摩斯的尼开涅托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -19,7 +20,7 @@ translator: Claude (AI)
 
 ### @7-10
 行路人啊，我是比同的坟冢。倘若你离开托罗涅，
-前往安菲波利斯本地，
+前往安菲波利斯城中，
 请告诉尼卡戈拉斯：他唯一的儿子，
 在小山羊星西沉、斯特律蒙风劲吹之际丧了性命。
 

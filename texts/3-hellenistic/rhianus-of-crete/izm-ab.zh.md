@@ -3,8 +3,9 @@ eul_wid: izm-ab
 title_zh: 残篇
 author_zh: 克里特的里阿诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -33,8 +34,8 @@ translator: Claude (AI)
 小径，好跻身于不死者之列一同欢宴。
 然而惑乱女神阿忒以柔嫩的双足
 在众人的头顶上奔行，出人意料，无形无踪，
-有时作年轻女子，降临在年老者的过失上，
-有时又作老妪，降临在年轻者的过失上，
+有时以年轻之身，降临在陈年的过失之上，
+有时又作老妪，降临在新犯的过失之上，
 为众神之王宙斯和正义女神狄刻效力。
 
 > 阿忒：使人迷乱犯错的女神。
@@ -113,7 +114,7 @@ translator: Claude (AI)
 夏天。
 
 ### @39-41
-沿着崎岖的埃莱昂，
+沿着崎岖的埃莱翁，
 越过吕科斯的橡树林。
 
 ### @42

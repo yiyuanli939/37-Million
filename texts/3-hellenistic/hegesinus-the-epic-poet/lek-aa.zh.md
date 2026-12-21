@@ -3,8 +3,9 @@ eul_wid: lek-aa
 title_zh: 《阿提斯》伪托残篇
 author_zh: 史诗诗人赫格西诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

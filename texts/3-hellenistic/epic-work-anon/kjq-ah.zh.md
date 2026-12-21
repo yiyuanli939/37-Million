@@ -3,8 +3,9 @@ eul_wid: kjq-ah
 title_zh: 历史史诗残篇（乙）
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -14,7 +15,7 @@ translator: Claude (AI)
 仰面倒在尘埃里，翻滚之间，铜刃之下，
 脏腑从腹中迸出，流到地上。
 珀耳西诺俄斯又杀了多利奥斯、强壮的皮拉尔特斯、
-兰波斯之子、法勒罗斯和诡计多端的阿革诺尔；
+兰波斯之子法勒罗斯和诡计多端的阿革诺尔；
 埃尼奥斯则看见精通狩猎的弥马斯
 跃上尼罗河突出的高岸，
 便用铜刃刺中他头颅顶端的后脑处；

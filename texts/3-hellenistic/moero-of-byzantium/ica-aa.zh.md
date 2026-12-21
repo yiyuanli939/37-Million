@@ -3,8 +3,9 @@ eul_wid: ica-aa
 title_zh: 宙斯与狄奥尼索斯残篇
 author_zh: 拜占庭的摩伊罗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -30,7 +31,7 @@ translator: Claude (AI)
 > 鸽子（peleiades）暗指昴星团（Pleiades），其升落标志夏冬时节。
 
 ### @11-13
-葡萄串啊，你已安卧在阿佛洛狄忒这黄金的柱廊之下，
+葡萄串啊，你已安卧在黄金的阿佛洛狄忒这座柱廊之下，
 盈满着狄奥尼索斯的汁液；
 
 ### @14-15

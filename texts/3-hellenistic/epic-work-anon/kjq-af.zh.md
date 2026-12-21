@@ -3,8 +3,9 @@ eul_wid: kjq-af
 title_zh: 罗马长官颂
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -172,5 +173,5 @@ translator: Claude (AI)
 子嗣的毁灭者……
 攻城者……正如对奥德修斯……城邦；好使你
 从不堪重负的人们身上驱除苦难……
-……“
+……”
 > 得伊达弥亚：皮洛士（涅俄普托勒摩斯）之母。

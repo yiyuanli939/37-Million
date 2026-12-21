@@ -3,8 +3,9 @@ eul_wid: kjq-ae
 title_zh: 体育长官忒翁颂
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -22,8 +23,8 @@ translator: Claude (AI)
 ### @2
 主啊，就在那里，这位少年也在神圣的乡区
 倾注油泉，向市民献礼，以此尊崇你。
-忒翁啊，我们并非初次才认识你：当你在少年伙伴中
-身为青年领袖的时候；早在很久以前，我们就已
+忒翁啊，我们并不是如今才初次见识你——
+见你这位青年在少年伙伴中领头；早在很久以前，我们就已
 用你倾油的量杯涂抹身体，
 也分享过圣洁的得墨忒尔的赐礼。
 那些美好的东西，你出于友爱给了乡民；如今在这里，

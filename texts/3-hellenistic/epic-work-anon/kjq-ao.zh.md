@@ -3,8 +3,9 @@ eul_wid: kjq-ao
 title_zh: 短长格颂词
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -86,8 +87,8 @@ translator: Claude (AI)
 敏锐的心思和迅捷的口舌，
 又能耐得劳苦。……
 向众人道了珍重，
-对此人……；对于作证者，
-你并未表明那一票投错了，
+对此人……；那位作证者投下的一票，
+你并未让它显出是投错了的，
 而是身在意大利人中间，直到那位
 
 ### @19-22

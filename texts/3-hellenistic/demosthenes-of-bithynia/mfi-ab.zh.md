@@ -3,8 +3,9 @@ eul_wid: mfi-ab
 title_zh: 比提尼亚地理残篇（二）
 author_zh: 比提尼亚的德摩斯梯尼
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-3
@@ -41,8 +42,8 @@ translator: Claude (AI)
 
 ### @18-20
 一湾海水绕着石墙向内凹陷进去；看见它，你会说处处都是深深的漩涡。
-其实那是一片浅洼，并非大海深处；人们从那里
-把船驶上去，以为
+其实那是一片浅洼，并非大海深处；人们把船
+驶到那里，以为
 那是天然泊地的避风之处，却遭遇了现成的灾祸。
 
 ### @21-22

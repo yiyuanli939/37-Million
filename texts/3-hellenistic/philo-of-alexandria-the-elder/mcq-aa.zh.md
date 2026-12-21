@@ -3,8 +3,9 @@ eul_wid: mcq-aa
 title_zh: 亚伯拉罕与列祖残篇
 author_zh: 长者亚历山大里亚的斐洛
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -24,7 +25,7 @@ translator: Claude (AI)
 ### @5-8
 正当凡人之手已备好利剑，
 决意下手，呼喊喧响
-从旁聚集之时；然而他把一只
+从旁聚集之时，他却把一只
 有角的公羊交到了他手中。
 
 ### @9
@@ -46,7 +47,7 @@ translator: Claude (AI)
 ### @17-20
 对他们，那至高的伟大主宰建立了整个
 蒙福的居所，自古以来便始于亚伯拉罕、以撒
-和多子的雅各；由此又有约瑟，他是解梦者，
-在埃及的王座上作持权杖者，
+和多子的雅各；由此又有约瑟，他为埃及王座上的
+持权杖者解梦，
 在命运的洪流中暗暗
 回转着时间。

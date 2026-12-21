@@ -3,8 +3,9 @@ eul_wid: kjq-ag
 title_zh: 历史史诗残篇（甲）
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
@@ -15,9 +16,9 @@ translator: Claude (AI)
 
 ### @3-4
 平原战马都已集结——
-骑兵如此之众，涅柔斯从前在浮于海面的
-船骨之上奔驰时，连它的一点踪迹
-也不曾负载过。
+骑兵如此之众——涅柔斯从前在浮于海面的
+船骨之上，还从未负载过这样一支奔行海上的
+马队的丝毫踪迹。
 > 厄倪俄：女战神。涅赛亚：米底的平原，以产良马著称。涅柔斯：海神。
 
 ### @5

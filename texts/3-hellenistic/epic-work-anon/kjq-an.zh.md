@@ -3,8 +3,9 @@ eul_wid: kjq-an
 title_zh: 到任演说
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -59,7 +60,8 @@ translator: Claude (AI)
 无尽的岁月也不能将其磨灭。
 
 ### @15
-然而这些，我将在更宏大的歌中吟唱。五十七
+然而这些，我将在更宏大的歌中吟唱。
+〔νζ：五十七，当为行数标记〕
 
 ### @16
 三十六行残迹：

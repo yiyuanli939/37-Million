@@ -3,8 +3,9 @@ eul_wid: mfi-aa
 title_zh: 比提尼亚地理残篇（一）
 author_zh: 比提尼亚的德摩斯梯尼
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

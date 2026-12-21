@@ -3,8 +3,9 @@ eul_wid: kjq-al
 title_zh: 拟情演说练习（二）
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -43,4 +44,4 @@ translator: Claude (AI)
 求婚人的恶行……
 从我这里到此得救……
 ……
-> 菲洛提奥斯：奥德修斯家忠心的牧牛人。本段是奥德修斯向他表明身份的话。
+> 菲洛提奥斯：奥德修斯家忠心的牧牛人。本段是奥德修斯向他表明身份的话。“让你带着牛群漫游”按字面译出，与下文赐予自由之意似有抵牾。

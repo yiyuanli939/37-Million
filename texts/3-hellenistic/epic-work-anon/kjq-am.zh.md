@@ -3,8 +3,9 @@ eul_wid: kjq-am
 title_zh: 拟情演说练习（三）
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: jxs-aa
 title_zh: 铭体诗
 author_zh: 阿德拉米提昂的狄奥提摩斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
@@ -45,7 +46,7 @@ translator: Claude (AI)
 ### @23-26
 可怜的人啊！到第三个月，这苦命人便因
 灵魂忧伤、致命的消损而亡故。
-这座令人一洒再洒热泪的、纪念二人恩爱的坟墓，
+这座令人痛哭不已、纪念二人恩爱的坟墓，
 就立在平坦的三岔路口旁。
 
 ### @27-30

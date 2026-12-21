@@ -3,8 +3,9 @@ eul_wid: kjq-ar
 title_zh: 颂词
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -231,6 +231,25 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         for j in jsonl:
             f.write(json.dumps(j, ensure_ascii=False) + "\n")
     dpath.unlink()
+    # 未译、从略之处汇总成一段文字，供发布说明引用
+    skipped = []
+    for wid, lo, hi in parse_parts(v["parts"]):
+        r = man[wid]
+        path = zh_path(r["period"], r["author_slug"], wid)
+        if (only and wid not in only) or not path.exists():
+            continue
+        meta, units = zh.load(path)
+        name = f"{meta.get('author_zh', '')}《{meta.get('title_zh', wid)}》"
+        om = [f"@{a}" + (f"-{b}" if b != a else "") for a, b, t in units
+              if a >= lo and b <= hi and t.strip() == OMITTED]
+        if om:
+            skipped.append(f"{name} {'、'.join(om)}（涉及未成年人的情色内容，原文与译文均从略）")
+        if meta.get("omission_note"):
+            skipped.append(f"{name}：{meta['omission_note']}")
+    nf = out_dir / f"{vid}.notes"
+    nf.unlink(missing_ok=True)
+    if skipped:
+        nf.write_text("未译部分：" + "；".join(skipped) + "。", encoding="utf-8")
     print(f"{pdf}（{pdf.stat().st_size / 1e6:.1f} MB），{len(jsonl)} 个对齐单元")
     for m in missing:
         print("缺：", m)

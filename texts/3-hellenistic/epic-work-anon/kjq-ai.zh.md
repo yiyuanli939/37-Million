@@ -3,8 +3,9 @@ eul_wid: kjq-ai
 title_zh: 尼罗河涨水诗
 author_zh: 佚名史诗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -16,7 +17,7 @@ translator: Claude (AI)
 水势浩大的……
 ……狄奥尼索斯在盛产美葡萄的纳克索斯……
 ……甘甜的……
-……又独自把他远远拦住，
+……又独自远远拦住……，
 免得你腾涌而起时毁掉秋熟的果实……
 来吧，竖琴啊，请在大海的岸边歌唱，
 我们要在这岸边唱出歌曲的气息；
