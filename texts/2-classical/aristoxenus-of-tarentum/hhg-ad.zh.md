@@ -3,8 +3,9 @@ eul_wid: hhg-ad
 title_zh: 巴黎残篇
 author_zh: 阿里斯托克塞诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
