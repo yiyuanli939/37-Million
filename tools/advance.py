@@ -2,7 +2,7 @@
 """按卷范围做流水线编排：任务队列、组装、审校、提交推送、登记发布。供多个并行子任务使用。
 
   tools/advance.py init V0079 V0093 progress/V0079-V0093-titles.tsv   # 生成翻译任务队列
-  tools/advance.py claim            # 领取一个任务（审校优先），打印任务文件路径；队列空则打印 NONE
+  tools/advance.py claim 1t|0r      # 领取一个翻译/审校任务，打印任务文件路径；队列空则打印 NONE
   tools/advance.py done <任务文件>   # 任务完成：自检，能组装的组装、入审校队列、提交推送
   tools/advance.py recover          # 把已领取未完成的任务放回队列（中断后用）
   tools/advance.py status
@@ -78,8 +78,9 @@ def init(first, last, titles):
     print(f"{len(chunks)} 个作品/片段，{len(jobs)} 个翻译任务")
 
 
-def claim():
-    names = sorted(p.name for p in Q.iterdir())
+def claim(kind=""):
+    # kind: "1t" 只领翻译，"0r" 只领审校。同一工作者不得既译又审，保证独立审校。
+    names = sorted(p.name for p in Q.iterdir() if p.name.startswith(kind))
     if not names:
         print("NONE")
         return
@@ -199,6 +200,12 @@ def done(jobfile):
     if (CLAIMED / name).exists():
         os.rename(CLAIMED / name, DONE / name)
     advance(st)
+    if "-re" in name:  # 补审：片段已组装时重新写入
+        for wid, s, e in st["jobs"][name]:
+            c = next(c for c in st["chunks"] if c["wid"] == wid)
+            if c["stage"] == "done":
+                path, rv, author, title = write_text(st, c, True)
+                commit(f"审：{author} {title}（@{s}-{e}，补独立审校）", [path, rv])
     print("OK")
 
 
