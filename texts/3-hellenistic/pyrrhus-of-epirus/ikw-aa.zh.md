@@ -3,8 +3,9 @@ eul_wid: ikw-aa
 title_zh: 王室回忆录残篇
 author_zh: 伊庇鲁斯的皮洛士
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: kri-aa
 title_zh: 菲洛帕托尔史事残篇
 author_zh: 麦加罗波利斯的托勒密
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

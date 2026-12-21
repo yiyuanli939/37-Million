@@ -3,8 +3,9 @@ eul_wid: ipm-aa
 title_zh: 致以利亚撒书
 author_zh: 托勒密二世菲拉德尔福斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

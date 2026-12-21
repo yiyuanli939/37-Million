@@ -3,8 +3,9 @@ eul_wid: moo-aa
 title_zh: 历史残篇
 author_zh: 历史学家鲁提利乌斯·鲁弗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -26,7 +27,7 @@ translator: Claude (AI)
 同一作者《庞培传》第37章：庞培——鲁提利乌斯在《历史》中指明他的父亲是个彻头彻尾的恶人。
 
 ### @7
-雅典尼奥斯《智者之宴》第12卷：在罗马人当中，西提乌斯也因奢靡柔弱而声名狼藉，鲁提利乌斯是这样说的。
+阿特纳奥斯《宴饮丛谈》第12卷：在罗马人当中，西提乌斯也因奢靡柔弱而声名狼藉，鲁提利乌斯是这样说的。
 
 ### @8
 自述生平
