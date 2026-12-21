@@ -20,8 +20,19 @@ import parse_greek
 import zh
 
 SERIES = "古希腊文献希中对照全译"
+OMITTED = "〔此处原诗为涉及未成年人的情色内容，本书从略。〕"
 LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
+# 不翻译、不收入的原文段落：{eul_wid: [(起, 止, 说明)]}。成书、对齐数据里原位置注明。
+NOT_TRANSLATED = {
+    "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
+}
+
+
+def not_translated_note(wid, lo, hi, why):
+    return f"〔本段未翻译、未收入：{wid} @{lo}–{hi}（{why}）。原文与译文均从缺。〕"
+
+
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
              "human-reviewed": "AI 翻译、人工校订"}
 NUM = "〇一二三四五六七八九十"
@@ -81,6 +92,30 @@ def margin_labels(units, verse, first):
     return out
 
 
+def split_at(segs, kind):
+    """把 segments 按某类分隔符切开。"""
+    out = [[]]
+    for s in segs:
+        if s["k"] == kind:
+            out.append([])
+        else:
+            out[-1].append(s)
+    return out
+
+
+def align_lines(grc, zh_text):
+    """诗行、对话等原文与译文行数相同时，逐行对齐；否则整个单元左右对照。"""
+    g = [x for x in split_at(grc, "vl") if x]
+    z = [l for l in zh_text.split("\n") if l.strip()]
+    if len(g) > 1 and len(g) == len(z):
+        return list(zip(g, z))
+    return [(grc, zh_text)]
+
+
+def short_label(label):
+    return re.sub(r"^book\s+", "", label)
+
+
 def volume_titles():
     vols = read_csv(VOLUMES)
     seen, total = {}, {}
@@ -96,7 +131,7 @@ def volume_titles():
     return out
 
 
-def build(vid, out_dir, allow_partial, only=None):
+def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
     vols = {v["volume"]: v for v in read_csv(VOLUMES)}
     man = {r["eul_wid"]: r for r in read_csv(MANIFEST)}
     v = vols[vid]
@@ -117,12 +152,28 @@ def build(vid, out_dir, allow_partial, only=None):
         src = parse_greek.load(wid).units
         path = zh_path(r["period"], r["author_slug"], wid)
         meta, units = zh.load(path) if path.exists() else ({}, [])
+        if skip_untranslated and not units:
+            continue
         status = meta.get("status", "draft")
         statuses.add(status)
         verse = r["format"] == "Verse"
         rows, wnotes, done = [], [], set()
+        skips = [x for x in NOT_TRANSLATED.get(wid, []) if x[0] <= hi and x[1] >= lo]
+        pending = list(skips)
         for a, b, t in units:
             if b < lo or a > hi:
+                continue
+            skip = next((x for x in skips if a <= x[1] and b >= x[0]), None)
+            if skip:  # 整段只在原位置留一条说明
+                done.update(range(a, b + 1))
+                if skip in pending:
+                    pending.remove(skip)
+                    x, y, why = skip
+                    msg = not_translated_note(wid, x, y, why)
+                    rows.append({"margin": [], "start": True, "grc": [{"k": "t", "v": "〔原文从缺〕"}],
+                                 "zh": msg, "anchor": "", "notes": []})
+                    jsonl.append({"eul_wid": wid, "unit": f"{x}-{y}", "labels": [], "grc": "",
+                                  "zh": msg, "status": "not-translated", "volume": vid})
                 continue
             body, nts = [], []
             for line in t.split("\n"):
@@ -140,12 +191,20 @@ def build(vid, out_dir, allow_partial, only=None):
                 if i:
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
-                    grc.append({"k": "vn", "v": labels[i]})
+                    grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
-            rows.append({"margin": [] if verse else labels, "first": us[0].label, "grc": grc,
-                         "zh": "\n".join(body).strip(), "notes": [str(n) for n in nts]})
+            text = "\n".join(body).strip()
+            omitted = text == OMITTED
+            if omitted:  # 从略的单元原文与译文都不排
+                grc = [{"k": "t", "v": "〔原文从略〕"}]
+            unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
+            pairs = align_lines(grc, text)
+            for i, (g, z) in enumerate(pairs):
+                rows.append({"margin": [short_label(x) for x in labels] if i == 0 and not verse else [],
+                             "start": i == 0, "grc": g, "zh": z, "anchor": "",
+                             "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted else "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
@@ -156,29 +215,34 @@ def build(vid, out_dir, allow_partial, only=None):
         wk = {"eul_wid": wid, "author_zh": meta.get("author_zh", r["author_en"]),
               "title_zh": tz, "author_grc": r["author_grc"], "title_grc": r["work_grc"],
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
-              "status_zh": STATUS_ZH.get(status, status), "rows": rows}
+              "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
+              "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]}
         works.append(wk)
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
     if missing and not allow_partial:
         sys.exit("本卷尚未译完：\n" + "\n".join(missing))
-    # 专名索引：中文译名在本卷译文中出现的
-    index = []
+    # 专名索引：中文译名在本卷译文中出现的位置（页码由排版模板计算）
+    all_rows = [row for w in works for row in w["rows"]]
+    entries = {}
     for e in names:
         key = re.sub(r"（.*?）", "", e["中文"])
         if len(key) < 2:
             continue
-        where = []
-        for w in works:
-            for row in w["rows"]:
-                if key in row["zh"]:
-                    where.append(f"《{w['title_zh']}》{row['first']}")
-                    break
-        if where:
-            index.append({"zh": e["中文"], "grc": e["希腊文"], "where": "；".join(where[:4])})
-    index.sort(key=lambda e: e["zh"].encode("gb18030"))
+        if e["中文"] in entries:
+            if e["希腊文"] not in entries[e["中文"]]["grc"]:
+                entries[e["中文"]]["grc"].append(e["希腊文"])
+            continue
+        hits = [i for i, row in enumerate(all_rows) if key in row["zh"]]
+        if hits:
+            for i in hits:
+                all_rows[i]["anchor"] = f"r{i}"
+            entries[e["中文"]] = {"zh": e["中文"], "grc": [e["希腊文"]], "at": [f"r{i}" for i in hits]}
+    index = sorted(entries.values(), key=lambda e: e["zh"].encode("gb18030"))
+    for e in index:
+        e["grc"] = "、".join(e["grc"][:3])
     data = {"volume": vid, "title": title, "series": SERIES, "period_zh": PERIOD_ZH[v["period"]],
-            "source_commit": commit, "license": LICENSE, "works": works, "notes": notes,
+            "source_commit": commit, "license": LICENSE, "works": works,
             "index": index, "human_reviewed": "human-reviewed" in statuses}
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -203,8 +267,9 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "out"))
     ap.add_argument("--allow-partial", action="store_true")
     ap.add_argument("--only", nargs="*", help="只排这些作品（试样用）")
+    ap.add_argument("--skip-untranslated", action="store_true", help="跳过尚无译文的作品（试样用）")
     a = ap.parse_args()
-    build(a.volume, a.out, a.allow_partial, set(a.only or []))
+    build(a.volume, a.out, a.allow_partial, set(a.only or []), a.skip_untranslated)
 
 
 if __name__ == "__main__":
