@@ -3,8 +3,9 @@ eul_wid: okg-bk
 title_zh: 伯里克利与费边·马克西穆斯合论
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

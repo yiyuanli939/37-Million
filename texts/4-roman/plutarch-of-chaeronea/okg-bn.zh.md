@@ -3,8 +3,9 @@ eul_wid: okg-bn
 title_zh: 客蒙与卢库卢斯合论
 author_zh: 普鲁塔克
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
