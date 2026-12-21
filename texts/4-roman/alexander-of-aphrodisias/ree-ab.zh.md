@@ -3,12 +3,13 @@ eul_wid: ree-ab
 title_zh: 论家政生活残篇
 author_zh: 阿佛洛狄西亚的亚历山大（二）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-《牧羊人》
+《牧山羊人》
 
 ### @2
 《狄奥尼索斯》
@@ -24,10 +25,10 @@ translator: Claude (AI)
 
 ### @5
 明天我得去弄一个吹笛女来；
-还要雇一个摆席的和一个厨师；
+还要雇一个摆席的、一个做糕点的；
 主人就是为这事把我从乡下打发来的。
 
-> 厨师：原文用词泛指手艺人，在宴席语境中指掌厨者。
+> 做糕点的：原文 δημιουργός 泛指手艺人，在宴席语境中指制作甜食糕饼者。
 
 ### @6
 《提戈尼翁》
