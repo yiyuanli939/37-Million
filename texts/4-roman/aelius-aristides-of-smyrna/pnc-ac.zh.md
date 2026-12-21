@@ -3,8 +3,9 @@ eul_wid: pnc-ac
 title_zh: 论神与人的本性
 author_zh: 埃利乌斯·阿里斯提德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

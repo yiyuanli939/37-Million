@@ -3,8 +3,9 @@ eul_wid: nxo-aa
 title_zh: 初阶练习
 author_zh: 埃利乌斯·忒翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: qtk-aa
 title_zh: 博斯普鲁斯溯航记
 author_zh: 拜占庭的狄奥尼修斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

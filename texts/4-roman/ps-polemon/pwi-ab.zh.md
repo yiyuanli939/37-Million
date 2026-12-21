@@ -3,8 +3,9 @@ eul_wid: pwi-ab
 title_zh: 相面术
 author_zh: 伪波勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

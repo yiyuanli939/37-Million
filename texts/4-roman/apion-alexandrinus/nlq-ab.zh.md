@@ -3,8 +3,9 @@ eul_wid: nlq-ab
 title_zh: 荷马词语释义（乙本）
 author_zh: 阿庇翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

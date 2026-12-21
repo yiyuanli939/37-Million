@@ -3,8 +3,9 @@ eul_wid: qko-aa
 title_zh: 论思想辞格与措辞辞格
 author_zh: 努墨尼奥斯之子亚历山大
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

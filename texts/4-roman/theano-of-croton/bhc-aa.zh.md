@@ -3,8 +3,9 @@ eul_wid: bhc-aa
 title_zh: 毕达哥拉斯派教导与书信
 author_zh: 克罗顿的忒阿诺
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

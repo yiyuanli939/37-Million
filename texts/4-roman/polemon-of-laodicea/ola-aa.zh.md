@@ -3,8 +3,9 @@ eul_wid: ola-aa
 title_zh: 证言与残篇
 author_zh: 波勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

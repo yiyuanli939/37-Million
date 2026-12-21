@@ -3,8 +3,9 @@ eul_wid: pwi-aa
 title_zh: 相面术（阿达曼提奥斯节要本）
 author_zh: 伪波勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

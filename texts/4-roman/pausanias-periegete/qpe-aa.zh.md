@@ -3,8 +3,9 @@ eul_wid: qpe-aa
 title_zh: 阿提卡语词汇编
 author_zh: 语法学家保萨尼阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

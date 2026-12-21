@@ -3,8 +3,9 @@ eul_wid: pza-ab
 title_zh: 毕达哥拉斯派格言（乙本）
 author_zh: 毕达哥拉斯派
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

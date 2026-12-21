@@ -3,8 +3,9 @@ eul_wid: rna-aa
 title_zh: 《捕鸟术》释义
 author_zh: 亚历山大里亚的狄奥尼修斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: ozg-ab
 title_zh: 演说辞
 author_zh: 劳迪西亚的波勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

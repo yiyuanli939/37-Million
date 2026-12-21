@@ -3,8 +3,9 @@ eul_wid: nos-aa
 title_zh: 论闪电残篇
 author_zh: 哲学家米隆
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

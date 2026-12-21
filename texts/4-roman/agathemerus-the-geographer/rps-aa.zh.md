@@ -3,8 +3,9 @@ eul_wid: rps-aa
 title_zh: 地理学纲要
 author_zh: 阿伽忒墨罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: quo-aa
 title_zh: 渔人书简
 author_zh: 阿尔基弗戎
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

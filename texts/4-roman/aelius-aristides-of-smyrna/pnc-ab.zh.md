@@ -3,8 +3,9 @@ eul_wid: pnc-ab
 title_zh: 基督教护教残篇
 author_zh: 埃利乌斯·阿里斯提德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

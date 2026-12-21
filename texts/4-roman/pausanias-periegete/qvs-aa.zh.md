@@ -3,8 +3,9 @@ eul_wid: qvs-aa
 title_zh: 希腊志
 author_zh: 保萨尼阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

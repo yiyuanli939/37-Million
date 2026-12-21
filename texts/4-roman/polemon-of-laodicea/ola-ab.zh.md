@@ -3,8 +3,9 @@ eul_wid: ola-ab
 title_zh: 论雅典卫城
 author_zh: 波勒蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

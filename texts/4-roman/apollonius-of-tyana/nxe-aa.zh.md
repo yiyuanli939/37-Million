@@ -3,8 +3,9 @@ eul_wid: nxe-aa
 title_zh: 论昼夜时辰
 author_zh: 提亚纳的阿波罗尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

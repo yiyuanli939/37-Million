@@ -3,8 +3,9 @@ eul_wid: que-aa
 title_zh: 琉基佩与克莱托丰
 author_zh: 阿喀琉斯·塔提奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

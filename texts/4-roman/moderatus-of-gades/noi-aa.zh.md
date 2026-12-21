@@ -3,8 +3,9 @@ eul_wid: noi-aa
 title_zh: 论毕达哥拉斯派数论
 author_zh: 加得拉的摩德拉图斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

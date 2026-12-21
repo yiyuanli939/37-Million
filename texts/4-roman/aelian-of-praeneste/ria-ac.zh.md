@@ -3,8 +3,9 @@ eul_wid: ria-ac
 title_zh: 杂史
 author_zh: 埃利安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
