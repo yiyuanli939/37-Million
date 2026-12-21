@@ -1,6 +1,6 @@
 ---
 eul_wid: hfi-aa
-title_zh: 控勒奥克拉忒斯
+title_zh: 控勒奥克拉特斯
 author_zh: 吕库尔戈斯
 source_commit: 6466091
 status: reviewed

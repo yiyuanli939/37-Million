@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-aq
-title_zh: 控阿尔喀比亚德擅离队列
+title_zh: 控阿尔基比亚德擅离队列
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed

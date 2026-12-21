@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-ab
-title_zh: 为曼提忒奥斯在议事会受审查辩护
+title_zh: 为曼提特奥斯在议事会受审查辩护
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed

@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-ac
-title_zh: 控厄庇克拉忒斯及同行使节（结语）
+title_zh: 控埃皮克拉特斯及同行使节（结语）
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed

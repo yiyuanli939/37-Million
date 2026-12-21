@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-ax
-title_zh: 控菲隆（资格审查）
+title_zh: 控斐洛（资格审查）
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: draft

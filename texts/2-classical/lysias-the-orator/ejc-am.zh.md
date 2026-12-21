@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-am
-title_zh: 为杀厄剌托斯忒涅斯辩护
+title_zh: 为杀埃拉托色尼辩护
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed

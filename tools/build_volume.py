@@ -81,6 +81,30 @@ def margin_labels(units, verse, first):
     return out
 
 
+def split_at(segs, kind):
+    """把 segments 按某类分隔符切开。"""
+    out = [[]]
+    for s in segs:
+        if s["k"] == kind:
+            out.append([])
+        else:
+            out[-1].append(s)
+    return out
+
+
+def align_lines(grc, zh_text):
+    """诗行、对话等原文与译文行数相同时，逐行对齐；否则整个单元左右对照。"""
+    g = [x for x in split_at(grc, "vl") if x]
+    z = [l for l in zh_text.split("\n") if l.strip()]
+    if len(g) > 1 and len(g) == len(z):
+        return list(zip(g, z))
+    return [(grc, zh_text)]
+
+
+def short_label(label):
+    return re.sub(r"^book\s+", "", label)
+
+
 def volume_titles():
     vols = read_csv(VOLUMES)
     seen, total = {}, {}
@@ -142,10 +166,15 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                 if i:
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
-                    grc.append({"k": "vn", "v": labels[i]})
+                    grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
-            rows.append({"margin": [] if verse else labels, "first": us[0].label, "grc": grc,
-                         "zh": "\n".join(body).strip(), "notes": [str(n) for n in nts]})
+            text = "\n".join(body).strip()
+            unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
+            pairs = align_lines(grc, text)
+            for i, (g, z) in enumerate(pairs):
+                rows.append({"margin": [short_label(x) for x in labels] if i == 0 and not verse else [],
+                             "start": i == 0, "grc": g, "zh": z, "anchor": "",
+                             "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
                           "grc": "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
@@ -158,29 +187,33 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         wk = {"eul_wid": wid, "author_zh": meta.get("author_zh", r["author_en"]),
               "title_zh": tz, "author_grc": r["author_grc"], "title_grc": r["work_grc"],
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
-              "status_zh": STATUS_ZH.get(status, status), "rows": rows}
+              "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows}
         works.append(wk)
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
     if missing and not allow_partial:
         sys.exit("本卷尚未译完：\n" + "\n".join(missing))
-    # 专名索引：中文译名在本卷译文中出现的
-    index = []
+    # 专名索引：中文译名在本卷译文中出现的位置（页码由排版模板计算）
+    all_rows = [row for w in works for row in w["rows"]]
+    entries = {}
     for e in names:
         key = re.sub(r"（.*?）", "", e["中文"])
         if len(key) < 2:
             continue
-        where = []
-        for w in works:
-            for row in w["rows"]:
-                if key in row["zh"]:
-                    where.append(f"《{w['title_zh']}》{row['first']}")
-                    break
-        if where:
-            index.append({"zh": e["中文"], "grc": e["希腊文"], "where": "；".join(where[:4])})
-    index.sort(key=lambda e: e["zh"].encode("gb18030"))
+        if e["中文"] in entries:
+            if e["希腊文"] not in entries[e["中文"]]["grc"]:
+                entries[e["中文"]]["grc"].append(e["希腊文"])
+            continue
+        hits = [i for i, row in enumerate(all_rows) if key in row["zh"]]
+        if hits:
+            for i in hits:
+                all_rows[i]["anchor"] = f"r{i}"
+            entries[e["中文"]] = {"zh": e["中文"], "grc": [e["希腊文"]], "at": [f"r{i}" for i in hits]}
+    index = sorted(entries.values(), key=lambda e: e["zh"].encode("gb18030"))
+    for e in index:
+        e["grc"] = "、".join(e["grc"][:3])
     data = {"volume": vid, "title": title, "series": SERIES, "period_zh": PERIOD_ZH[v["period"]],
-            "source_commit": commit, "license": LICENSE, "works": works, "notes": notes,
+            "source_commit": commit, "license": LICENSE, "works": works,
             "index": index, "human_reviewed": "human-reviewed" in statuses}
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-aj
-title_zh: 控阿尔喀比亚德逃避兵役
+title_zh: 控阿尔基比亚德逃避兵役
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed

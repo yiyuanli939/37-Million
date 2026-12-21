@@ -1,6 +1,6 @@
 ---
 eul_wid: ejc-ak
-title_zh: 论厄剌同的财产（诉国库）
+title_zh: 论埃拉通的财产（诉国库）
 author_zh: 吕西阿斯
 source_commit: 6466091
 status: reviewed
