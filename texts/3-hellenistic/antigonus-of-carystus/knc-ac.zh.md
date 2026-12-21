@@ -3,8 +3,9 @@ eul_wid: knc-ac
 title_zh: 铭体诗
 author_zh: 卡律斯托斯的安提戈诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -16,5 +17,5 @@ translator: Claude (AI)
 > 这是为酒器上的银蛙所作的铭体诗。宁芙代指水，吕埃奥斯即酒神狄奥尼索斯，代指酒。
 
 ### @2
-我终于迟迟地向狄奥尼索斯纵情欢游。唉，那些喝水的人，
+我很晚才向狄奥尼索斯纵情欢游。唉，那些喝水的人，
 以清醒的方式发着疯狂，究竟是些什么人啊！

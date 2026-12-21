@@ -3,8 +3,9 @@ eul_wid: iru-aa
 title_zh: 致尤利安书
 author_zh: 阿拉托斯传记与导论
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

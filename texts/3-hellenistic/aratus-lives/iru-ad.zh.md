@@ -3,8 +3,9 @@ eul_wid: iru-ad
 title_zh: 阿拉托斯解说导言
 author_zh: 阿拉托斯传记与导论
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

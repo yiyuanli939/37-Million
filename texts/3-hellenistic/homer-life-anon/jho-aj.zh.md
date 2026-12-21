@@ -3,8 +3,9 @@ eul_wid: jho-aj
 title_zh: 论荷马（一）
 author_zh: 荷马传记（佚名）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -23,7 +24,7 @@ translator: Claude (AI)
 当你从少年们的口中听到一首用曲折言辞
 　唱出的难解之歌而不能领会之时。
 你分得了双重的生命命运：一重是
-　两个太阳之光黯淡的命，另一重与不死者等分，
+　使你的两个太阳黯淡无光的命，另一重与不死者等分，
 生时与死后皆然；死后你仍将长久不老。”
 > “两个太阳”指双目。
 
