@@ -3,8 +3,9 @@ eul_wid: oaq-aa
 title_zh: 论远征埃雷特里亚（残篇）
 author_zh: 吕萨尼亚斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
