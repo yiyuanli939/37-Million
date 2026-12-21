@@ -3,15 +3,16 @@ eul_wid: hai-aa
 title_zh: 医师誓言
 author_zh: 佚名
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
 医师誓词
 
 ### @2
-我以无玷的声音，指那位大神本身起誓：
+我以无玷的声音，指着那位大神本身起誓：
 无论异乡人还是本邦人，我都不用疾病加害，
 不做致人毁灭的勾当；
 任何人也不能用礼物劝动我，去犯那令人痛心的过错，
