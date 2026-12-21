@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: release
+  group: release-v0024-v0030   # 独立分组：共用分组时排队任务会被别的分支顶掉
   cancel-in-progress: false
 
 jobs:
