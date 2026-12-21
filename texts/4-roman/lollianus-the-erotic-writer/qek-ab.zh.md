@@ -3,9 +3,8 @@ eul_wid: qek-ab
 title_zh: 腓尼基纪事（次要残片）
 author_zh: 洛利阿诺斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

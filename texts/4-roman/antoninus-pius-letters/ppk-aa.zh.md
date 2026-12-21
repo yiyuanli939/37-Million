@@ -3,9 +3,8 @@ eul_wid: ppk-aa
 title_zh: 致亚细亚公会书
 author_zh: 安东尼·庇护
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

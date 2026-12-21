@@ -3,9 +3,8 @@ eul_wid: rto-aa
 title_zh: 失题作品残篇
 author_zh: 佚名戏拟诗
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

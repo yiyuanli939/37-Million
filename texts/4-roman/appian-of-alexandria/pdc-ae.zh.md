@@ -3,9 +3,8 @@ eul_wid: pdc-ae
 title_zh: 萨姆尼特事略
 author_zh: 亚历山大里亚的阿庇安
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

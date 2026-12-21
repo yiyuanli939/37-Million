@@ -3,9 +3,8 @@ eul_wid: rui-aa
 title_zh: 颂扬皇帝残篇
 author_zh: 佚名抒情拟剧
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

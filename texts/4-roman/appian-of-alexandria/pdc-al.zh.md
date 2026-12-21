@@ -3,9 +3,8 @@ eul_wid: pdc-al
 title_zh: 汉尼拔战争
 author_zh: 亚历山大里亚的阿庇安
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

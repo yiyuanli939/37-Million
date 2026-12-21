@@ -3,9 +3,8 @@ eul_wid: npw-aa
 title_zh: 凯瑞阿斯与卡利罗厄
 author_zh: 阿佛罗狄西亚的卡里同
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

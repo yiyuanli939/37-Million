@@ -3,9 +3,8 @@ eul_wid: qja-ab
 title_zh: 为德墨特里奥斯所制药方
 author_zh: 拜占庭的阿格拉伊阿斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

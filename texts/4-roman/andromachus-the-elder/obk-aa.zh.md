@@ -3,9 +3,8 @@ eul_wid: obk-aa
 title_zh: 解毒剂颂（献尼禄）
 author_zh: 老安德罗玛科斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4

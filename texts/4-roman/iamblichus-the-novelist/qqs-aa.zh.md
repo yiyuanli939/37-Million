@@ -3,9 +3,8 @@ eul_wid: qqs-aa
 title_zh: 巴比伦故事
 author_zh: 扬布利科斯（小说家）
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

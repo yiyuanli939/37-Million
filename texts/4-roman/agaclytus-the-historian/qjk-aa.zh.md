@@ -3,9 +3,8 @@ eul_wid: qjk-aa
 title_zh: 论奥林匹亚的献品
 author_zh: 阿伽克吕托斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
