@@ -1,7 +1,7 @@
 ---
 eul_wid: kqe-ab
 title_zh: 论火海残篇
-author_zh: 赫革西阿那克斯
+author_zh: 赫革西阿纳克斯
 source_commit: 6466091
 status: draft
 translator: Claude (AI)
@@ -14,4 +14,4 @@ translator: Claude (AI)
 
 ### @2
 或者是迎面汹涌的大海巨浪，
-映成影像，现在火焰燃烧的明镜里。
+映成影像，显现在火焰燃烧的明镜里。

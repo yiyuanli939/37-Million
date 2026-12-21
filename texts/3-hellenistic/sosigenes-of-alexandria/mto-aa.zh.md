@@ -1,7 +1,7 @@
 ---
 eul_wid: mto-aa
 title_zh: 索西革涅斯（证言）
-author_zh: 索西吉尼斯
+author_zh: 索西革涅斯
 source_commit: 6466091
 status: draft
 translator: Claude (AI)
