@@ -3,8 +3,9 @@ eul_wid: fws-aa
 title_zh: 医师墨涅克拉底
 author_zh: 墨涅克拉底
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -14,3 +15,6 @@ translator: Claude (AI)
 
 ### @2
 你统治马其顿，我统治医术。你能够随心所欲地使健康的人丧命；我却能救治病人，并使听从我的强健之人不生疾病，一直活到老年。因此，护卫你的是马其顿人，护卫我的则是那些将要成为神的人；因为是我，宙斯，赐给他们生命。
+
+
+> 文字游戏：希腊语“宙斯”（Ζεύς）与“生活”（ζῆν）相牵合，故自称宙斯者说自己赐人生命。
