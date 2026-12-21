@@ -18,7 +18,7 @@ from common import MANIFEST, ROOT, VOLUMES, parse_parts, read_csv, zh_path
 import parse_greek
 import zh
 
-REASON = ("涉及对未成年人的性描写，编者选择不复制原文、不翻译；并非原文残缺、辨读困难或漏译。"
+REASON = ("涉及对未成年人的性描写，或露骨的乱伦、性暴力描写，编者选择不复制原文、不翻译；并非原文残缺、辨读困难或漏译。"
           "研究者可据所列出处查阅学术版本")
 # V0007 的整段从略（原文与译文都从缺），单元里没有占位行
 BLOCKS = {"ajg-aa": [(16517, 17790)]}
