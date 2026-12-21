@@ -3,8 +3,9 @@ eul_wid: bww-be
 title_zh: 论痔疮
 author_zh: 希波克拉底及希波克拉底文集
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
