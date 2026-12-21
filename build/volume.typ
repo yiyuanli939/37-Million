@@ -172,7 +172,10 @@
 }
 #for g in groups {
   block(above: 1.1em, below: 0.6em, sticky: true, text(weight: "bold", g.author))
-  for (i, w) in g.works { toc-line(label("w" + str(i)), [《#w.title_zh》#range-of(w)], indent: 1.5em) }
+  for (i, w) in g.works {
+    toc-line(label("w" + str(i)), [《#w.title_zh》#range-of(w)], indent: 1.5em)
+    for o in w.omitted { block(above: 0.4em, below: 0.5em, inset: (left: 2.5em), text(size: 8pt, fill: accent, o)) }
+  }
 }
 #if data.index.len() > 0 { v(0.8em); toc-line(<back-start>, [*专名索引*]) }
 
