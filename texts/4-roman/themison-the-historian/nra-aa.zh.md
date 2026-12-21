@@ -1,10 +1,11 @@
 ---
 eul_wid: nra-aa
 title_zh: 论帕列涅赛会（残篇）
-author_zh: 忒米宋
+author_zh: 忒弥松
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

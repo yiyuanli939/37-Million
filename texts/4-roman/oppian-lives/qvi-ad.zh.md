@@ -1,10 +1,11 @@
 ---
 eul_wid: qvi-ad
-title_zh: 奥皮安传（乙本）
-author_zh: 奥皮安传记
+title_zh: 奥庇安传（乙本）
+author_zh: 奥庇安传记
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

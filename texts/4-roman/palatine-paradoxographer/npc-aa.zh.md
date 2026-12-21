@@ -3,12 +3,13 @@ eul_wid: npc-aa
 title_zh: 奇事集（残篇）
 author_zh: 帕拉蒂尼悖异志作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-帕拉丁奇闻录作者
+帕拉蒂尼悖异志作者
 鹰生病时吃乌龟，便能痊愈；它还喝血。
 猫头鹰想防止蚂蚁伤害自己的雏鸟，便在巢里放一颗蝙蝠的心，因为把蝙蝠心放在蚂蚁上面，蚂蚁连巢穴也要抛弃。
 有一种动物因其颜色而叫作“黄疸鸟”；患黄疸病的人如果看见它，病立刻就会退去。

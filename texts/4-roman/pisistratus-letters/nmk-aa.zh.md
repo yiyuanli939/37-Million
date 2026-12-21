@@ -3,8 +3,9 @@ eul_wid: nmk-aa
 title_zh: 庇西特拉图自辩书
 author_zh: 庇西特拉图书信
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

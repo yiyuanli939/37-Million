@@ -3,8 +3,9 @@ eul_wid: psm-aa
 title_zh: 历史与修辞残篇
 author_zh: 米蒂利尼的波塔蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

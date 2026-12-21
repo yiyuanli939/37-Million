@@ -1,10 +1,11 @@
 ---
 eul_wid: qvi-ab
 title_zh: 策策斯所撰传记
-author_zh: 奥皮安传记
+author_zh: 奥庇安传记
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
