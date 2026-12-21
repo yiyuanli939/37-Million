@@ -168,6 +168,12 @@ def review_jobs(st, c):
     files = []
     for s, e, w in c["segs"]:
         seg = seg_path(wid, s, e, "zh.md")
+        if "从略未译：翻译时" in seg.read_text(encoding="utf-8"):
+            # 未翻译的占位段不送审校，记为已完成
+            name = f"0r-{c['vol']}-{wid}-skip{s}"
+            st["jobs"][name] = [[wid, s, e]]
+            st["done"].append(name)
+            continue
         p = batch.fill(tpl, ROOT=ROOT, AUTHOR=author, TITLE=title, WID=wid, START=s, END=e,
                        FILE=seg, REVIEW=seg_path(wid, s, e, "review.md"))
         p = p.replace(f"python3 {ROOT}/tools/check.py {seg}",
