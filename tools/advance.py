@@ -245,6 +245,14 @@ def advance(st):
     vols = sorted({c["vol"] for c in st["chunks"]})
     for v in vols:
         if v not in st["released"] and all(c["stage"] == "done" for c in st["chunks"] if c["vol"] == v):
+            # 发布前按全书定名统一本卷译名
+            paths = []
+            for c in st["chunks"]:
+                if c["vol"] == v:
+                    r = batch.man(c["wid"])
+                    paths.append(str(zh_path(r["period"], r["author_slug"], c["wid"])))
+            subprocess.run([sys.executable, str(ROOT / "tools/apply_names.py"), *sorted(set(paths))], capture_output=True)
+            commit(f"{v} 译名按定名表统一", sorted(set(paths)))
             f = ROOT / "releases.txt"
             f.write_text(f.read_text(encoding="utf-8").rstrip("\n") + f"\n{v}\n", encoding="utf-8")
             st["released"].append(v)
