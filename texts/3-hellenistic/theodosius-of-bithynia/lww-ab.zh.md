@@ -3,8 +3,9 @@ eul_wid: lww-ab
 title_zh: 论居住地
 author_zh: 比提尼亚的狄奥多西
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

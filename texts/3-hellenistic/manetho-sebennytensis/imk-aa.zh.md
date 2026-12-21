@@ -3,8 +3,9 @@ eul_wid: imk-aa
 title_zh: 星效篇
 author_zh: 塞本尼托斯的曼涅托
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

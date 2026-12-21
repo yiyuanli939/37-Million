@@ -3,8 +3,9 @@ eul_wid: lwc-aa
 title_zh: 埃及生活残篇
 author_zh: 尼西亚的希帕科斯（二世）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

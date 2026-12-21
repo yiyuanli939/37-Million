@@ -3,8 +3,9 @@ eul_wid: jhe-aa
 title_zh: 备战与攻城术
 author_zh: 拜占庭的斐洛
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

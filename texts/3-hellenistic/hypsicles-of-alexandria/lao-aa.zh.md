@@ -3,8 +3,9 @@ eul_wid: lao-aa
 title_zh: 《几何原本》第十四卷
 author_zh: 许普西克勒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

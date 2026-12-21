@@ -3,8 +3,9 @@ eul_wid: leu-ab
 title_zh: 论黄道十二宫
 author_zh: 巴比伦的透克罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

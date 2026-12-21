@@ -3,8 +3,9 @@ eul_wid: kle-aa
 title_zh: 圆锥曲线论
 author_zh: 佩尔加的阿波罗尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

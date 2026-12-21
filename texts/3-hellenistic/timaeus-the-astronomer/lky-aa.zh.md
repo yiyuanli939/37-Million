@@ -3,8 +3,9 @@ eul_wid: lky-aa
 title_zh: 论逃奴与盗贼残篇
 author_zh: 天文学家蒂迈欧
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
