@@ -18,8 +18,8 @@ from common import MANIFEST, ROOT, VOLUMES, parse_parts, read_csv, zh_path
 import parse_greek
 import zh
 
-REASON = ("涉及本书不收的性描写（对象为未成年人或年龄不明者，或为亲属之间、强迫情形），"
-          "编者选择不复制原文、不翻译；并非原文残缺、辨读困难或漏译。研究者可据所列出处查阅学术版本")
+REASON = ("涉及未成年人、亲属之间或强迫下的性内容，编者选择不复制原文、不翻译；并非原文残缺、辨读困难或漏译。"
+          "研究者可据所列出处查阅学术版本")
 # V0007 的整段从略（原文与译文都从缺），单元里没有占位行
 BLOCKS = {"ajg-aa": [(16517, 17790)]}
 # 单元里只删去个别语句的几处（记在各分支 build_volume.py 的切割表里）
@@ -34,7 +34,7 @@ def is_omitted(text):
 
 def is_partial(text):
     """单元内部分从略：译者在页下注里说明了原因。"""
-    return any(l.startswith("> ") and "从略" in l and re.search("未成年|少年|情色|孩童|乱伦|性暴力|亲属", l)
+    return any(l.startswith("> ") and "从略" in l and re.search("未成年|少年|情色|性行为|性企图|亲属间|乱伦|性暴力|孩童|亲属", l)
                for l in text.split("\n"))
 
 
