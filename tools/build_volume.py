@@ -23,6 +23,16 @@ SERIES = "古希腊文献希中对照全译"
 OMITTED = "〔此处原诗为涉及未成年人的情色内容，本书从略。〕"
 LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
+# 不翻译、不收入的原文段落：{eul_wid: [(起, 止, 说明)]}。成书、对齐数据里原位置注明。
+NOT_TRANSLATED = {
+    "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
+}
+
+
+def not_translated_note(wid, lo, hi, why):
+    return f"〔本段未翻译、未收入：{wid} @{lo}–{hi}（{why}）。原文与译文均从缺。〕"
+
+
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
              "human-reviewed": "AI 翻译、人工校订"}
 NUM = "〇一二三四五六七八九十"
@@ -148,8 +158,22 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         statuses.add(status)
         verse = r["format"] == "Verse"
         rows, wnotes, done = [], [], set()
+        skips = [x for x in NOT_TRANSLATED.get(wid, []) if x[0] <= hi and x[1] >= lo]
+        pending = list(skips)
         for a, b, t in units:
             if b < lo or a > hi:
+                continue
+            skip = next((x for x in skips if a <= x[1] and b >= x[0]), None)
+            if skip:  # 整段只在原位置留一条说明
+                done.update(range(a, b + 1))
+                if skip in pending:
+                    pending.remove(skip)
+                    x, y, why = skip
+                    msg = not_translated_note(wid, x, y, why)
+                    rows.append({"margin": [], "start": True, "grc": [{"k": "t", "v": "〔原文从缺〕"}],
+                                 "zh": msg, "anchor": "", "notes": []})
+                    jsonl.append({"eul_wid": wid, "unit": f"{x}-{y}", "labels": [], "grc": "",
+                                  "zh": msg, "status": "not-translated", "volume": vid})
                 continue
             body, nts = [], []
             for line in t.split("\n"):
@@ -170,7 +194,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
             text = "\n".join(body).strip()
-            omitted = text == OMITTED or (text.startswith("〔") and text.endswith("本书全卷从略。〕"))
+            omitted = text == OMITTED
             if omitted:  # 从略的单元原文与译文都不排
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
@@ -191,7 +215,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         wk = {"eul_wid": wid, "author_zh": meta.get("author_zh", r["author_en"]),
               "title_zh": tz, "author_grc": r["author_grc"], "title_grc": r["work_grc"],
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
-              "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows}
+              "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
+              "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]}
         works.append(wk)
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
