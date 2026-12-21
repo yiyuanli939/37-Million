@@ -1,6 +1,6 @@
 ---
 eul_wid: okg-ei
-title_zh: 厄帕米农达与西庇阿残篇
+title_zh: 普鲁塔克残篇
 author_zh: 普鲁塔克
 source_commit: 6466091
 status: draft

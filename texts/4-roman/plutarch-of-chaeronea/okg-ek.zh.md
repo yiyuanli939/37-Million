@@ -1,6 +1,6 @@
 ---
 eul_wid: okg-ek
-title_zh: 马尔凯路斯传
+title_zh: 马凯鲁斯传
 author_zh: 普鲁塔克
 source_commit: 6466091
 status: draft
