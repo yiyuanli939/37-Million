@@ -1,5 +1,7 @@
 ---
 eul_wid: ldg-ab
+title_zh: 通史
+author_zh: 波利比乌斯
 source_commit: 6466091
 status: draft
 translator: Claude (AI)
