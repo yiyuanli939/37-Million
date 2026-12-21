@@ -3,8 +3,9 @@ eul_wid: ljk-au
 title_zh: 论火
 author_zh: 埃雷索斯的忒奥弗拉斯托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
