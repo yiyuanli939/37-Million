@@ -20,7 +20,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LAYOUT = ["build/volume.typ", "tools/build_volume.py"]
+LAYOUT = ["build/volume.typ", "tools/build_volume.py", "tools/omissions.py"]
 # 这些卷有段落不收入（build_volume.NOT_TRANSLATED）：对齐数据随之更新，发布说明里注明
 REVISED = {"v0007"}
 
