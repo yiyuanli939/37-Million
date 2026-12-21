@@ -1,10 +1,11 @@
 ---
 eul_wid: kzk-ad
 title_zh: 证言（一）
-author_zh: 门德斯的玻洛斯
+author_zh: 门德斯的波洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

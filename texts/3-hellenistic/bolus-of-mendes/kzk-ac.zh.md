@@ -1,10 +1,11 @@
 ---
 eul_wid: kzk-ac
-title_zh: 致琉基波
-author_zh: 门德斯的玻洛斯
+title_zh: 致留基伯
+author_zh: 门德斯的波洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

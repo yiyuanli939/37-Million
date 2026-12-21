@@ -3,8 +3,9 @@ eul_wid: mqm-aa
 title_zh: 植物与药物残篇
 author_zh: 采药家克拉特瓦斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
