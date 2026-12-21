@@ -51,7 +51,7 @@ def find_variants(text, variants):
     var, names = variants
     masked = list(text)
     for n in sorted(names, key=len, reverse=True):
-        if len(n) < 2:
+        if len(n) < 2 or n not in text:
             continue
         for m in re.finditer(re.escape(n), text):
             for i in range(m.start(), m.end()):
