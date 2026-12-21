@@ -3,8 +3,9 @@ eul_wid: knw-aa
 title_zh: 阿开亚祭仪残篇
 author_zh: 历史学家奥托克拉特斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

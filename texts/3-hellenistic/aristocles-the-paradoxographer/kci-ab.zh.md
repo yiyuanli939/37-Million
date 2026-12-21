@@ -3,8 +3,9 @@ eul_wid: kci-ab
 title_zh: 赫尔弥俄涅的得墨忒尔颂歌
 author_zh: 奇闻作家阿里斯托克利斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

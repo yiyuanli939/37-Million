@@ -3,8 +3,9 @@ eul_wid: izw-ab
 title_zh: 论本都河流
 author_zh: 库齐科斯的阿加托克利斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

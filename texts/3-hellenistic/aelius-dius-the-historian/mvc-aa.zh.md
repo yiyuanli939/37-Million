@@ -3,12 +3,12 @@ eul_wid: mvc-aa
 title_zh: 亚历山大里亚史残篇
 author_zh: 历史学家埃利乌斯·狄奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-《论亚历山大里亚》。辑自第一卷。
 《论亚历山大里亚》。辑自第一卷。
 无名氏论卡律安达的斯库拉克斯的《周航记》，见巴黎抄本第443号（补编）第62页：埃利乌斯·狄奥斯在《论亚历山大里亚》第一卷中说，斯库拉克斯把他这部用心之作题献给了大流士。
 《腓尼基史》。

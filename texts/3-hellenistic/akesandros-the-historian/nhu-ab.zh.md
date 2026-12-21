@@ -3,8 +3,9 @@ eul_wid: nhu-ab
 title_zh: 昔兰尼神话残篇
 author_zh: 历史学家阿刻桑德罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

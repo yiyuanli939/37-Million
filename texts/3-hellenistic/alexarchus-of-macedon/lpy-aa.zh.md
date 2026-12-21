@@ -3,8 +3,9 @@ eul_wid: lpy-aa
 title_zh: 意大利史残篇
 author_zh: 马其顿的阿勒克萨尔科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

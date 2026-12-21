@@ -3,8 +3,9 @@ eul_wid: lze-aa
 title_zh: 波吕克里忒的纳克索斯故事
 author_zh: 伪王安德里斯科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

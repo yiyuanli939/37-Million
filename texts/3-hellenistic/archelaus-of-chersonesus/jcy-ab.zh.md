@@ -3,8 +3,9 @@ eul_wid: jcy-ab
 title_zh: 铭体诗
 author_zh: 埃及切尔索尼斯的阿尔克拉俄斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: jec-aa
 title_zh: 论雅典祭祀
 author_zh: 雅典的克拉特斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -34,7 +35,7 @@ translator: Claude (AI)
 同书第11卷：克拉特斯在《阿提卡方言》第5卷中说，有一种酒杯叫这个名字（σαννάκρα，萨那克拉）。
 
 ### @9
-同书第9卷：克拉特斯在《论阿提卡语汇》中引阿里斯托芬为证，说他这样讲，云云；塞琉古在《论纯正希腊语》中也是这样说的。
+同书第9卷：克拉特斯在《论阿提卡语汇》中引阿里斯托芬为证，说他这样讲，云云；这是塞琉古在《论纯正希腊语》中说的。
 
 ### @10
 《玻俄提亚志》。
