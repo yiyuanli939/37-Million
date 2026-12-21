@@ -22,41 +22,13 @@ import zh
 
 SERIES = "古希腊文献希中对照全译"
 OMITTED = "〔此处原诗为涉及未成年人的情色内容，本书从略。〕"
-OMITTED_PROSE = "〔此处原文为涉及未成年人的性内容，本书从略。〕"
+OMITTED_GENERIC = "〔此处内容本书从略。〕"
 LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
 # 不翻译、不收入的原文段落：{eul_wid: [(起, 止, 说明)]}。成书、对齐数据里原位置注明。
 NOT_TRANSLATED = {
     "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
 }
-
-# 单元内部分从略时，希腊文同样略去：{(eul_wid, 单元序号): (起始字串, 结束字串；None 表示到单元末)}
-OMITTED_GENERIC = "〔此处内容本书从略。〕"
-GREEK_CUTS = {
-    ("imk-aa", 66): ("θηλυτέροις δ’ εὖτ’", None),
-    ("imk-aa", 124): ("Ἑρμείας δ’ ἢν τοῖσιν", "κύπριδι κεῖνοι."),
-    ("imk-aa", 166): ("τὴν δ’ ἰδίην ἀκμὴν", "ἀγαπήσει,"),
-    ("leu-ab", 10): ("διαβαλλομένους 〈πρὸσ〉", "ὡς φιλόπαιδας."),
-    ("klo-ac", 202): ("εἰ δὲ καὶ νέον ὡρικὸν", "καὶ τηλικοίδε ὄντες."),
-    ("klo-ac", 489): ("τὴν ἡλικίαν ἀρτίπαις", "ὁ τράγος διδάσκει."),
-    ("klo-ac", 546): ("Σωκλῆς δὲ ἄρα", "λιμῷ βιαιοτάτῳ."),
-    ("lsq-aa", 13): ("κἀγὼ παιδοφιλήσω", "ἐπωφελεῖ."),
-    ("kau-ab", 31): ("ἐρωτικῶς δὲ σχόντα", "τοῦ παιδὸς"),
-    ("nkm-aa", 8): ("καὶ ἑπτὰ ἐτῶν", "ἐπιδιδόναι τῶι Ἀπόλλωνι,"),
-    ("mia-ab", 7388): ("καὶ ὁ ἐπειγόμενος", None),
-    ("mia-ab", 7389): ("κεστοῦ", "πολυλογεῖ."),
-    ("mia-ab", 8370): ("παρελέξατο λάθρῃ", None),
-    ("mia-ab", 9842): ("δ’ εἰσάμενος", "εὐνῇ."),
-}
-
-
-def cut_greek(wid, seq, text):
-    cut = GREEK_CUTS.get((wid, seq))
-    if not cut:
-        return text
-    i = text.index(cut[0])
-    j = len(text) if cut[1] is None else text.index(cut[1], i) + len(cut[1])
-    return text[:i] + "〔原文从略〕" + text[j:]
 
 
 # 单元里只删去个别语句：{(eul_wid, 单元): (起句, 止句)}；止句为 None 表示删到单元末尾
@@ -79,6 +51,20 @@ SENTENCE_CUTS = {
     ("mqw-aa", 5): ("Idem XIII: Καρύστιος", None),
     ("mqw-aa", 6): ("Ὡς δ’ Ἀλέξανδρος παρὰ Κρατέρῳ", "σὲ λυπήσει. "),
     ("mqw-aa", 10): ("παῖδάς τ’ ἐλευθέρους", "ὀφθεῖεν αὐτῷ.»"),
+    ("imk-aa", 66): ("θηλυτέροις δ’ εὖτ’", None),
+    ("imk-aa", 124): ("Ἑρμείας δ’ ἢν τοῖσιν", "κύπριδι κεῖνοι."),
+    ("imk-aa", 166): ("τὴν δ’ ἰδίην ἀκμὴν", "ἀγαπήσει,"),
+    ("leu-ab", 10): ("διαβαλλομένους 〈πρὸσ〉", "ὡς φιλόπαιδας."),
+    ("klo-ac", 202): ("εἰ δὲ καὶ νέον ὡρικὸν", "καὶ τηλικοίδε ὄντες."),
+    ("klo-ac", 489): ("τὴν ἡλικίαν ἀρτίπαις", "ὁ τράγος διδάσκει."),
+    ("klo-ac", 546): ("Σωκλῆς δὲ ἄρα", "λιμῷ βιαιοτάτῳ."),
+    ("lsq-aa", 13): ("κἀγὼ παιδοφιλήσω", "ἐπωφελεῖ."),
+    ("kau-ab", 31): ("ἐρωτικῶς δὲ σχόντα", "τοῦ παιδὸς"),
+    ("nkm-aa", 8): ("καὶ ἑπτὰ ἐτῶν", "ἐπιδιδόναι τῶι Ἀπόλλωνι,"),
+    ("mia-ab", 7388): ("καὶ ὁ ἐπειγόμενος", None),
+    ("mia-ab", 7389): ("κεστοῦ", "πολυλογεῖ."),
+    ("mia-ab", 8370): ("παρελέξατο λάθρῃ", None),
+    ("mia-ab", 9842): ("δ’ εἰσάμενος", "εὐνῇ."),
 }
 
 
@@ -257,16 +243,11 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-<<<<<<< HEAD
-                grc += segments(cut_greek(wid, u.seq, u.text), verse)
+                grc += segments(greek_of(wid, u), verse)
             text = "\n".join(body).strip()
             generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
             if generic:
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
-=======
-                grc += segments(greek_of(wid, u), verse)
-            text = "\n".join(body).strip()
->>>>>>> origin/main
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
             if omitted or partial:
@@ -290,11 +271,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-<<<<<<< HEAD
-                          "grc": "" if omitted or generic else "\n".join(cut_greek(wid, u.seq, u.text) for u in us), "zh": "\n".join(body).strip(),
-=======
-                          "grc": "" if omitted else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
->>>>>>> origin/main
+                          "grc": "" if omitted or generic else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
@@ -307,12 +284,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
               "omitted": [f"{omissions.span(l)}（{omissions.units_ref(x, y)}{'' if full else '，单元内部分语句'}）从略："
-<<<<<<< HEAD
-                          f"{omissions.REASON}" for x, y, l, full in spans]
-              + [f"@{u} 有部分字句从略，原文与译文均不收" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
-=======
                           f"{omissions.REASON}" for x, y, l, full in spans]}
->>>>>>> origin/main
         works.append(wk)
         if spans:
             omitted_works.append((author_zh, work_zh, wid, spans))
