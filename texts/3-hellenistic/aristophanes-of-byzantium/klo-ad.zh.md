@@ -3,8 +3,9 @@ eul_wid: klo-ad
 title_zh: 论古人可疑用词
 author_zh: 拜占庭的阿里斯托芬
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -1,10 +1,11 @@
 ---
 eul_wid: kzu-aa
 title_zh: 论阿提卡的村社
-author_zh: 推雅推喇的尼坎德罗斯
+author_zh: 提亚泰拉的尼坎德罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

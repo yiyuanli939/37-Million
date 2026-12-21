@@ -3,8 +3,9 @@ eul_wid: kxc-aa
 title_zh: 论海洋与死亡残篇
 author_zh: 语法学家涅俄普托勒摩斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

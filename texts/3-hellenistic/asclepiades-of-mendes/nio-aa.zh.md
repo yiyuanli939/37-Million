@@ -1,10 +1,11 @@
 ---
 eul_wid: nio-aa
 title_zh: 论赫斯珀里得斯的苹果
-author_zh: 门德斯的阿斯克勒庇阿得斯
+author_zh: 门德斯的阿斯克勒皮阿德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

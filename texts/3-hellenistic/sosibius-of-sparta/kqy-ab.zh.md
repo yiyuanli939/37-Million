@@ -1,10 +1,11 @@
 ---
 eul_wid: kqy-ab
 title_zh: 论伊比利亚人
-author_zh: 斯巴达的索西比俄斯
+author_zh: 斯巴达的索西比奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2
