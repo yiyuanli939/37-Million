@@ -244,6 +244,10 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               if a >= lo and b <= hi and t.strip() == OMITTED]
         if om:
             skipped.append(f"{name} {'、'.join(om)}（涉及未成年人的情色内容，原文与译文均从略）")
+        part = [f"@{a}" + (f"-{b}" if b != a else "") for a, b, t in units
+                if a >= lo and b <= hi and any(l.startswith("> ") and "未译" in l for l in t.split("\n"))]
+        if part:
+            skipped.append(f"{name} {'、'.join(part)}（个别整理者文字或无法读通之处未译，见当页注）")
         if meta.get("omission_note"):
             skipped.append(f"{name}：{meta['omission_note']}")
     nf = out_dir / f"{vid}.notes"
