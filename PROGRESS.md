@@ -5,10 +5,25 @@
 ## 当前状态
 
 - 阶段：**阶段 2（量产）进行中**，目标先完成 1/10（约 440 万词，V0001 起按顺序）
-- 已完成卷数：5 / 712（V0001–V0005 已提交发布）
-- 已翻译希腊词数：约 16.8 万 / 44,027,362（V0001–V0003 已审校发布；第 1 波约 6 万词已译，审校中）
+- 已完成卷数：23 / 712（V0001–V0009 已发布，V0010–V0023 已排入发布队列）
+- 已翻译希腊词数：约 50 万 / 44,027,362（第 7 波翻译中）
+- 并行分工：本线程负责 V0001–V0030 和全书译名统一；V0031–V0045、V0046–V0060、V0061–V0078 各由一个线程负责（分支 claude/vol-0031-0045 等），进度记在 `progress/Vxxxx-Vyyyy.md`
 
 ## 记录
+
+### 2026-10-20（续）第 6 波审完，第 7 波组装，第 8 波开译
+- 第 6 波审校全部合并；V0011（忒奥格尼斯全诗）、V0012（前苏格拉底哲人等）排入发布。
+- 中途碰到一次用量上限（05:20 UTC 重置），已续跑；第 7 波 44 部全部译完并组装提交（厄庇墨尼德斯、穆塞奥斯、特奥庞波斯、福库利德斯、安提玛科斯、早期史诗残篇等）。
+- 第 7 波审校 `.work/job-r7-1..17.txt` 全部启动；第 8 波 `.work/wave8.json`，`job-w8-1..32.txt`，已启动 1–3。
+- **断点**：r7 审完后对每个 wid merge、reviewed（未全覆盖的改回 draft）、check、提交，把完整的卷（V0013 起）加入 `releases.txt`。w8 依次启动。
+
+### 2026-10-20 阶段 2：V0006–V0009 发布，V0010 排队，第 6 波审校中
+- 第 5 波审校全部合并（伊索寓言 aqo-ap 全部 563 则、赫卡泰奥斯、阿库西拉奥斯、忒奥格尼斯 @1-149 等）。伊索寓言标题格式统一为加粗。
+- 第 6 波（前苏格拉底哲人、七贤、毕达哥拉斯派、斯库拉克斯）44 部已组装提交，审校任务 `.work/job-r6-1..18.txt` 已全部启动（bbs-ad @1-148、bhw-aa @1 已审过，未重排）。
+- 第 7 波翻译 `.work/wave7.json`，任务 `job-w7-1..31.txt`，已启动 1–2。
+- 新工具参数：`batch.py wave --volumes V0001-V0030` 只排指定卷的作品。
+- 译名待办见 `.work/glossary-todo.md`。
+- **断点**：r6 审校完成后对每个 wid 运行 merge、reviewed（未全覆盖的改回 draft）、check，提交，再把完整的卷加入 `releases.txt`。w7 依次启动，完成后 names、写 `.work/w7-titles.tsv`、assemble。
 
 ### 2026-10-19 阶段 2：V0004、V0005 提交发布，第 2 波译完，第 3 波翻译中
 - V0004（史诗残篇）、V0005（早期抒情诗）全部审校完毕，已加入 `releases.txt`。
@@ -50,3 +65,75 @@
 - 写入 `CLAUDE.md`、`PLAN.md`、`STYLE.md`、`PROGRESS.md`。
 - 已查验 Eulogikon 仓库结构和清单格式，提交号为 `646609143098878ccc4a5937917cb71f1808476a`，细节见 `PLAN.md` 第 1 节。
 - 下一步：按 `PLAN.md` 第 5 节执行阶段 0。
+
+## 2026-10-20（续）第 7 波审完，第 8 波组装并开审，第 9 波开译
+
+- 第 7 波审校合并完毕（f669031）；V0013、V0014 完整，已加入 releases.txt。gtu-ab 只译到 @225，退回 draft，第 8 波已补完。
+- 第 8 波 102 部新作品 + gtu-ab 补全已组装（d2a78e3），check 全过；新登记作者译名 10 条。
+- 断点：第 8 波审校 job-r8-1..19 在跑；第 9 波 job-w9-1..31 只启动了 w9-1。
+  恢复时：r8 全部完成后对 gtu-ab 和 .work/w8-new.txt 里的每个 wid 依次 `review_split.py merge` + `batch.py reviewed`，跑 check，部分作品退回 draft，提交；再查卷完整性，把 V0015 起完整的卷加进 releases.txt。然后补启动 w9-2..31。
+- 第 8 波审校已合并（c9f177b）；V0015、V0016 完整，已排队发布。emo-ad、emo-ae 只到部分，退回 draft，第 9 波补完。
+- 断点：第 9 波 job-w9-1..31 已全部启动（26、30 尚在跑，其余完成）。下一步：对第 9 波所有 wid 跑 names、写 w9 titles、assemble（已有作品不带标题）、check、提交；然后切片审校 r9。
+- 第 9 波已组装（af10cba），check 全过。断点：第 9 波审校 job-r9-1..19 在跑；第 10 波 job-w10-* 已生成，按空位依次启动（`.work/wave10.json`）。r9 完成后：对 .work/w9-all.txt 每个 wid merge + reviewed，check，部分作品退回 draft，提交，查卷完整性。
+
+### 断点（第 10 波已汇编，审校 r10 进行中）
+- 第 10 波初译已汇编提交（cbm-ac…cbm-aj 全本，cbm-ak 到 @776/1385）。
+- r10 审校：`.work/job-r10-1..17.txt`（cbm-ac…cbm-aj），完成后对 `.work/w10-rv.txt` 中各作品 merge + reviewed。
+- 第 11 波翻译：`.work/wave11.json`，`.work/job-w11-1..30.txt`；已启动 1–3。
+- tools/check.py 的异译检查已改为预编译正则（大文件从数分钟降到 1 秒内）。
+
+### 断点（第 11 波已汇编，审校 r11 进行中）
+- 第 11 波初译已汇编提交（cbm-ak…cbm-aw 全本；cbm-ax、cbm-ay、cbm-az 只到开篇）。
+- r11 审校：`.work/job-r11-1..18.txt`，对象见 `.work/w11-rv.txt`；完成后 merge + reviewed，再查 V0018/V0019 是否齐。
+- 第 12 波翻译：`.work/wave12.json`，`.work/job-w12-*.txt`。
+
+### 断点（第 12 波审校 / 第 13 波翻译）
+- 第 12 波初译已提交（36d762b）。审校任务：`.work/job-r12-1…17.txt`（作品清单 `.work/w12-rv.txt`），完成后逐个 `review_split.py merge` + `batch.py reviewed`。
+- 第 13 波翻译：`.work/wave13.json`，任务 `.work/job-w13-1…31.txt`（索福克勒斯续译等，wid 见 `.work/w13-all.txt`）。
+
+### 断点（第 13 波审校 / 第 14 波翻译）
+- 第 12 波审校已合并，V0019 排入发布。第 13 波初译已提交；审校任务 `.work/job-r13-1…15.txt`（作品 `.work/w13-rv.txt`；buo-ai、buo-aj、dru-aa 未译完，不在内）。
+- 第 14 波翻译：`.work/wave14.json`，任务 `.work/job-w14-1…30.txt`（wid 见 `.work/w14-all.txt`）。
+
+### 断点（第 14 波审校 / 第 15 波翻译）
+- 第 13 波审校已合并，V0020 排入发布。第 14 波初译已提交；审校任务 `.work/job-r14-1…19.txt`（作品 `.work/w14-rv.txt`；daw-ad、daw-ae 未译完）。
+- 第 15 波翻译：`.work/wave15.json`，任务 `.work/job-w15-1…30.txt`（wid 见 `.work/w15-all.txt`）。
+
+### 断点（第 15 波审校 / 第 16 波翻译）
+- 第 14 波审校已合并（e.g. gyu-*、fim-*、hbw-*、foq-* 等），V0021 尚缺 buo-ai、buo-aj、dru-aa 的审校。
+- 第 15 波初译已组装提交；daw-ao（@1319 起）与 daw-ap（@2 起）未完，留待后续波次。审校任务 `.work/job-r15-1…17.txt`（作品列表 `.work/w15-rv.txt`）。
+- 第 16 波翻译任务 `.work/job-w16-1…29.txt`（`.work/w16-all.txt`）；下一波用 `--skip $(cat .work/w16-all.txt)`。
+- 组装第 16 波前统一 daw-ad 人名（兰庇托／米尔里涅）与 daw-ar 的 特律盖奥斯，见 `.work/glossary-todo.md`。
+
+### 断点（第 16 波审校 / 第 17、18 波翻译）
+- 第 15 波审校已合并，V0021 已排入发布。
+- 第 16 波初译已组装提交（djs-ab 仅 @1-19，余下留待后续波次）；审校任务 `.work/job-r16-1…17.txt`（作品列表 `.work/w16-rv.txt`）。
+- 第 17 波翻译任务 `.work/job-w17-1…30.txt`（`.work/w17-all.txt`），第 18 波 `.work/job-w18-1…30.txt`（`.work/w18-all.txt`）。下一波用 `--skip $(cat .work/w17-all.txt .work/w18-all.txt)`。
+- 组装第 17 波前：daw-ap 的 Νεφελοκοκκυγία 统一为 云鹃城，ΠΟΙΗΤΗΣ（@983 起）作 波塞冬，见 `.work/glossary-todo.md`。
+
+### 断点：第 17 波审校 / 第 18 波翻译
+- 第 17 波已组装（fhi-aa/ab/ac 尚缺段，由第 19 波补齐）；审校任务 .work/job-r17-1…16.txt，合并清单 .work/w17-rv.txt。
+- 第 18 波翻译任务 job-w18-1…30 均已派出；第 19 波已生成（job-w19-1…29，清单 .work/w19-all.txt），再下一波用 `--skip $(cat .work/w18-all.txt .work/w19-all.txt)`。
+
+### 断点：第 18 波审校 / 第 19、20 波翻译
+- V0023 已完成。第 17 波审校已合并；第 18 波已组装（cvm-ab 缺 @297–306，由第 20 波补），审校任务 job-r18-1…13，合并清单 .work/w18-rv.txt。
+- 第 19 波 job-w19-1…29 已派出；第 20 波（V0001–V0030 最后一批，job-w20-1…12，清单 .work/w20-all.txt）已生成待派。
+
+### 断点：用户要求停止（2026-10-26）
+- 已审校并提交：V0001–V0023 全部完成并排入发布队列；第 18 波审校已合并。
+- 第 19 波：除 job-w19-28 外的初译草稿都在 .work/ 下，尚未组装。job-w19-28 已中止，需重跑。
+- 第 20 波：job-w20-1、3、11 完成；其余（2、4–10、12）已中止，需重跑。中止任务可能留下部分输出，重跑前先用 wave20.json 检查缺哪些段。
+- 恢复时：补跑上述任务 → 组装第 19、20 波（作者先登记 names.tsv，标题写入 .work/w19-titles.tsv / w20-titles.tsv）→ 审校 → 合并 → 检查 V0024–V0030。
+- 译名待办见 .work/glossary-todo.md。
+
+### 2026-12-21 V0024–V0030 完成并排入发布队列（分支 claude/project-thread-lx4v35）
+- 第 19、20 波的旧草稿（.work/，未提交）已丢失，全部重译：约 23 万希腊词（含希罗多德《历史》全书），75 个翻译子任务、49 个审校子任务，均用 Sonnet 5.6。
+- 版式取自分支 claude/project-thread-5l7z9w（build/volume.typ、tools/build_volume.py）。
+- 用户要求：任何未翻译的部分都要在书中原位置和发布说明里注明。做法：原位置加页下注，发布说明写在 `release-notes/Vxxxx.md`（release.yml 会附到发布说明末尾）。
+- 遗留：希罗多德个别专名、术语的统一还可再做一遍；各线程分支的译名表尚未合并。
+
+### 2026-12-21 整合：main 是新的统一基础
+- main 已包含：V0001–V0078 的译文、合并去重后的译名表、新版式与重排版流程、发布说明机制（release-notes/Vxxxx.md）、按分支分开的并发组。新线程请从最新 main 开分支；已在写的分支发布前先 `git merge origin/main`。
+- 译名表合并时同一希腊名有 861 条异译，保留了先出现者，清单在 glossary/merge-conflicts.tsv，待统稿。
+- 《希腊诗选》ajg-aa @16517-17790（涉及未成年人的性描写）在 main 上不带译文，原位置为从略说明；不要从旧分支并回。
+- 全库 check.py 有少量文件未通过（多为合并后译名表带来的异译提示），待统稿。

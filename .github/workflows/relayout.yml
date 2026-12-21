@@ -1,0 +1,43 @@
+name: 重排版
+
+# 只换版式、不改文字：用当前模板重排已发布的卷，覆盖 Release 里的 PDF 并同步 Hugging Face。
+# 推送改动了 relayout.txt 的提交时运行；relayout.txt 每行一个发布标签（如 v0001）。
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: [relayout.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: relayout-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  relayout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 安装字体和工具
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-gfs-porson fonts-gfs-didot
+          pip install -q typst==0.15.0 huggingface_hub pyarrow
+      - name: 重排、比对、覆盖发布
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/relayout.py $(grep -v '^\s*#' relayout.txt) --out out --upload
+      - name: 同步 Hugging Face
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HF_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
+        run: |
+          ls out/*.pdf >/dev/null 2>&1 || exit 0
+          gh release list --limit 1000 --json tagName,isPrerelease > releases.json
+          TAG="重排版" python3 tools/sync_hf.py out releases.json
