@@ -3,9 +3,8 @@ eul_wid: rnk-aa
 title_zh: 安提亚与哈布罗科墨斯故事
 author_zh: 以弗所的色诺芬
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

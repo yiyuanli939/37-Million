@@ -1,11 +1,10 @@
 ---
 eul_wid: rwg-aa
-title_zh: 论俄尔科墨诺斯人
+title_zh: 论奥尔霍墨诺斯人
 author_zh: 科林斯的卡利波斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,9 +3,8 @@ eul_wid: oec-ac
 title_zh: 爱情故事
 author_zh: 尼西亚的帕尔忒尼奥斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

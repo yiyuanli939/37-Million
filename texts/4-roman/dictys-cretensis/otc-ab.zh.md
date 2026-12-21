@@ -3,9 +3,8 @@ eul_wid: otc-ab
 title_zh: 特洛伊战争残篇
 author_zh: 克里特的狄克提斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

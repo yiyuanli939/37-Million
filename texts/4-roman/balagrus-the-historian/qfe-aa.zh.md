@@ -3,9 +3,8 @@ eul_wid: qfe-aa
 title_zh: 马其顿城邦残篇
 author_zh: 巴拉格罗斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

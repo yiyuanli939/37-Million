@@ -3,9 +3,8 @@ eul_wid: pri-aa
 title_zh: 伊苏里亚地理残篇
 author_zh: 卡庇托
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

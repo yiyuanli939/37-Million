@@ -3,9 +3,8 @@ eul_wid: rpi-aa
 title_zh: 继业者史
 author_zh: 雅典的德克西波斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

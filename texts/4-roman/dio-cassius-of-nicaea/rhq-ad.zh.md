@@ -3,9 +3,8 @@ eul_wid: rhq-ad
 title_zh: 罗马史·佛提乌《书藏》
 author_zh: 尼西亚的卡西乌斯·狄奥
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

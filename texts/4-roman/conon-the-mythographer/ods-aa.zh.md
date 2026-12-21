@@ -3,9 +3,8 @@ eul_wid: ods-aa
 title_zh: 意大利残篇
 author_zh: 神话作者科农
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

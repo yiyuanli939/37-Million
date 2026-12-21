@@ -3,9 +3,8 @@ eul_wid: qgs-aa
 title_zh: 书库
 author_zh: 伪阿波罗多洛斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

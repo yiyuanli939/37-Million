@@ -1,11 +1,10 @@
 ---
 eul_wid: nxy-aa
 title_zh: 腓尼基史残篇
-author_zh: 克劳狄乌斯·伊奥拉奥斯
+author_zh: 克劳狄乌斯·伊奥劳斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,9 +3,8 @@ eul_wid: qiq-aa
 title_zh: 地理与神话残篇
 author_zh: 帕加马的卡拉克斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

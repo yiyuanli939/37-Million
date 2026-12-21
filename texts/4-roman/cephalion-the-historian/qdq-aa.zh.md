@@ -3,9 +3,8 @@ eul_wid: qdq-aa
 title_zh: 历史残篇
 author_zh: 刻法利翁
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,9 +3,8 @@ eul_wid: oba-ac
 title_zh: 尼诺斯残篇（丙）
 author_zh: 佚名
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

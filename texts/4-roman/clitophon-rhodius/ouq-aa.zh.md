@@ -1,11 +1,10 @@
 ---
 eul_wid: ouq-aa
 title_zh: 地理残篇
-author_zh: 罗得岛的克莱托丰
+author_zh: 罗得岛的克里托丰
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

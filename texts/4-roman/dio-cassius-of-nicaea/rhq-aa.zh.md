@@ -3,9 +3,8 @@ eul_wid: rhq-aa
 title_zh: 罗马史·彼得残稿摘录
 author_zh: 尼西亚的卡西乌斯·狄奥
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

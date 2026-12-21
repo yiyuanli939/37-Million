@@ -3,9 +3,8 @@ eul_wid: rte-aa
 title_zh: 达佛尼斯与赫洛亚
 author_zh: 朗戈斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
