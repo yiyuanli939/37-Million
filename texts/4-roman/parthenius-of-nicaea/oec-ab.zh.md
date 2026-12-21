@@ -3,8 +3,9 @@ eul_wid: oec-ab
 title_zh: 诗作遗存
 author_zh: 尼西亚的帕尔忒尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -60,7 +61,7 @@ translator: Claude (AI)
 俄诺厄人。
 
 ### @17
-伊卡里俄斯之女的带果藤枝[葡萄串]。
+伊卡里俄斯之女的带果藤枝（葡萄串）。
 
 ### @18
 向好斗的持棒汉子们。
@@ -108,7 +109,7 @@ translator: Claude (AI)
 献给格劳科斯、涅柔斯和海中的墨利刻耳忒斯。
 
 ### @30
-他在加得拉旁留下〈一对石柱〉，为我们作那古老路途的见证，抹去了先前布里阿瑞俄斯的名称。
+他留下〈一对石柱〉，为我们作远赴加得拉之行的见证，抹去了古老的布里阿瑞俄斯从前的名号。
 
 ### @31
 请垂恩吧，许墨奈俄斯。

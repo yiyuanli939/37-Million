@@ -5,3 +5,6 @@
 - @6：Rutilio (?) Rufo 整理者存疑
 - @7：residua quinque (?)；献给 Q. Aradius 而末尾称 Rufine
 
+
+## @1–@7（审校）
+本段无改动。
