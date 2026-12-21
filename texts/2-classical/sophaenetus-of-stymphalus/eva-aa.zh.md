@@ -3,8 +3,9 @@ eul_wid: eva-aa
 title_zh: 居鲁士远征残篇
 author_zh: 斯廷法洛斯的索法伊涅托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -18,4 +19,4 @@ translator: Claude (AI)
 > 国王：指波斯大王。
 
 ### @4
-同书：陶客人，本都内陆的一个民族。其地区也这样称呼。有些人称他们为陶人，如索法伊涅托斯在《远征记》中所说。
+同书：陶客人，本都内陆的一个民族。那片地区也用这个名称。有些人称他们为陶人，如索法伊涅托斯在《远征记》中所说。

@@ -3,8 +3,9 @@ eul_wid: gju-aa
 title_zh: 城邦建立残篇
 author_zh: 埃莱亚的墨涅克拉忒斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

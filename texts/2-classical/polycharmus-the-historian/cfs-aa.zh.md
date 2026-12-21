@@ -3,8 +3,9 @@ eul_wid: cfs-aa
 title_zh: 吕基亚神谕残篇
 author_zh: 史家波律卡尔摩斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

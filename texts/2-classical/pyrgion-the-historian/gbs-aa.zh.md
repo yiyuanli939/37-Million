@@ -3,8 +3,9 @@ eul_wid: gbs-aa
 title_zh: 克里特习俗
 author_zh: 史家皮尔吉翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

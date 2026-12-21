@@ -3,8 +3,9 @@ eul_wid: gjk-aa
 title_zh: 德尔斐历史残篇
 author_zh: 史家墨利修斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

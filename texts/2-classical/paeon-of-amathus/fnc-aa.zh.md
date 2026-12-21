@@ -3,8 +3,9 @@ eul_wid: fnc-aa
 title_zh: 塞浦路斯历史与神话
 author_zh: 阿马图斯的派昂
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
