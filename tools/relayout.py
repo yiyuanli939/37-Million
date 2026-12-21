@@ -12,6 +12,7 @@
 import argparse
 import csv
 import io
+import json
 import shutil
 import subprocess
 import sys
@@ -20,8 +21,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUT = ["build/volume.typ", "tools/build_volume.py"]
-# 这些卷含有涉及未成年人的性描写，本脚本不重排、不上传
-EXCLUDE = {"v0007"}
+# 这些卷有段落不收入（build_volume.NOT_TRANSLATED）：对齐数据随之更新，发布说明里注明
+REVISED = {"v0007"}
 
 
 def run(*cmd, cwd=ROOT):
@@ -34,6 +35,16 @@ def wids_of(tag):
     return sorted({p.split("@")[0] for p in v["parts"].split(";") if p})
 
 
+def annotate(tag, jsonl):
+    """把未收入的段落写进发布说明。"""
+    rows = [json.loads(l) for l in jsonl.read_text(encoding="utf-8").splitlines()]
+    body = run("gh", "release", "view", tag, "--json", "body", "-q", ".body").decode("utf-8").rstrip()
+    for r in rows:
+        if r["status"] == "not-translated" and r["zh"] not in body:
+            body += "\n\n" + r["zh"]
+    run("gh", "release", "edit", tag, "--notes", body)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tags", nargs="+")
@@ -41,9 +52,6 @@ def main():
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--no-verify", action="store_true", help="不与已发布的 JSONL 比对（本地试排用）")
     a = ap.parse_args()
-    a.tags = [t for t in a.tags if t not in EXCLUDE]
-    if not a.tags:
-        return
     if a.upload and a.no_verify:
         ap.error("上传前必须比对，不能同时用 --no-verify")
     out = Path(a.out).resolve()
@@ -61,12 +69,19 @@ def main():
             (tree / ".source").symlink_to(ROOT / ".source")
             run(sys.executable, "tools/build_volume.py", vol, "--out", str(out), cwd=tree)
             with tempfile.TemporaryDirectory() as old:
-              if not a.no_verify:
+              if not a.no_verify and tag not in REVISED:
                 run("gh", "release", "download", tag, "-p", f"{vol}.jsonl", "-D", old)
                 if (Path(old) / f"{vol}.jsonl").read_bytes() != (out / f"{vol}.jsonl").read_bytes():
                     raise RuntimeError("对齐数据与已发布版本不一致")
+            files = [str(out / f"{vol}.pdf")]
+            if tag in REVISED:
+                files.append(str(out / f"{vol}.jsonl"))
+            else:
+                (out / f"{vol}.jsonl").unlink()  # 没有变化，不必再传
             if a.upload:
-                run("gh", "release", "upload", tag, str(out / f"{vol}.pdf"), "--clobber")
+                run("gh", "release", "upload", tag, *files, "--clobber")
+                if tag in REVISED:
+                    annotate(tag, out / f"{vol}.jsonl")
             print(f"{vol} 完成（{(out / f'{vol}.pdf').stat().st_size / 1e6:.1f} MB）", flush=True)
         except Exception as e:
             err = getattr(e, "stderr", b"") or b""
