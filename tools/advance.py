@@ -24,6 +24,10 @@ Q, CLAIMED, DONE = WORK / "q", WORK / "claimed", WORK / "done"
 STATE = WORK / "state.json"
 
 
+# 术语表定译与审校中发现的个别问题
+FIXES = (("审判员", "陪审员"), ("蛮族", "异族"), ("明那", "米那"), ("科堤勒", "科蒂勒"), ("法西斯人", "法西斯河人"), ("尼多斯浆果", "尼多斯籽"), ("刺大戟", "希波费斯"), ("司格蒙旋花", "司卡摩尼亚"), ("持续四个时辰", "持续四个时段"))
+
+
 def load():
     return json.loads(STATE.read_text(encoding="utf-8"))
 
@@ -133,7 +137,7 @@ def write_text(st, c, reviewed):
     if batch.keep_greek(r):
         meta["keep_greek"] = "yes"
     # 术语表定译，子任务偶有出入，写回时统一
-    for old, new in (("审判员", "陪审员"), ("蛮族", "异族"), ("明那", "米那")):
+    for old, new in FIXES:
         units = [(a, b, t.replace(old, new)) for a, b, t in units]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(zh.render(meta, units), encoding="utf-8")
