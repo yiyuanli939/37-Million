@@ -3,12 +3,13 @@ eul_wid: ejc-an
 title_zh: 控潘克勒翁并非普拉提亚人
 author_zh: 吕西阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-《诉潘克勒翁，论其并非普拉蒂亚人》
+诉潘克勒翁，论其并非普拉蒂亚人
 诸位陪审员，关于这件事，我既无法长篇大论，也认为没有这个必要；我只要向你们证明：潘克勒翁并不是普拉蒂亚人，我这样向他提起诉讼是正确的。
 
 ### @2
