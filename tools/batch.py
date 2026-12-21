@@ -132,7 +132,7 @@ def cmd_names(a):
         for sf in d.glob("*.zh.md"):
             t = sf.read_text(encoding="utf-8")
             for old, new in sorted(replace.items(), key=lambda x: -len(x[0])):
-                if old not in new:
+                if old not in new and len(old) >= 3:
                     t = t.replace(old, new)
             sf.write_text(t, encoding="utf-8")
     write_names(rows)
@@ -166,13 +166,16 @@ def cmd_assemble(a):
               if l.startswith("commit=")][0][:7]
     old_meta, old_units = zh.load(path) if path.exists() else ({}, [])
     if old_units:
-        first = units[0][0] if units else 0
-        units = [u for u in old_units if u[1] < first] + units
+        # 已组装（可能已审校）的单元不覆盖，只接上新译的部分
+        last = max(b for _, b, _ in old_units)
+        units = old_units + [u for u in units if u[0] > last]
     meta = {"eul_wid": a.wid, "title_zh": a.title_zh or old_meta.get("title_zh", ""),
             "author_zh": a.author_zh or old_meta.get("author_zh", ""), "source_commit": commit,
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
+    if scholia_note(a.wid, "translate"):
+        meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -224,8 +227,88 @@ def cmd_review_prompts(a):
         res.append({"wid": a.wid, "start": s, "end": e, "prompt": fill(
             tpl, ROOT=ROOT, AUTHOR=meta.get("author_zh", r["author_en"]),
             TITLE=meta.get("title_zh", r["work_en"]), WID=a.wid, START=s, END=e, FILE=path,
-            REVIEW=path.with_name(f"{a.wid}.review.md"))})
+            REVIEW=path.with_name(f"{a.wid}.review.md")) + scholia_note(a.wid, "review")})
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
+
+
+def scholia_note(wid, stage):
+    """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
+        return ""
+    t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
+    return "\n" + t
+
+
+def make_prompts(wid, lo, hi, words=2000):
+    r = man(wid)
+    units = parse_greek.load(wid).units
+    tpl = (ROOT / "tools/prompts/translate.md").read_text(encoding="utf-8")
+    segs = segments.cut(wid, lo, hi, words)
+    out = []
+    d = WORK / wid
+    d.mkdir(parents=True, exist_ok=True)
+    for i, (s, e, w) in enumerate(segs):
+        before, after = ctx_range(units, s, e, "before"), ctx_range(units, s, e, "after")
+        prev = ""
+        if i:
+            ps, pe, _ = segs[i - 1]
+            prev = (f"- 前一段（@{ps}–@{pe}）由另一个子任务并行翻译，可能尚未完成；"
+                    f"如 `{d}/{ps}-{pe}.zh.md` 已存在，可参考其末尾几个单元以求衔接。")
+        p = fill(tpl, ROOT=ROOT, AUTHOR=r["author_en"], TITLE=r["work_en"], WID=wid,
+                 DOMAIN=r["domain"], FORMAT=r["format"], START=s, END=e, WORDS=w,
+                 START_PLUS=min(e, s + 3), CTX_BEFORE=before or "（无，本段在作品开头）",
+                 CTX_AFTER=after or "（无，本段在作品结尾）", PREV_NOTE=prev,
+                 OUT=d / f"{s}-{e}.zh.md", OUT_META=d / f"{s}-{e}.meta.json")
+        p += scholia_note(wid, "translate")
+        f = WORK / f"prompt-{wid}-{s}-{e}.md"
+        f.write_text(p, encoding="utf-8")
+        out.append({"wid": wid, "start": s, "end": e, "words": w, "file": str(f)})
+    return out
+
+
+def cmd_wave(a):
+    """领取下一批，生成各段说明，把小作品打包，输出每个子任务要处理的说明文件列表。"""
+    import next_batch
+    only = None
+    if a.volumes:
+        # 只领取指定卷范围（如 V0031-V0050）内的作品，供多个会话分头翻译
+        lo, hi = a.volumes.split("-")
+        only = set()
+        for r in read_csv(ROOT / "volumes.csv"):
+            if lo <= r["volume"] <= hi:
+                only |= {q.split("@")[0] for q in r["parts"].split(";") if q}
+    items = next_batch.pending(a.words, a.author, set(a.skip or []), only)
+    segs = []
+    for it in items:
+        if it["end"] < it["start"]:
+            continue
+        segs += make_prompts(it["eul_wid"], it["start"], it["end"], a.seg)
+    jobs, cur, cw = [], [], 0
+    for s in segs:
+        if s["words"] >= a.seg * 0.6:
+            jobs.append([s])
+            continue
+        cur.append(s)
+        cw += s["words"]
+        if cw >= a.seg:
+            jobs.append(cur)
+            cur, cw = [], 0
+    if cur:
+        jobs.append(cur)
+    plan = {"items": items, "jobs": [[s["file"] for s in j] for j in jobs],
+            "words": sum(s["words"] for s in segs)}
+    (WORK / "wave.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"本批 {plan['words']} 词，{len(items)} 个作品/片段，{len(jobs)} 个翻译子任务（见 .work/wave.json）")
+
+
+def cmd_queue(a):
+    """为一个作品的指定范围生成翻译说明，追加到 .work/queue.txt。"""
+    lo, hi = map(int, a.range.split("-"))
+    segs = make_prompts(a.wid, lo, hi, a.seg)
+    with open(WORK / "queue.txt", "a", encoding="utf-8") as f:
+        for s in segs:
+            f.write(s["file"] + "\n")
+    print(f"加入队列 {len(segs)} 段，共 {sum(s['words'] for s in segs)} 词")
 
 
 def cmd_reviewed(a):
@@ -251,8 +334,12 @@ def main():
     p = sub.add_parser("review-prompts"); p.add_argument("wid"); p.add_argument("range")
     p.add_argument("--words", type=int, default=4000)
     p = sub.add_parser("reviewed"); p.add_argument("wid")
+    p = sub.add_parser("queue"); p.add_argument("wid"); p.add_argument("range")
+    p.add_argument("--seg", type=int, default=2000)
+    p = sub.add_parser("wave"); p.add_argument("--words", type=int, default=40000)
+    p.add_argument("--seg", type=int, default=2000); p.add_argument("--author"); p.add_argument("--skip", nargs="*"); p.add_argument("--volumes")
     a = ap.parse_args()
-    {"reviewed": cmd_reviewed, "prompts": cmd_prompts, "names": cmd_names, "assemble": cmd_assemble,
+    {"queue": cmd_queue, "wave": cmd_wave, "reviewed": cmd_reviewed, "prompts": cmd_prompts, "names": cmd_names, "assemble": cmd_assemble,
      "review-prompts": cmd_review_prompts}[a.cmd](a)
 
 
