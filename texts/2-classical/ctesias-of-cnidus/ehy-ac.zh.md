@@ -3,12 +3,13 @@ eul_wid: ehy-ac
 title_zh: 论科拉科斯人残篇
 author_zh: 克特西阿斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-俄克喜林库斯纸草 2389 号，残篇 6，第 1 栏，第 16—19 行（公元 1/2 世纪；第 24 卷，1957 年，第 37 页以下
+奥克西林库斯纸草 2389 号，残篇 6，第 1 栏，第 16—19 行（公元 1/2 世纪；第 24 卷，1957 年，第 37 页以下
 > 本单元为整理者标注的出处，原文不是希腊文；括号在下一单元闭合。
 
 ### @2
