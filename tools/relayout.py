@@ -20,8 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUT = ["build/volume.typ", "tools/build_volume.py"]
-# 发布后因内容从略而改过的译文：重排时用当前版本，这些卷的对齐数据随之更新
-REVISED = {"v0007": ["texts/1-archaic/greek-anthology/ajg-aa.zh.md"]}
+# 这些卷含有涉及未成年人的性描写，本脚本不重排、不上传
+EXCLUDE = {"v0007"}
 
 
 def run(*cmd, cwd=ROOT):
@@ -41,6 +41,9 @@ def main():
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--no-verify", action="store_true", help="不与已发布的 JSONL 比对（本地试排用）")
     a = ap.parse_args()
+    a.tags = [t for t in a.tags if t not in EXCLUDE]
+    if not a.tags:
+        return
     if a.upload and a.no_verify:
         ap.error("上传前必须比对，不能同时用 --no-verify")
     out = Path(a.out).resolve()
@@ -53,22 +56,17 @@ def main():
         tree = Path(tempfile.mkdtemp()) / tag
         try:
             run("git", "worktree", "add", "--detach", str(tree), tag)
-            for f in LAYOUT + REVISED.get(tag, []):
+            for f in LAYOUT:
                 shutil.copy(ROOT / f, tree / f)
             (tree / ".source").symlink_to(ROOT / ".source")
             run(sys.executable, "tools/build_volume.py", vol, "--out", str(out), cwd=tree)
             with tempfile.TemporaryDirectory() as old:
-              if not a.no_verify and tag not in REVISED:
+              if not a.no_verify:
                 run("gh", "release", "download", tag, "-p", f"{vol}.jsonl", "-D", old)
                 if (Path(old) / f"{vol}.jsonl").read_bytes() != (out / f"{vol}.jsonl").read_bytes():
                     raise RuntimeError("对齐数据与已发布版本不一致")
-            files = [str(out / f"{vol}.pdf")]
-            if tag in REVISED:
-                files.append(str(out / f"{vol}.jsonl"))
-            else:
-                (out / f"{vol}.jsonl").unlink()  # 没有变化，不必再传
             if a.upload:
-                run("gh", "release", "upload", tag, *files, "--clobber")
+                run("gh", "release", "upload", tag, str(out / f"{vol}.pdf"), "--clobber")
             print(f"{vol} 完成（{(out / f'{vol}.pdf').stat().st_size / 1e6:.1f} MB）", flush=True)
         except Exception as e:
             err = getattr(e, "stderr", b"") or b""

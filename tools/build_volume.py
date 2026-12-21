@@ -170,7 +170,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
             text = "\n".join(body).strip()
-            omitted = text == OMITTED or (text.startswith("〔") and text.endswith("本书全卷从略。〕"))
+            omitted = text == OMITTED
             if omitted:  # 从略的单元原文与译文都不排
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]

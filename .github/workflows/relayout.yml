@@ -39,5 +39,6 @@ jobs:
           HF_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
         run: |
           ls out/*.pdf >/dev/null 2>&1 || exit 0
+          rm -f out/*.jsonl   # 对齐数据没有变化，只传 PDF
           gh release list --limit 1000 --json tagName,isPrerelease > releases.json
           TAG="重排版" python3 tools/sync_hf.py out releases.json
