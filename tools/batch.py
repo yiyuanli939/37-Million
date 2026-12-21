@@ -24,6 +24,8 @@ import zh
 WORK = ROOT / ".work"
 NAMES = ROOT / "glossary" / "names.tsv"
 TERMS = ROOT / "glossary" / "terms.tsv"
+# 同形而所指不同的词，不按译名表整串回填
+AMBIGUOUS = {"Γαλάται", "Γαλατία", "Ζακανθαῖοι", "Ζάκανθα", "Σαρδώ", "Ὀλκάδες", "Ἰταλικοί", "Πυθία", "Μάρκος"}
 NAME_FIELDS = ["希腊文", "中文", "类别", "来源", "首见作品", "异译"]
 
 
@@ -115,7 +117,9 @@ def cmd_names(a):
             k = norm(g)
             if k in by_grc:
                 have = by_grc[k]["中文"]
-                if have != z:
+                if have != z and g in AMBIGUOUS:
+                    conflicts.append(f"{g}：同形多义词，保留子任务译名“{z}”")
+                elif have != z:
                     replace[z] = have
                     conflicts.append(f"{g}：子任务译作“{z}”，译名表已有“{have}”，以已有为准")
                 continue
