@@ -29,6 +29,21 @@ NOT_TRANSLATED = {
     "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
 }
 
+# 单元内部分语句从略：{(eul_wid, 单元号): (起始串, 结束串)}；原文与对齐数据里同时切掉
+GREEK_CUTS = {
+    ("pqy-ad", 125): ("αὕτη πᾶσι", "καὶ ὃν πρῶτον εἶχες νοῦν.‘"),
+}
+
+
+def apply_cuts(wid, units):
+    for u in units:
+        cut = GREEK_CUTS.get((wid, u.seq))
+        if cut:
+            i = u.text.index(cut[0])
+            j = u.text.index(cut[1], i) + len(cut[1])
+            u.text = u.text[:i] + "〔原文从略〕" + u.text[j:]
+    return units
+
 
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
              "human-reviewed": "AI 翻译、人工校订"}
@@ -146,7 +161,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         if only and wid not in only:
             continue
         r = man[wid]
-        src = parse_greek.load(wid).units
+        src = apply_cuts(wid, parse_greek.load(wid).units)
         path = zh_path(r["period"], r["author_slug"], wid)
         meta, units = zh.load(path) if path.exists() else ({}, [])
         if skip_untranslated and not units:
