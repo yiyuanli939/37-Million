@@ -20,6 +20,8 @@ def main():
     _, units = zh.parse(Path(path).read_text(encoding="utf-8"))
     src = parse_greek.load(wid).units
     errs, expect = [], lo
+    import batch
+    keep = batch.keep_greek(batch.man(wid))
     for a, b, t in units:
         if a != expect:
             errs.append(f"@{a}：应从 @{expect} 开始")
@@ -30,7 +32,7 @@ def main():
         if not body.strip() and any(u.words for u in src[a - 1:b]):
             errs.append(f"@{a}：空单元")
         g = GREEK.findall(PAREN.sub("", body))
-        if len(g) > 3:
+        if len(g) > 3 and not keep:
             errs.append(f"@{a}：残留希腊文 {''.join(g[:15])}")
     if expect != hi + 1:
         errs.append(f"未覆盖到 @{hi}（止于 @{expect - 1}）")

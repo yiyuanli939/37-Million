@@ -51,6 +51,26 @@ def ctx_range(units, lo, hi, side, words=300):
     return f"{hi + 1}-{j}" if hi < len(units) else None
 
 
+KEEP_GREEK_DOMAINS = {"Scholia", "Lexicography", "Grammar"}
+
+SCHOLIA_NOTE = """
+## 古注、辞书、语法类的体例（本段适用，优先于上面关于希腊字母的要求）
+
+- 一个单元里常有多条注。每条单独成行。
+- 被注释的词语（lemma：“词]”之前的部分，或注文开头所引的原句）照抄希腊原文不译，其后只译释义部分。
+- 注文中讨论词形、读法、拼写时引用的希腊语词保留原文，必要时附中文意思。
+- 抄本记号和缩写（如 —M、A、g、B.、I.）原样保留。
+- 整理者的拉丁文说明（inter versus 等）原样保留。
+- 原文有讹误、无法通读处用〔 〕标出，不要硬编意思。
+- 注释（`> ` 行）极少用。
+"""
+
+
+def keep_greek(r):
+    """注文类作品保留 lemma 等希腊文。"""
+    return r["domain"] in KEEP_GREEK_DOMAINS
+
+
 def cmd_prompts(a):
     r = man(a.wid)
     units = parse_greek.load(a.wid).units
@@ -174,6 +194,8 @@ def cmd_assemble(a):
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
+    if keep_greek(r):
+        meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -225,7 +247,7 @@ def cmd_review_prompts(a):
         res.append({"wid": a.wid, "start": s, "end": e, "prompt": fill(
             tpl, ROOT=ROOT, AUTHOR=meta.get("author_zh", r["author_en"]),
             TITLE=meta.get("title_zh", r["work_en"]), WID=a.wid, START=s, END=e, FILE=path,
-            REVIEW=path.with_name(f"{a.wid}.review.md"))})
+            REVIEW=path.with_name(f"{a.wid}.review.md")) + (SCHOLIA_NOTE if keep_greek(r) else "")})
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
 
 
@@ -249,6 +271,8 @@ def make_prompts(wid, lo, hi, words=2000):
                  START_PLUS=min(e, s + 3), CTX_BEFORE=before or "（无，本段在作品开头）",
                  CTX_AFTER=after or "（无，本段在作品结尾）", PREV_NOTE=prev,
                  OUT=d / f"{s}-{e}.zh.md", OUT_META=d / f"{s}-{e}.meta.json")
+        if keep_greek(r):
+            p += SCHOLIA_NOTE
         f = WORK / f"prompt-{wid}-{s}-{e}.md"
         f.write_text(p, encoding="utf-8")
         out.append({"wid": wid, "start": s, "end": e, "words": w, "file": str(f)})
