@@ -31,28 +31,11 @@ NOT_TRANSLATED = {
 }
 
 # 单元里只删去个别语句（原文与译文都不排），译文侧另有含“从略”的页下注。同一语句在单元内重复出现时一并删去
-SENTENCE_CUTS = {
-    ("okg-fh", 159): ("ἐδόκει γὰρ αὐτὸς", "μεῖξιν"),
-    ("okg-fn", 10): ("παιδός τ’ ἠδὲ γυναικός", "γίνεται ἁρμόδια"),
-    ("okg-ew", 7): ("ἔσθ’ ἥβης ἐρατοῖσιν", "καὶ γλυκεροῦ στόματοσ‘"),
-}
-
-
-def apply_cuts(wid, units):
-    for u in units:
-        cut = SENTENCE_CUTS.get((wid, u.seq))
-        if not cut:
-            continue
-        assert cut[0] in u.text, (wid, u.seq)
-        while cut[0] in u.text:
-            i = u.text.index(cut[0])
-            j = u.text.index(cut[1], i) + len(cut[1])
-            u.text = u.text[:i] + "〔原文从略〕" + u.text[j:]
-    return units
-
-
 # 单元里只删去个别语句：{(eul_wid, 单元): (起句, 止句)}；止句为 None 表示删到单元末尾
 SENTENCE_CUTS = {
+    ("okg-ew", 7): [("ἔσθ’ ἥβης ἐρατοῖσιν", "καὶ γλυκεροῦ στόματοσ‘")] * 2,
+    ("okg-fh", 159): ("ἐδόκει γὰρ αὐτὸς", "μεῖξιν"),
+    ("okg-fn", 10): ("παιδός τ’ ἠδὲ γυναικός", "γίνεται ἁρμόδια"),
     ("qya-ah", 107): ("«πρὸς αὐτὴν", "ἐξέκλινεν»"),
     ("qya-ah", 1152): ("μειρακίοις τε", "μειρακίοις τε"),
     ("qya-ah", 1213): ("τούτους φασὶ", "ἔδει. "),
@@ -216,7 +199,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         if only and wid not in only:
             continue
         r = man[wid]
-        src = apply_cuts(wid, parse_greek.load(wid).units)
+        src = parse_greek.load(wid).units
         path = zh_path(r["period"], r["author_slug"], wid)
         meta, units = zh.load(path) if path.exists() else ({}, [])
         if skip_untranslated and not units:
