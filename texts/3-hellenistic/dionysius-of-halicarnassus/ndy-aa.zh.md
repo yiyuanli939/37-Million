@@ -3,8 +3,9 @@ eul_wid: ndy-aa
 title_zh: 论古代演说家（第二卷残篇）
 author_zh: 哈利卡纳苏斯的狄奥尼修斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
