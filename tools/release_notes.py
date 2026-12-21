@@ -26,6 +26,9 @@ def main(vids):
             om = [tag(a, b) for a, b, t in units if t.strip() == OMITTED]
             if om:
                 lines.append(f"- {name} {'、'.join(om)}：涉及未成年人的情色内容，原文与译文均从略。")
+            mix = [tag(a, b) for a, b, t in units if OMITTED in t and t.strip() != OMITTED]
+            if mix:
+                lines.append(f"- {name} {'、'.join(mix)}：其中涉及未成年人情色内容的语句未译，该单元希腊原文整段从略。")
             part = [tag(a, b) for a, b, t in units
                     if any(l.startswith("> ") and "未译" in l for l in t.split("\n"))]
             if part:

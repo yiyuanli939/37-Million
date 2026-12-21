@@ -194,8 +194,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(u.text, verse)
             text = "\n".join(body).strip()
-            omitted = text == OMITTED
-            if omitted:  # 从略的单元原文与译文都不排
+            omitted = OMITTED in text
+            if omitted:  # 全部或部分从略的单元，原文一律不排
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
             pairs = align_lines(grc, text)
