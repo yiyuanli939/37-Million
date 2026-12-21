@@ -3,8 +3,9 @@ eul_wid: ixo-aj
 title_zh: 群牛问题（长本）
 author_zh: 叙拉古的阿基米德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -36,7 +37,7 @@ translator: Claude (AI)
 > “杂色”指花斑牛。
 
 ### @2
-花斑母牛的数目，等于黄毛牛群
+四群中的花斑母牛，数目等于黄毛牛群
 全群的五分之一又六分之一。
 黄母牛的数目，则等于白牛群
 三分之一的一半，再加七分之一。

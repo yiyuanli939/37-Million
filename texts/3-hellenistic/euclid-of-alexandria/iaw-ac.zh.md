@@ -3,8 +3,9 @@ eul_wid: iaw-ac
 title_zh: 已知数（别证）
 author_zh: 亚历山大的欧几里得
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: ixo-am
 title_zh: 十四巧板
 author_zh: 叙拉古的阿基米德
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -15,4 +16,4 @@ translator: Claude (AI)
 ……EZ……于 K，又从 G、B 引直线 GK、BE……延长 GK、BZ，使它们〔相交于 D……〕GH。因为 EK 等于 KZ，所以 GE（即 BZ）也〔等于〕ZD；因此 GZ 大于 ZD，〔从而〕角 ZDG 大于角 ZGD。而角 HBD 与角 ZGB 相等，因为二者各为直角的一半；所以角 GHB 也大于角 HGB，因为角 GHB 等于两个内对角 HBD、HDB 之和；因此 GB 大于 BH。所以，若在 C 处平分 GH，则角 GCB 为钝角：因为 GC 等于 CH，CB 为公共边，两边与两边分别相等，而底边 GB 大于 BH，所以角也大于角。因此角 GCB 是钝角，它的邻角是锐角。角 GBH 是直角的一半，因为这是该平行四边形的前提条件；角 BCH 是锐角。又……相等……其余的 GBH……作成并分割……底边……AB……GA……其余部分……
 
 ### @3
-……能够……由这些截段……具有……次序的……。设在 E 处平分 GA，过 E 引 EZ 平行于 BG；于是 GZ、ZA 是正方形。引对角线 GD、BE、ED，在 Q、C 处分别平分 GH、ED，连结 BQ、CZ，并过……、K 引 K……、……X 平行于 BD。于是，根据前述定理，三角形 BGQ 中位于 Q 处的角是钝角，其余的角是锐角……显然……
+……能够……由这些截段……具有……次序的……。设在 E 处平分 GA，过 E 引 EZ 平行于 BG；于是 GZ、ZA 是正方形。引对角线 GD、BE、ED，在 Q、C 处分别平分 GH、ED，连结 BQ、CZ，并过……、K 引 K……、……X 平行于 BD。于是，根据前述定理，三角形 BGQ 中位于 Q 处的角是钝角，余下的一角是锐角……显然……

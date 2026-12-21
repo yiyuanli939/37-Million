@@ -3,8 +3,9 @@ eul_wid: iaw-aa
 title_zh: 现象：另一修订本B的证明
 author_zh: 亚历山大的欧几里得
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
