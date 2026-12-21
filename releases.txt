@@ -264,18 +264,66 @@ V0115 update n3
 V0120 update n3
 V0121 update n3
 V0122 update n3
+# 从略处学者说明（批次 n4）
+V0007 update n4
+V0097 update n4
+V0098 update n4
+V0099 update n4
+V0100 update n4
+V0101 update n4
+V0102 update n4
+V0104 update n4
+V0139 update n4
+V0141 update n4
+V0154 update n4
+V0169 update n4
+V0170 update n4
+V0171 update n4
+V0172 update n4
+V0173 update n4
+V0174 update n4
+V0175 update n4
+V0176 update n4
+V0177 update n4
+V0006 update n5
+V0008 update n5
+V0011 update n5
+V0012 update n5
+V0015 update n5
+V0016 update n5
+V0017 update n5
+V0019 update n5
+V0020 update n5
+V0022 update n5
+V0026 update n5
+V0027 update n5
+V0028 update n5
+V0029 update n5
+V0031 update n5
+V0032 update n5
+V0033 update n5
+V0037 update n5
+V0040 update n5
+V0047 update n5
+V0052 update n5
+V0059 update n5
+V0060 update n5
+V0067 update n5
+V0072 update n5
+V0073 update n5
+V0109 update n5
+V0111 update n5
+V0112 update n5
+V0113 update n5
+V0114 update n5
+V0115 update n5
 V0079
-# V0079 rebuild 1
 V0080
 V0081
 V0082
-# V0081 rebuild 3
 V0083
 V0084
 V0085
-# V0083 rebuild 1
-# V0084 rebuild 1
-# V0085 rebuild 1
 V0086
 V0087
 V0089
