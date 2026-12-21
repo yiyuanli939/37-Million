@@ -22,6 +22,7 @@ import zh
 
 SERIES = "古希腊文献希中对照全译"
 OMITTED = "〔此处原诗为涉及未成年人的情色内容，本书从略。〕"
+OMITTED_GENERIC = "〔此处内容本书从略。〕"
 LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
 # 不翻译、不收入的原文段落：{eul_wid: [(起, 止, 说明)]}。成书、对齐数据里原位置注明。
@@ -51,6 +52,20 @@ SENTENCE_CUTS = {
     ("mqw-aa", 5): ("Idem XIII: Καρύστιος", None),
     ("mqw-aa", 6): ("Ὡς δ’ Ἀλέξανδρος παρὰ Κρατέρῳ", "σὲ λυπήσει. "),
     ("mqw-aa", 10): ("παῖδάς τ’ ἐλευθέρους", "ὀφθεῖεν αὐτῷ.»"),
+    ("imk-aa", 66): ("θηλυτέροις δ’ εὖτ’", None),
+    ("imk-aa", 124): ("Ἑρμείας δ’ ἢν τοῖσιν", "κύπριδι κεῖνοι."),
+    ("imk-aa", 166): ("τὴν δ’ ἰδίην ἀκμὴν", "ἀγαπήσει,"),
+    ("leu-ab", 10): ("διαβαλλομένους 〈πρὸσ〉", "ὡς φιλόπαιδας."),
+    ("klo-ac", 202): ("εἰ δὲ καὶ νέον ὡρικὸν", "καὶ τηλικοίδε ὄντες."),
+    ("klo-ac", 489): ("τὴν ἡλικίαν ἀρτίπαις", "ὁ τράγος διδάσκει."),
+    ("klo-ac", 546): ("Σωκλῆς δὲ ἄρα", "λιμῷ βιαιοτάτῳ."),
+    ("lsq-aa", 13): ("κἀγὼ παιδοφιλήσω", "ἐπωφελεῖ."),
+    ("kau-ab", 31): ("ἐρωτικῶς δὲ σχόντα", "τοῦ παιδὸς"),
+    ("nkm-aa", 8): ("καὶ ἑπτὰ ἐτῶν", "ἐπιδιδόναι τῶι Ἀπόλλωνι,"),
+    ("mia-ab", 7388): ("καὶ ὁ ἐπειγόμενος", None),
+    ("mia-ab", 7389): ("κεστοῦ", "πολυλογεῖ."),
+    ("mia-ab", 8370): ("παρελέξατο λάθρῃ", None),
+    ("mia-ab", 9842): ("δ’ εἰσάμενος", "εὐνῇ."),
 }
 
 
@@ -231,6 +246,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(greek_of(wid, u), verse)
             text = "\n".join(body).strip()
+            generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
+            if generic:
+                grc = [{"k": "t", "v": "〔原文从略〕"}]
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
             if omitted or partial:
@@ -254,7 +272,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted or generic else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
