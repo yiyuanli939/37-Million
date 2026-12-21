@@ -3,8 +3,9 @@ eul_wid: pcs-ae
 title_zh: 《阿兰人史》残篇
 author_zh: 阿里安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
