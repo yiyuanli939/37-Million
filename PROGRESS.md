@@ -11,6 +11,12 @@
 
 ## 记录
 
+### 2026-12-21 V0139–V0153 线程（分支 claude/project-thread-lkqe37）
+- 已完成并排入发布：V0139、V0141–V0147。
+- 断点：V0148 起续做（V0140 单元超长，需按单元内分段翻译，放在最后）。
+- 工具：`tools/jobs.py` 切任务，`tools/prompts/brief.md`、`brief_review.md` 为子任务说明，`tools/assemble_vol.py` 组装，`tools/my_files.py` 列文件。
+- 从略清单见各卷 `release-notes/`。
+
 ### 2026-12-21 全书译名统一
 - merge-conflicts.tsv 的异译已裁定：定名写入 `glossary/names.tsv`，旧译→新译对照在 `glossary/renames.tsv`。同名异人、异地的条目不合并。
 - 各分支翻完后：先合并 main（names.tsv 冲突时以 main 的定名为准，只追加本分支的新专名），再运行 `tools/apply_names.py --all`，然后才登记发布。
