@@ -13,7 +13,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: release
+  # 每个分支一个并发组：共用一组时，排队中的任务会被别的分支顶掉
+  group: release-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -61,6 +62,7 @@ jobs:
             title=$(python3 -c "import sys; sys.path.insert(0,'tools'); import build_volume as b; print(b.volume_titles()['$vol'])")
             [ -n "$pre" ] && title="$title（试样）"
             notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。底本 Eulogikon（提交 $commit7）。附对齐数据 JSONL。$redo"
+            if [ -f "release-notes/$vol.md" ]; then notes="$notes"$'\n\n'"$(cat "release-notes/$vol.md")"; fi
             # 有意未译的段落（译文中标“从略未译”）在发布说明里逐一列出
             omit=$(python3 -c "
           import json,sys

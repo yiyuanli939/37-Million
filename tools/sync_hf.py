@@ -30,6 +30,8 @@ def card(released):
     rows = "\n".join(f"| {v['volume']} | {titles[v['volume']]} | {int(v['words']):,} | "
                      f"[PDF](volumes/{v['volume']}.pdf) · [Parquet](data/{v['volume']}.parquet) |"
                      for v in done) or "| — | 尚无正式发布的卷 | | |"
+    omitted = "\n".join(f"- `{w}` @{a}–{b}：{why}" for w, rs in build_volume.NOT_TRANSLATED.items()
+                        for a, b, why in rs)
     return f"""---
 license: cc-by-4.0
 language:
@@ -55,6 +57,12 @@ configs:
 - **翻译与审校**：译文由 AI（Claude）直接从希腊原文译出，再由独立的 AI 审校流程逐单元复核，**未经人工校订**（经人工校订的部分会单独标注）。未参照任何受版权保护的现代中译本。
 - **许可**：中文译文以 CC BY 4.0 发布；希腊原文为公有领域。
 - **工作仓库**：{GH}（译文文字、译名表、脚本；PDF 也发布在其 Releases）。
+
+## 未收录内容
+
+以下段落未翻译、未收入（原位置有说明，对齐数据中 `status` 为 `not-translated`）：
+
+{omitted}
 
 ## 数据格式
 
