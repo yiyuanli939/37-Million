@@ -59,6 +59,41 @@ def cut_greek(wid, seq, text):
     return text[:i] + "〔原文从略〕" + text[j:]
 
 
+# 单元里只删去个别语句：{(eul_wid, 单元): (起句, 止句)}；止句为 None 表示删到单元末尾
+SENTENCE_CUTS = {
+    ("qya-ah", 107): ("«πρὸς αὐτὴν", "ἐξέκλινεν»"),
+    ("qya-ah", 1152): ("μειρακίοις τε", "μειρακίοις τε"),
+    ("qya-ah", 1213): ("τούτους φασὶ", "ἔδει. "),
+    ("qya-ah", 1214): ("«† μίγνυνται", "θεμιτὸν εἶναι"),
+    ("qya-ah", 1255): (None, None),
+    ("qya-ah", 1485): [("κἂν ἀπὸ", "ὡς ἀξιοῦσί τινες"), ("ἐκινήθησαν", "ἀπάτῃ παραχθέντες")],
+    ("qya-ah", 1852): (None, None),
+    ("qya-ah", 1853): (None, None),
+    ("qya-ah", 1854): [("τὸ βαλλάντιον", "συμπλοκῆς. "), ("οὐ μόνον ὡς", "ὡς ἐπιθυμίας), ")],
+    ("qya-ah", 2422): ("οὐδὲ γὰρ", "μολεῖν, "),
+    ("qya-ah", 2423): [("τὴν τοῦδε", "ἀνήρ. "), ("ταχὺς δὲ", "μοιχός.")],
+    ("qya-ah", 2424): ("ὃ δ’ οὔτε", "ἐθόρνυτο. "),
+    ("qya-ah", 3168): ("ὥσπερ παιδερασταῖς", "ὥσπερ παιδερασταῖς"),
+    ("kpk-aa", 325): ("Ὁ τοῦ Σοφοκλέους Δημοφῶν", "αὐτὸς εἶχεν· "),
+    ("kpk-aa", 330): ("Σοφοκλεῖ λαβὼν", "φίλτατε. "),
+    ("mqw-aa", 5): ("Idem XIII: Καρύστιος", None),
+    ("mqw-aa", 6): ("Ὡς δ’ Ἀλέξανδρος παρὰ Κρατέρῳ", "σὲ λυπήσει. "),
+    ("mqw-aa", 10): ("παῖδάς τ’ ἐλευθέρους", "ὀφθεῖεν αὐτῷ.»"),
+}
+
+
+def greek_of(wid, u):
+    cuts = SENTENCE_CUTS.get((wid, u.seq))
+    if not cuts:
+        return u.text
+    text = u.text
+    for start, end in cuts if isinstance(cuts, list) else [cuts]:
+        i = 0 if start is None else text.index(start)
+        j = len(text) if end is None else text.index(end, i) + len(end)
+        text = text[:i] + "〔原文从略〕 " + text[j:]
+    return text
+
+
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
              "human-reviewed": "AI 翻译、人工校订"}
 NUM = "〇一二三四五六七八九十"
@@ -222,11 +257,16 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
+<<<<<<< HEAD
                 grc += segments(cut_greek(wid, u.seq, u.text), verse)
             text = "\n".join(body).strip()
             generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
             if generic:
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
+=======
+                grc += segments(greek_of(wid, u), verse)
+            text = "\n".join(body).strip()
+>>>>>>> origin/main
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
             if omitted or partial:
@@ -250,7 +290,11 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
+<<<<<<< HEAD
                           "grc": "" if omitted or generic else "\n".join(cut_greek(wid, u.seq, u.text) for u in us), "zh": "\n".join(body).strip(),
+=======
+                          "grc": "" if omitted else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
+>>>>>>> origin/main
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
@@ -263,8 +307,12 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
               "omitted": [f"{omissions.span(l)}（{omissions.units_ref(x, y)}{'' if full else '，单元内部分语句'}）从略："
+<<<<<<< HEAD
                           f"{omissions.REASON}" for x, y, l, full in spans]
               + [f"@{u} 有部分字句从略，原文与译文均不收" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
+=======
+                          f"{omissions.REASON}" for x, y, l, full in spans]}
+>>>>>>> origin/main
         works.append(wk)
         if spans:
             omitted_works.append((author_zh, work_zh, wid, spans))
