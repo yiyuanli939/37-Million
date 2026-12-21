@@ -1,11 +1,10 @@
 ---
 eul_wid: rcq-aa
 title_zh: 墓志铭
-author_zh: 阿贝尔基乌斯墓志铭
+author_zh: 阿贝尔基奥斯墓志铭
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2

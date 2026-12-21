@@ -3,9 +3,8 @@ eul_wid: pfu-ab
 title_zh: 铭体诗
 author_zh: 克里特的梅索美德斯
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-2

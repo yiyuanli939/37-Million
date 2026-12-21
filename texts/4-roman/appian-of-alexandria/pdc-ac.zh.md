@@ -1,11 +1,10 @@
 ---
 eul_wid: pdc-ac
-title_zh: 致弗龙通书
+title_zh: 致弗隆托书
 author_zh: 亚历山大里亚的阿庇安
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

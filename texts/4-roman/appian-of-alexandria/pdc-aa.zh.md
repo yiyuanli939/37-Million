@@ -3,9 +3,8 @@ eul_wid: pdc-aa
 title_zh: 西西里与岛屿事略
 author_zh: 亚历山大里亚的阿庇安
 source_commit: 6466091
-status: reviewed
+status: draft
 translator: Claude (AI)
-reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
