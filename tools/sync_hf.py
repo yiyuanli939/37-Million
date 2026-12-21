@@ -7,6 +7,7 @@
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -97,7 +98,15 @@ def main():
         ops = [CommitOperationAdd("samples/" + o.path_in_repo.split("/", 1)[1], o.path_or_fileobj) for o in ops]
     ops.append(CommitOperationAdd("README.md", card(released).encode("utf-8")))
     tag = os.environ.get("TAG") or "说明"
-    api.create_commit(REPO, repo_type="dataset", operations=ops, commit_message=f"同步 {tag}")
+    # 多个分支同时发布时提交会撞车，稍等重试
+    for attempt in range(6):
+        try:
+            api.create_commit(REPO, repo_type="dataset", operations=ops, commit_message=f"同步 {tag}")
+            break
+        except Exception:
+            if attempt == 5:
+                raise
+            time.sleep(20 * (attempt + 1))
     print(f"已同步到 https://huggingface.co/datasets/{REPO}：{[o.path_in_repo for o in ops]}")
 
 
