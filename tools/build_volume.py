@@ -16,6 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (GROUP_ZH, MANIFEST, PERIOD_ZH, ROOT, VOLUMES, parse_parts, read_csv, zh_path)
+import omissions
 import parse_greek
 import zh
 
@@ -56,10 +57,6 @@ def cut_greek(wid, seq, text):
     i = text.index(cut[0])
     j = len(text) if cut[1] is None else text.index(cut[1], i) + len(cut[1])
     return text[:i] + "〔原文从略〕" + text[j:]
-
-
-def not_translated_note(wid, lo, hi, why):
-    return f"〔本段未翻译、未收入：{wid} @{lo}–{hi}（{why}）。原文与译文均从缺。〕"
 
 
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
@@ -172,7 +169,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
             names = list(csv.DictReader(f, delimiter="\t"))
     commit = [l.split("=", 1)[1] for l in (ROOT / "source.lock").read_text().splitlines()
               if l.startswith("commit=")][0]
-    works, notes, jsonl, missing = [], [], [], []
+    works, notes, jsonl, missing, omitted_works = [], [], [], [], []
     statuses, note_no = set(), 0
     for wid, lo, hi in parse_parts(v["parts"]):
         if only and wid not in only:
@@ -186,7 +183,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
         status = meta.get("status", "draft")
         statuses.add(status)
         verse = r["format"] == "Verse"
-        rows, wnotes, done = [], [], set()
+        rows, wnotes, done, spans = [], [], set(), []
+        author_zh = meta.get("author_zh", r["author_en"])
+        work_zh = meta.get("title_zh", r["work_en"])
         skips = [x for x in NOT_TRANSLATED.get(wid, []) if x[0] <= hi and x[1] >= lo]
         pending = list(skips)
         for a, b, t in units:
@@ -198,7 +197,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                 if skip in pending:
                     pending.remove(skip)
                     x, y, why = skip
-                    msg = not_translated_note(wid, x, y, why)
+                    labels = [u.label for u in src[x - 1:y]]
+                    spans.append([x, y, labels, True])
+                    msg = omissions.note(author_zh, work_zh, wid, x, y, labels)
                     rows.append({"margin": [], "start": True, "grc": [{"k": "t", "v": "〔原文从缺〕"}],
                                  "zh": msg, "anchor": "", "notes": []})
                     jsonl.append({"eul_wid": wid, "unit": f"{x}-{y}", "labels": [], "grc": "",
@@ -223,17 +224,33 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vn", "v": short_label(labels[i])})
                 grc += segments(cut_greek(wid, u.seq, u.text), verse)
             text = "\n".join(body).strip()
-            omitted = text in (OMITTED, OMITTED_PROSE, OMITTED_GENERIC)
-            if omitted:  # 从略的单元原文与译文都不排
+            generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
+            if generic:
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
+            omitted = omissions.is_omitted(text)
+            partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
+            if omitted or partial:
+                if spans and spans[-1][1] == a - 1 and spans[-1][3] == omitted:
+                    spans[-1][1] = b
+                    spans[-1][2] += [u.label for u in us]
+                else:
+                    spans.append([a, b, [u.label for u in us], omitted])
             unit_notes = [wnotes[len(wnotes) - len(nts) + i]["text"] for i in range(len(nts))]
-            pairs = align_lines(grc, text)
+            if omitted:  # 从略的单元原文与译文都不排；相邻的合成一处，只排一条学者说明
+                x, y, labels, _ = spans[-1]
+                msg = omissions.note(author_zh, work_zh, wid, x, y, labels)
+                if x < a:
+                    rows[-1]["zh"] = msg
+                else:
+                    rows.append({"margin": [], "start": True, "grc": [{"k": "t", "v": "〔原文从略〕"}],
+                                 "zh": msg, "anchor": "", "notes": []})
+            pairs = [] if omitted else align_lines(grc, text)
             for i, (g, z) in enumerate(pairs):
                 rows.append({"margin": [short_label(x) for x in labels] if i == 0 and not verse else [],
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted else "\n".join(cut_greek(wid, u.seq, u.text) for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted or generic else "\n".join(cut_greek(wid, u.seq, u.text) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
@@ -245,9 +262,12 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "title_zh": tz, "author_grc": r["author_grc"], "title_grc": r["work_grc"],
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
-              "omitted": [f"@{x}–{y} 未翻译、未收入：{why}" for x, y, why in skips]
+              "omitted": [f"{omissions.span(l)}（{omissions.units_ref(x, y)}{'' if full else '，单元内部分语句'}）从略："
+                          f"{omissions.REASON}" for x, y, l, full in spans]
               + [f"@{u} 有部分字句从略，原文与译文均不收" for (w, u) in GREEK_CUTS if w == wid and lo <= u <= hi]}
         works.append(wk)
+        if spans:
+            omitted_works.append((author_zh, work_zh, wid, spans))
         if wnotes:
             notes.append({"work": f"{wk['author_zh']}《{tz}》", "items": wnotes})
     if missing and not allow_partial:
@@ -279,6 +299,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
     dpath = ROOT / "build" / f".{vid}.json"
     dpath.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     pdf = out_dir / f"{vid}.pdf"
+    listing = omissions.volume_lines(omitted_works)
+    if listing:
+        (out_dir / f"{vid}.omissions.txt").write_text(listing + "\n", encoding="utf-8")
     import typst
     typst.compile(str(ROOT / "build" / "volume.typ"), output=str(pdf), root=str(ROOT),
                   sys_inputs={"data": f".{vid}.json"})

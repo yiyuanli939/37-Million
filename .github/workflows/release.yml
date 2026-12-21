@@ -35,6 +35,17 @@ jobs:
           set -euo pipefail
           short=$(git rev-parse --short HEAD)
           commit7=$(grep commit= source.lock | cut -c8-14)
+          # 已有发布只查一次：逐卷查询会用完 GITHUB_TOKEN 每小时的请求额度（HTTP 403）
+          while read -r left reset < <(gh api rate_limit -q '.resources.core | "\(.remaining) \(.reset)"'); [ "${left:-999}" -lt 60 ]; do
+            echo "请求额度剩 $left，等待重置"; sleep $(( reset - $(date +%s) + 30 ))
+          done
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            -q '.[] | [.tag_name, .draft, .prerelease] | @tsv' > existing.tsv
+          python3 -c "
+          import json
+          rows=[l.split() for l in open('existing.tsv') if l.strip()]
+          json.dump([{'tagName':t,'isPrerelease':p=='true'} for t,d,p in rows if d=='false'],open('releases.json','w'))"
+          : > failed.txt
           grep -v '^\s*#' releases.txt | while read -r vol kind rid; do
             [ -z "$vol" ] && continue
             redo=""
@@ -51,12 +62,15 @@ jobs:
             fi
             # "V0001 update <批次号>"：按当前译文另发新版（标签 v0001-<批次号>），旧版本保留
             if [ "$kind" = "update" ]; then
-              tag="v${vol#V}-$rid"; redo="修订版（$rid）：全书译名统一，补齐此前漏收的作品开头，修正专名索引；旧版本保留。"
+              tag="v${vol#V}-$rid"; redo="修订版（$rid）：按当前统一译名修订；旧版本保留。"
             fi
-            if d=$(gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null); then
-              if [ "$d" = "true" ]; then echo "$tag 只留下草稿（上次发布中断），删除后重发"; gh release delete "$tag" --yes --cleanup-tag || true
-              else echo "$tag 已发布，跳过"; continue; fi
-            fi
+            d=$(awk -v t="$tag" '$1==t{print $2; exit}' existing.tsv)
+            if [ "$d" = "false" ] && [ -z "$redo" -o "$kind" = "update" ]; then echo "$tag 已发布，跳过"; continue; fi
+            if [ "$d" = "true" ]; then echo "$tag 只留下草稿（上次发布中断），删除后重发"; gh release delete "$tag" --yes --cleanup-tag || true; fi
+            # GITHUB_TOKEN 每小时只有 1000 次请求，多个分支共用；余量不足就等重置
+            while read -r left reset < <(gh api rate_limit -q '.resources.core | "\(.remaining) \(.reset)"'); [ "${left:-999}" -lt 60 ]; do
+              echo "请求额度剩 $left，等待重置"; sleep $(( reset - $(date +%s) + 30 ))
+            done
             wids=$(python3 -c "
           import csv
           v={r['volume']:r for r in csv.DictReader(open('volumes.csv',encoding='utf-8'))}['$vol']
@@ -67,8 +81,16 @@ jobs:
             [ -n "$pre" ] && title="$title（试样）"
             notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。底本 Eulogikon（提交 $commit7）。附对齐数据 JSONL。$redo"
             if [ -f "release-notes/$vol.md" ]; then notes="$notes"$'\n\n'"$(cat "release-notes/$vol.md")"; fi
+            omitted=$(python3 tools/omissions.py notes "$vol")
+            if [ -n "$omitted" ]; then notes="$notes"$'\n\n'"$omitted"; fi
             [ "$kind" = "update" ] && title="$title（修订版）"
-            gh release create "$tag" out/$vol.pdf out/$vol.jsonl --target "$GITHUB_SHA" --title "$vol $title" --notes "$notes" $pre
-            gh release list --limit 1000 --json tagName,isPrerelease > releases.json
+            if ! gh release create "$tag" out/$vol.pdf out/$vol.jsonl --target "$GITHUB_SHA" --title "$vol $title" --notes "$notes" $pre; then
+              echo "$tag 发布失败" | tee -a failed.txt; continue
+            fi
+            python3 -c "
+          import json,sys
+          r=json.load(open('releases.json')); r.append({'tagName':sys.argv[1],'isPrerelease':sys.argv[2]!=''})
+          json.dump(r,open('releases.json','w'))" "$tag" "$pre"
             if [ -n "${HF_TOKEN:-}" ]; then TAG="$tag" python3 tools/sync_hf.py out releases.json; else echo "没有 HUGGINGFACE_TOKEN，跳过同步"; fi
           done
+          if [ -s failed.txt ]; then cat failed.txt; exit 1; fi

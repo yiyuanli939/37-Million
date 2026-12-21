@@ -1,7 +1,7 @@
 # 发布队列（本分支只列 V0154–V0168）：改动本文件并推送即触发发布。
-V0154 rebuild bklwvv-1
-V0155 rebuild bklwvv-1
-V0156 rebuild bklwvv-1
+# 已执行：V0154 rebuild bklwvv-1
+# 已执行：V0155 rebuild bklwvv-1
+# 已执行：V0156 rebuild bklwvv-1
 V0157
 V0154 update n1
 V0158
@@ -14,3 +14,6 @@ V0164
 V0166
 V0167
 V0168
+V0165
+# 从略处修订（批次 n6）：另发新版，旧版保留
+V0154 update n6
