@@ -29,6 +29,22 @@ NOT_TRANSLATED = {
 }
 
 
+# 单元内个别句子从略（原文与译文都不排）：{(eul_wid, 单元): 希腊文起止片段}
+SENTENCE_CUTS = {
+    ("ies-aa", 3): ("παιδαρίοις τε ἐχρῆτο", "εἶναι, "),
+    ("ies-aa", 259): ("καὶ τοῖς παιδικοῖς", "ἀκωλύτως."),
+}
+
+
+def greek_of(wid, u):
+    cut = SENTENCE_CUTS.get((wid, u.seq))
+    if not cut:
+        return u.text
+    i = u.text.index(cut[0])
+    j = u.text.index(cut[1], i) + len(cut[1])
+    return u.text[:i] + "〔原文从略〕 " + u.text[j:]
+
+
 def not_translated_note(wid, lo, hi, why):
     return f"〔本段未翻译、未收入：{wid} @{lo}–{hi}（{why}）。原文与译文均从缺。〕"
 
@@ -192,7 +208,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-                grc += segments(u.text, verse)
+                grc += segments(greek_of(wid, u), verse)
             text = "\n".join(body).strip()
             omitted = text == OMITTED or (text.startswith("〔此处原") and text.endswith("本书从略。〕"))
             if omitted:  # 从略的单元原文与译文都不排
@@ -204,7 +220,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted else "\n".join(u.text for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
