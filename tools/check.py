@@ -123,6 +123,8 @@ def check_file(path, man, variants):
             continue
         text_only = "\n".join(l for l in body.split("\n") if not l.startswith("> "))
         outside = PAREN.sub("", text_only)
+        # 几何题里的点名（大写字母，如 ΓEA）不算残留希腊文
+        outside = re.sub(r"(?<![Ͱ-Ͽἀ-῿])[A-ZΑ-Ω]{1,5}(?![Ͱ-Ͽἀ-῿])", "", outside)
         g = GREEK.findall(outside)
         if len(g) > 3 and meta.get("keep_greek") != "yes":
             errs.append(f"{tag}：残留希腊文 {''.join(g[:20])}")
@@ -136,7 +138,11 @@ def check_file(path, man, variants):
         for _, _, v, right in find_variants(body, variants):
             errs.append(f"{tag}：异译“{v}”，应为“{right}”")
     if meta.get("status") in ("reviewed", "human-reviewed") and expect - 1 < n:
-        errs.append(f"状态为 {meta['status']}，但只覆盖到 @{expect - 1}/{n}")
+        msg = f"状态为 {meta['status']}，但只覆盖到 @{expect - 1}/{n}"
+        # 跨卷大部头：审校到某一卷的末尾即可标 reviewed（其余部分归后续各卷）
+        ends = {p.split("-")[-1] for v in read_csv(ROOT / "volumes.csv") for p in v["parts"].split(";")
+                if p.startswith(meta.get("eul_wid", "") + "@")}
+        (warns if str(expect - 1) in ends else errs).append(msg)
     return errs, warns
 
 

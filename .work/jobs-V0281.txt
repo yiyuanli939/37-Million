@@ -1,0 +1,15 @@
+/home/claude/37-Million/.work/prompt-qwm-aa-1-10.md
+/home/claude/37-Million/.work/prompt-qwm-ab-1-15.md
+/home/claude/37-Million/.work/prompt-qwm-ab-16-20.md /home/claude/37-Million/.work/prompt-qwm-ac-1-9.md
+/home/claude/37-Million/.work/prompt-qwm-ad-1-12.md /home/claude/37-Million/.work/prompt-qwm-ae-1-1.md
+/home/claude/37-Million/.work/prompt-qwm-af-1-12.md
+/home/claude/37-Million/.work/prompt-qwm-ag-1-9.md
+/home/claude/37-Million/.work/prompt-qwm-ah-1-14.md
+/home/claude/37-Million/.work/prompt-qwm-ah-15-21.md /home/claude/37-Million/.work/prompt-qwm-ai-1-7.md
+/home/claude/37-Million/.work/prompt-qwm-aj-1-15.md
+/home/claude/37-Million/.work/prompt-qwm-ak-1-8.md /home/claude/37-Million/.work/prompt-qwm-al-1-9.md
+/home/claude/37-Million/.work/prompt-qwm-am-1-9.md
+/home/claude/37-Million/.work/prompt-qwm-an-1-13.md
+/home/claude/37-Million/.work/prompt-qwm-ao-1-34.md
+/home/claude/37-Million/.work/prompt-qwm-ao-35-65.md
+/home/claude/37-Million/.work/prompt-qwm-ao-66-86.md
