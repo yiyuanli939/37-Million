@@ -9,6 +9,7 @@
 """
 import fcntl
 import json
+import re
 import os
 import subprocess
 import time
@@ -143,6 +144,9 @@ def write_text(st, c, reviewed):
     # 术语表定译，子任务偶有出入，写回时统一
     for old, new in FIXES:
         units = [(a, b, t.replace(old, new)) for a, b, t in units]
+    # 涉性内容的单元整单元从略（原文与译文都不排），与全书惯例一致
+    cut = re.compile(r"〔[^〕]*(?:不当性内容|露骨|未成年)[^〕]*从略[^〕]*〕|〔从略〕")
+    units = [(a, b, "〔此处原文涉及露骨或不当性内容，本书从略。〕" if cut.search(t) else t) for a, b, t in units]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(zh.render(meta, units), encoding="utf-8")
     rv = path.with_name(f"{wid}.review.md")
