@@ -178,7 +178,7 @@ def cmd_assemble(a):
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
-    if scholia_note(a.wid, "translate"):
+    if scholia_note(a.wid, "translate") or r["domain"] == "Lexicography":
         meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
