@@ -3,8 +3,9 @@ eul_wid: udm-an
 title_zh: 柏拉图《蒂迈欧篇》注残篇
 author_zh: 波菲利
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
