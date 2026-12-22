@@ -3,8 +3,9 @@ eul_wid: rsa-aa
 title_zh: 欧根尼奥斯的倍增法
 author_zh: 炼金术士欧根尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

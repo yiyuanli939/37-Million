@@ -3,8 +3,9 @@ eul_wid: nwa-ab
 title_zh: 光学残篇
 author_zh: 罗得岛的革米诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: ece-ab
 title_zh: 论草药的功效（其二）
 author_zh: 科斯的忒萨洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

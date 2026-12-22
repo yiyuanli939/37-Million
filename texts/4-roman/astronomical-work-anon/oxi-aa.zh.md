@@ -3,8 +3,9 @@ eul_wid: oxi-aa
 title_zh: 出自〈俄瑞斯忒斯〉第一合唱歌
 author_zh: 佚名天文学作者（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

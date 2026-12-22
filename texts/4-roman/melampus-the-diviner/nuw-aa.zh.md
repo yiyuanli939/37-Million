@@ -3,8 +3,9 @@ eul_wid: nuw-aa
 title_zh: 献给托勒密王的跳动占卜论
 author_zh: 占卜师墨兰波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -231,7 +232,7 @@ translator: Claude (AI)
 
 ### @74
 〔从略〕肩尖跳动，据信预示某种快乐。
-> 本单元首句从略。
+> 本单元有从略。
 
 ### @75
 右睾丸跳动，显示生计和子女的增益。左睾丸跳动，显示宴乐和从妇女得益。

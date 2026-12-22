@@ -3,8 +3,9 @@ eul_wid: rqc-aa
 title_zh: 本都史事残篇
 author_zh: 亚历山大里亚的狄奥凡托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

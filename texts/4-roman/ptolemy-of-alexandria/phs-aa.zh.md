@@ -3,8 +3,9 @@ eul_wid: phs-aa
 title_zh: 论判断能力与灵魂的主导部分
 author_zh: 克劳狄乌斯·托勒密
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

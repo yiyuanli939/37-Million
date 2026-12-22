@@ -3,8 +3,9 @@ eul_wid: qbi-aa
 title_zh: 赫尔墨斯与阿伽托代蒙的哲人石之谜
 author_zh: 炼金术士赫尔墨斯·特里斯墨吉斯托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

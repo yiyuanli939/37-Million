@@ -3,8 +3,9 @@ eul_wid: qhc-ab
 title_zh: 摩西的倍增法
 author_zh: 亚历山大里亚的摩西
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

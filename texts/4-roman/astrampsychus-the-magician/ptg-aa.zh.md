@@ -3,8 +3,9 @@ eul_wid: ptg-aa
 title_zh: 神谕（长篇本）
 author_zh: 术士阿斯特拉普叙科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

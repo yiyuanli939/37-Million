@@ -3,8 +3,9 @@ eul_wid: opq-aa
 title_zh: 和声学导论
 author_zh: 乐理家克勒奥尼德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: odi-an
 title_zh: 度量论
 author_zh: 亚历山大里亚的希罗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: phs-ab
 title_zh: 实用天文表的编排与计算
 author_zh: 克劳狄乌斯·托勒密
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

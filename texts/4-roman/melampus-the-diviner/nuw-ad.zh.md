@@ -3,8 +3,9 @@ eul_wid: nuw-ad
 title_zh: 论各部位跳动的征兆
 author_zh: 占卜师墨兰波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

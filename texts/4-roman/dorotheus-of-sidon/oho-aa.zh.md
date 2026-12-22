@@ -3,8 +3,9 @@ eul_wid: oho-aa
 title_zh: 赫淮斯提翁〈占星效应论〉所引残篇
 author_zh: 西顿的多罗特奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -43,7 +44,7 @@ translator: Claude (AI)
 还有克里特，克洛诺斯之子宙斯的养育者，〔从略〕。
 （摩羯宫）在它之下伸展着基墨里人荒无人烟的土地。
 
-> 本单元部分内容从略。
+> 本单元有从略。
 
 ### @6
 （宝瓶宫）归属于它的是埃及地带和两河之间的美索不达米亚。

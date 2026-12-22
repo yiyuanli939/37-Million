@@ -3,8 +3,9 @@ eul_wid: nwk-aa
 title_zh: 哲人、大祭司科马里奥斯向克娄巴特拉传授神圣技艺
 author_zh: 炼金术士科马里奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: odi-ao
 title_zh: 照准仪
 author_zh: 亚历山大里亚的希罗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -154,7 +155,7 @@ translator: Claude (AI)
 不进入给定的地面而测量它，或因植物茂密，或因建筑阻隔，或因不许进入。
 
 ### @33
-设给定面积由直线AB、BC、CD、DE、EF、FG、GH、HA围成。用标尺或绳子把FG、HG向面积以外延长；取GK为FG的某一部分，GL为HG的同样部分；连接KL；那么KL也是HF的同样部分。FG上的正方形比GK上的正方形是什么比，三角形FGH比三角形GKL也是什么比，因为HF平行于KL；例如，若FG是GK的五倍，三角形FGH就将是三角形GKL的二十五倍。而三角形GKL能够量出，因为我有它的各边；这一点我们随后说明；因此也能求得三角形FGH的面积。于是若设想连接HF、HE、HD、HC、HB，并求出三角形HEF、HED、HDC、HCB、HBA各自的面积，整个面积的〈面积〉也就求得了。把GF延长到M，取FM等于GK；在FM上用绳子折出FN、NM，使FN等于KL，NM等于GL；那么〈FM与GF〉以及NF与FH都在一条直线上。再把EF延长到X；设FX是EF的某一部分，FO是HF的同样部分；连接XO；那么XO也是HE的同样部分，并与它平行。EF上的正方形比FX上的正方形，如三角形EHF比三角形XFO；而XFO我们能够求得，因为它的每一边都能量出；因此三角形EHF也能求得。同样，其余各三角形的面积我们也能求得；所以整个面积的面积能够求得。
+设给定面积由直线AB、BC、CD、DE、EF、FG、GH、HA围成。用标尺或绳子把FG、HG向面积以外延长；取GK为FG的某一部分，GL为HG的同样部分；连接KL；那么KL也是HF的同样部分。FG上的正方形比GK上的正方形是什么比，三角形FGH比三角形GKL也是什么比，因为HF平行于KL；例如，若FG是GK的五倍，三角形FGH就将是三角形GKL的二十五倍。而三角形GKL能够量出，因为我有它的各边；这一点我们随后说明；因此也能求得三角形FGH的面积。于是若设想连接HF、HE、HD、HC、HB，并求出三角形HEF、HED、HDC、HCB、HBA各自的面积，整块地的〈面积〉也就求得了。把GF延长到M，取FM等于GK；在FM上用绳子折出FN、NM，使FN等于KL，NM等于GL；那么〈FM与GF〉以及NF与FH都在一条直线上。再把EF延长到X；设FX是EF的某一部分，FO是HF的同样部分；连接XO；那么XO也是HE的同样部分，并与它平行。EF上的正方形比FX上的正方形，如三角形EHF比三角形XFO；而XFO我们能够求得，因为它的每一边都能量出；因此三角形EHF也能求得。同样，其余各三角形的面积我们也能求得；所以整块地的面积能够求得。
 现在我们来说明前面推后的内容。
 
 ### @34

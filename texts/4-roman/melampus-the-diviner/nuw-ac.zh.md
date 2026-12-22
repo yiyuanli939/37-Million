@@ -3,8 +3,9 @@ eul_wid: nuw-ac
 title_zh: 论从头到脚的肌肉跳动
 author_zh: 占卜师墨兰波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -62,7 +63,7 @@ translator: Claude (AI)
 左颧跳动，预示快乐。
 
 ### @19
-左右两颌显示好事。
+左右两腮显示好事。
 
 ### @20
 牙齿若彼此相叩，显示恶言和恶毒的暗算。
@@ -74,7 +75,7 @@ translator: Claude (AI)
 下巴右侧跳动，显示好事。
 
 ### @23
-右腮若跳动，预示损失。
+右颌若跳动，预示损失。
 
 ### @24
 左边的也同样。

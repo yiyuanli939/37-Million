@@ -3,8 +3,9 @@ eul_wid: odi-aa
 title_zh: 手弩的构造与比例
 author_zh: 亚历山大里亚的希罗
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

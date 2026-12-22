@@ -3,8 +3,9 @@ eul_wid: oho-ac
 title_zh: 希腊文残篇
 author_zh: 西顿的多罗特奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: owy-ae
 title_zh: 摘录
 author_zh: 格拉萨的尼科马科斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
