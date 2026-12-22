@@ -3,8 +3,9 @@ eul_wid: rxk-aa
 title_zh: 历史
 author_zh: 约翰六世·坎塔库泽诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @552
