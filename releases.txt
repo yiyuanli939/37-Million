@@ -1,5 +1,20 @@
 # 发布队列：每行一卷。"V0001" 正式发布；"V0001 sample" 排试样（预发布）；"V0001 rebuild <批次号>" 删除后按当前译文重排。
 # 改动本文件并推送即触发 .github/workflows/release.yml。已发布的正式卷会跳过。
+V0184
+V0185
+V0187
+V0188
+V0189
+V0190
+V0194
+V0186
+V0191
+V0192
+V0193
+V0195
+V0196
+V0197
+V0198
 V0001
 V0002
 V0003
@@ -382,6 +397,22 @@ V0167
 V0168
 V0154 update n6
 V0116 update n5
+# V0229–V0243
+V0229
+V0230
+V0231
+V0232
+V0233
+V0234
+V0235
+V0236
+V0237
+V0238
+V0239
+V0240
+V0241
+V0242
+V0243
 V0140
 V0150
 V0151
@@ -403,6 +434,18 @@ V0146
 V0147
 V0148
 V0149
+# V0229–V0239 按统一译名修订（批次 v2b）
+V0229 update v2b
+V0230 update v2b
+V0231 update v2b
+V0232 update v2b
+V0233 update v2b
+V0234 update v2b
+V0235 update v2b
+V0236 update v2b
+V0237 update v2b
+V0238 update v2b
+V0239 update v2b
 V0214
 V0215
 V0216

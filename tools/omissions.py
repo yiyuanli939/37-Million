@@ -34,7 +34,7 @@ def is_omitted(text):
 
 def is_partial(text):
     """单元内部分从略：译者在页下注里说明了原因。"""
-    return any(l.startswith("> ") and "从略" in l and re.search("未成年|少年|情色|性行为|性企图|亲属间|乱伦", l)
+    return any(l.startswith("> ") and "从略" in l and re.search("未成年|少年|情色|性行为|性企图|亲属间|乱伦|性暴力|孩童|亲属", l)
                for l in text.split("\n"))
 
 
