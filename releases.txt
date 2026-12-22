@@ -1,3 +1,692 @@
+# 发布队列：每行一卷。"V0001" 正式发布；"V0001 sample" 排试样（预发布）；"V0001 rebuild <批次号>" 删除后按当前译文重排。
+# 改动本文件并推送即触发 .github/workflows/release.yml。已发布的正式卷会跳过。
+V0184
+V0185
+V0187
+V0188
+V0189
+V0190
+V0194
+V0186
+V0191
+V0192
+V0193
+V0195
+V0196
+V0197
+V0198
+V0001
+V0002
+V0003
+V0004
+V0005
+V0006
+V0007
+V0008
+V0009
+V0010
+V0011
+V0012
+V0013
+V0014
+V0015
+V0016
+V0017
+V0018
+V0019
+V0020
+V0021
+V0022
+V0023
+V0024
+V0025
+V0026
+V0027
+V0028
+V0029
+V0030
+V0031
+V0032
+V0033
+V0034
+V0035
+V0036
+V0037
+V0038
+V0039
+V0040
+V0041
+V0042
+V0043
+V0044
+V0045
+V0046
+V0047
+V0048
+V0049
+V0050
+V0051
+V0052
+V0053
+V0054
+V0055
+V0056
+V0057
+V0058
+V0059
+V0060
+V0061
+V0062
+V0063
+V0064
+V0065
+V0066
+V0067
+V0068
+V0069
+V0070
+V0071
+V0072
+V0073
+V0074
+V0075
+V0076
+V0077
+V0078
+V0109
+V0110
+# 已执行：V0110 rebuild 1
+V0111
+V0112
+V0113
+V0114
+V0115
+V0116
+# 已执行：V0109 rebuild 2
+# 已执行：V0110 rebuild 2
+# 已执行：V0115 rebuild 2
+# 已执行：V0116 rebuild 2
+V0117
+V0118
+V0109 update n1
+V0110 update n1
+V0111 update n1
+V0112 update n1
+V0114 update n1
+V0115 update n1
+V0116 update n1
+V0117 update n1
+V0118 update n1
+V0119
+V0120
+V0121
+# 译名统一修订版（批次 n1）：另发新版，旧版保留
+V0001 update n1
+V0002 update n1
+V0003 update n1
+V0005 update n1
+V0006 update n1
+V0007 update n1
+V0008 update n1
+V0009 update n1
+V0010 update n1
+V0011 update n1
+V0012 update n1
+V0013 update n1
+V0015 update n1
+V0016 update n1
+V0017 update n1
+V0018 update n1
+V0019 update n1
+V0020 update n1
+V0021 update n1
+V0022 update n1
+V0023 update n1
+V0024 update n1
+V0025 update n1
+V0026 update n1
+V0027 update n1
+V0028 update n1
+V0029 update n1
+V0030 update n1
+V0031 update n1
+V0032 update n1
+V0033 update n1
+V0034 update n1
+V0035 update n1
+V0036 update n1
+V0037 update n1
+V0038 update n1
+V0039 update n1
+V0040 update n1
+V0041 update n1
+V0042 update n1
+V0043 update n1
+V0044 update n1
+V0045 update n1
+V0046 update n1
+V0047 update n1
+V0048 update n1
+V0049 update n1
+V0050 update n1
+V0051 update n1
+V0052 update n1
+V0053 update n1
+V0054 update n1
+V0055 update n1
+V0056 update n1
+V0057 update n1
+V0058 update n1
+V0059 update n1
+V0060 update n1
+V0061 update n1
+V0063 update n1
+V0064 update n1
+V0065 update n1
+V0066 update n1
+V0067 update n1
+V0068 update n1
+V0069 update n1
+V0071 update n1
+V0072 update n1
+V0073 update n1
+V0074 update n1
+V0075 update n1
+V0076 update n1
+V0077 update n1
+V0078 update n1
+# 修正专名索引（批次 n2）
+V0001 update n2
+V0002 update n2
+V0003 update n2
+V0004 update n2
+V0005 update n2
+V0006 update n2
+V0007 update n2
+V0008 update n2
+V0009 update n2
+V0010 update n2
+V0011 update n2
+V0012 update n2
+V0013 update n2
+V0014 update n2
+V0015 update n2
+V0016 update n2
+V0017 update n2
+V0018 update n2
+V0019 update n2
+V0020 update n2
+V0021 update n2
+V0022 update n2
+V0023 update n2
+V0024 update n2
+V0025 update n2
+V0026 update n2
+V0027 update n2
+V0028 update n2
+V0029 update n2
+V0030 update n2
+V0031 update n2
+V0032 update n2
+V0033 update n2
+V0034 update n2
+V0036 update n2
+V0037 update n2
+V0038 update n2
+V0039 update n2
+V0040 update n2
+V0041 update n2
+V0042 update n2
+V0043 update n2
+V0044 update n2
+V0046 update n2
+V0047 update n2
+V0048 update n2
+V0049 update n2
+V0050 update n2
+V0051 update n2
+V0052 update n2
+V0053 update n2
+V0054 update n2
+V0055 update n2
+V0056 update n2
+V0058 update n2
+V0059 update n2
+V0060 update n2
+V0063 update n2
+V0065 update n2
+V0066 update n2
+V0067 update n2
+V0068 update n2
+V0071 update n2
+V0072 update n2
+V0073 update n2
+V0074 update n2
+V0075 update n2
+V0076 update n2
+V0077 update n2
+V0078 update n2
+
+V0115 update n2
+V0122
+V0123
+# 福西亚、许卡拉、佩尔赛奥斯修正（批次 n3）
+V0011 update n3
+V0012 update n3
+V0013 update n3
+V0015 update n3
+V0115 update n3
+V0120 update n3
+V0121 update n3
+V0122 update n3
+# 从略处学者说明（批次 n4）
+V0007 update n4
+V0169 update n4
+V0170 update n4
+V0171 update n4
+V0172 update n4
+V0173 update n4
+V0174 update n4
+V0175 update n4
+V0176 update n4
+V0177 update n4
+V0178
+V0179
+V0180
+V0181
+V0097 update n4
+V0098 update n4
+V0099 update n4
+V0100 update n4
+V0101 update n4
+V0102 update n4
+V0104 update n4
+# 已含从略说明，不另发：V0139 update n4
+# 已含从略说明，不另发：V0141 update n4
+# 已含从略说明，不另发：V0154 update n4
+V0139 update n4
+V0141 update n4
+V0154 update n4
+V0006 update n5
+V0008 update n5
+V0011 update n5
+V0012 update n5
+V0015 update n5
+V0016 update n5
+V0017 update n5
+V0019 update n5
+V0020 update n5
+V0022 update n5
+V0026 update n5
+V0027 update n5
+V0028 update n5
+V0029 update n5
+V0031 update n5
+V0032 update n5
+V0033 update n5
+V0037 update n5
+V0040 update n5
+V0047 update n5
+V0052 update n5
+V0059 update n5
+V0060 update n5
+V0067 update n5
+V0072 update n5
+V0073 update n5
+V0109 update n5
+V0111 update n5
+V0112 update n5
+V0113 update n5
+V0114 update n5
+V0115 update n5
+V0200
+V0201
+V0202
+V0203
+V0204
+V0205
+V0206
+V0207
+V0208
+V0209
+V0210
+V0211
+V0212
+V0213
+V0094
+V0095
+V0096
+V0097
+V0098
+V0099
+V0094 update n1
+V0095 update n1
+V0096 update n1
+V0097 update n1
+V0098 update n1
+V0099 update n1
+V0100
+V0101
+V0102
+V0103
+V0104
+V0105
+V0106
+V0107
+V0103 update n1
+V0104 update n1
+V0105 update n1
+V0106 update n1
+V0107 update n1
+V0108
+V0097 update n2
+V0098 update n2
+V0099 update n2
+V0100 update n2
+V0101 update n2
+V0102 update n2
+# V0154–V0168（以下均已发布）
+V0155
+V0156
+V0157
+V0158
+V0159
+V0160
+V0161
+V0162
+V0163
+V0164
+V0165
+V0166
+V0167
+V0168
+V0154 update n6
+V0116 update n5
+V0199
+# V0229–V0243
+V0229
+V0230
+V0231
+V0232
+V0233
+V0234
+V0235
+V0236
+V0237
+V0238
+V0239
+V0240
+V0241
+V0242
+V0243
+V0140
+V0150
+V0151
+V0151 update n6
+V0152
+V0153
+V0141
+V0142
+V0143
+V0139 update n1
+V0141 update n1
+V0142 update n1
+V0144
+V0145
+V0146
+V0147
+V0148
+V0149
+# V0229–V0239 按统一译名修订（批次 v2b）
+V0229 update v2b
+V0230 update v2b
+V0231 update v2b
+V0232 update v2b
+V0233 update v2b
+V0234 update v2b
+V0235 update v2b
+V0236 update v2b
+V0237 update v2b
+V0238 update v2b
+V0239 update v2b
+V0214
+V0215
+V0216
+V0217
+V0218
+V0219
+V0220
+V0221
+# V0214–V0221 重新触发（此前 V0097 update n4 排版失败中断了队列）
+V0214 update n1
+V0215 update n1
+V0216 update n1
+V0217 update n1
+V0218 update n1
+V0219 update n1
+V0220 update n1
+V0221 update n1
+V0222
+V0223
+V0224
+V0225
+V0226
+V0227
+V0228
+V0169
+V0182
+V0183
+V0170
+V0172
+V0173
+V0169 update n1
+V0170 update n1
+V0171 update n1
+V0172 update n1
+V0173 update n1
+V0182 update n1
+V0183 update n1
+V0174
+V0175
+V0176
+V0177
+V0259
+V0260
+V0261
+V0262
+V0263
+V0264
+V0265
+V0266
+V0267
+V0268
+V0269
+V0270
+V0271
+V0272
+V0273
+V0364
+V0365
+V0274
+V0275
+V0276
+V0277
+V0278
+V0366
+V0409
+V0410
+V0411
+V0412
+V0334
+V0335
+V0336
+V0337
+V0279
+V0280
+V0349
+V0350
+V0351
+V0352
+V0353
+V0354
+V0355
+V0356
+V0357
+V0358
+V0359
+V0360
+V0361
+V0362
+V0363
+# V0304–V0318（以下均已发布）
+V0304
+V0305
+V0306
+V0307
+V0308
+V0309
+V0310
+V0311
+V0312
+V0313
+V0314
+V0315
+V0316
+V0317
+V0318
+V0413
+V0414
+V0415
+V0416
+V0417
+V0418
+V0419
+V0367
+V0368
+V0319
+V0320
+V0321
+V0322
+V0323
+V0324
+V0325
+V0326
+V0327
+V0328
+V0329
+V0330
+V0331
+V0332
+V0333
+V0281
+V0282
+V0283
+V0284
+V0285
+V0420
+# V0379–V0393
+V0379
+V0380
+V0381
+V0382
+V0383
+V0384
+V0385
+V0386
+V0387
+V0388
+V0389
+V0390
+V0391
+V0392
+V0393
+V0421
+V0422
+V0423
+V0338
+V0339
+V0340
+V0341
+V0342
+V0343
+V0344
+V0345
+V0346
+V0347
+V0348
+V0423 update names
+V0439
+V0440
+V0441
+V0442
+V0443
+V0444
+V0445
+V0446
+V0447
+V0448
+V0449
+V0450
+V0451
+V0452
+V0453
+V0286
+V0287
+V0367 update n1
+V0369
+V0370
+V0288
+V0424
+V0425
+V0426
+V0427
+V0428
+V0429
+V0430
+V0431
+V0432
+V0433
+V0434
+V0435
+V0436
+V0437
+V0438
+V0559
+V0560
+V0561
+V0454
+V0455
+V0456
+V0457
+V0458
+V0459
+V0460
+V0461
+V0462
+V0463
+V0464
+V0465
+V0466
+V0467
+V0468
+V0562
+V0563
+V0484
+V0485
+V0486
+V0487
+V0488
+V0489
+V0490
+V0491
+V0492
+V0493
+V0494
+V0495
+V0496
+V0497
+V0498
+V0564
 V0529
 V0530
 V0531
