@@ -59,7 +59,7 @@ def merge(wid):
         new += zh.parse(Path(f).read_text(encoding="utf-8"))[1]
     # 用 split --from 只审了后半部分时，前面已审校的单元照旧保留
     new = [u for u in units if u[1] < new[0][0]] + new
-    prev = 0
+    prev = units[0][0] - 1  # 分卷接力时文件可以不从 @1 起
     for a, b, _ in new:
         assert a == prev + 1, (a, prev)
         prev = b
