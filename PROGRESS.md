@@ -12,12 +12,8 @@
 ## 记录
 
 ### V0454–V0468 线程（分支 claude/project-thread-lkqe37）
-- 2026-12-22 02:57 UTC 用户要求全部暂停，等有算力后再续；不设自动续跑。
-- V0454–V0458：审校完成，已排入发布。
-- V0459：审校完成，尚未排入发布；续做时 `python3 tools/mark_reviewed.py V0459`，check 后推送即发布。
-- V0460：初译已组装（draft），待审校（注意 udw-ad/ae 分段间术语统一：θεουργία、数名等）。
-- V0461–V0468：未译。`python3 tools/jobs.py <卷> --words 7000` 切任务（.work/ 不入库，需重切）。
-- 本分支尚未合入 main。
+- 2026-12-22：V0454–V0468 全部初译、审校并发布。下一段见项目记录。
+- 从略按 2026-12-22 范围执行；部分从略的原文切割在 tools/build_volume.py 的 SENTENCE_CUTS 与 tools/cuts-V0466.json。
 
 ### V0319–V0333 线程（分支 claude/project-thread-lkqe37，2026-12-22）
 - V0319–V0333 全部初译、独立审校并排入发布。
