@@ -68,7 +68,8 @@ for vid in sys.argv[1:]:
         whole = [f"@{a}" + (f"-{b}" if b > a else "") for a, b, t in units if omissions.is_omitted(t.strip())]
         part = sorted({x[1] for x in table if x[0] == wid and lo <= x[1] <= hi})
         missing = [f"@{a}" for a, b, t in units if "暂缺译文" in t]
-        name = f"{meta['author_zh']}《{meta['title_zh']}》({wid})"
+        t = meta['title_zh']
+        name = f"{meta['author_zh']} {t if '《' in t else '《' + t + '》'}({wid})"
         if whole:
             lines.append(f"- {name} 整单元从略：{'、'.join(whole)}。")
         if part:
