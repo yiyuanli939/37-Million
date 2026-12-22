@@ -3,8 +3,9 @@ eul_wid: qmm-bm
 title_zh: 论泻下药的效力
 author_zh: 盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
