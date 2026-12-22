@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(__file__))
 import parse_greek
 import zh
+import batch
 from check import CJK, GREEK, PAREN
 
 
@@ -30,7 +31,7 @@ def main():
         if not body.strip() and any(u.words for u in src[a - 1:b]):
             errs.append(f"@{a}：空单元")
         g = GREEK.findall(PAREN.sub("", body))
-        if len(g) > 3 and not wid.startswith("cto-"):
+        if len(g) > 3 and not batch.scholia_note(wid, "translate"):
             errs.append(f"@{a}：残留希腊文 {''.join(g[:15])}")
     if expect != hi + 1:
         errs.append(f"未覆盖到 @{hi}（止于 @{expect - 1}）")

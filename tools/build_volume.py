@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import (GROUP_ZH, MANIFEST, PERIOD_ZH, ROOT, VOLUMES, parse_parts, read_csv, zh_path)
 import omissions
 import parse_greek
+import pieces
 import zh
 
 SERIES = "古希腊文献希中对照全译"
@@ -50,6 +51,7 @@ SENTENCE_CUTS = {
     ("qsg-at", 622): ("ἐρασθεὶς", "εἶχε, "),
     ("qsg-at", 1032): ("ἢ ἀδελφῇ", "ἢ θυγατρί, "),
     ("qsg-at", 1135): ("ἀπρογνώστως ἐλθεῖν", "αὐτῇ〉 "),
+    ("pyg-aa", 2): ("συμβαλὼν γὰρ", "προσεχώρησε μὲν τούτῳ, "),
     ("qya-ah", 107): ("«πρὸς αὐτὴν", "ἐξέκλινεν»"),
     ("qya-ah", 1152): ("μειρακίοις τε", "μειρακίοις τε"),
     ("qya-ah", 1213): ("τούτους φασὶ", "ἔδει. "),
@@ -83,19 +85,56 @@ SENTENCE_CUTS = {
     ("mia-ab", 7389): ("κεστοῦ", "πολυλογεῖ."),
     ("mia-ab", 8370): ("παρελέξατο λάθρῃ", None),
     ("mia-ab", 9842): ("δ’ εἰσάμενος", "εὐνῇ."),
+    ("ies-aa", 3): ("παιδαρίοις τε ἐχρῆτο", "εἶναι, "),
+    ("ies-aa", 259): ("καὶ τοῖς παιδικοῖς", "ἀκωλύτως."),
+    ("lea-aa", 37): ("Ποιεῖ δὲ καὶ πρὸς τὰ", "τῶν παιδῶν."),
+    ("iso-ap", 39): ("μέμβλετο δ’ εἰσπνήλαις", "λάταγας"),
+    ("iso-aa", 1): ("αἴθε γὰρ ὦ κούροισιν", "εὔανδρον ἔχοιτε"),
+    ("msa-ab", 1): ("καὶ τοῦτο δὲ τῶν θρυλουμένων", "τοὺς νέους."),
+    ("obu-aa", 59): [("οἱ δὲ Σάτυροι παρεισάγονται", "συνῶφθαι χρησίμην οὔσαν.")],
+    ("ojw-ac", 48): [("ἄπελθε πρὸς Σωκράτη", "διαπαίζοντα αὐτοῦ τὴν ὥραν.")],
+    ("ojw-ac", 59): [("ἐλήλυθεν μοιχός.", "δὸς αὐτῷ τὸ νόμισμα καὶ λάβε ὃ θέλεις.")],
+    ("pcs-ao", 40): [("ἐπεὶ τὸν ἕτερον", "ἐπείρασε βιασάμενος")],
+    ("pcs-ao", 42): [("ἐρασθεὶς Τηριδάτου", "ἐπιβουλεῦσαι διαμαρτήσας")],
+    ("peq-aa", 118): [("μι[άν]αντα", "λ[έχος"), ("ἀλ λὰ καὶ αἰσχ[ύνας]", "εὐτυχῶς παιδοτροφήσαντι.")],
+    ("qou-ab", 660): [("παρ’ ἐνίοις δὲ αὐτῶν", "συνάγουσαι γαμοῦνται")],
+    ("qwc-aa", 48): [("Γῇ μιχθεὶς", "Γῇ μιχθεὶς")],
+    ("qwc-aa", 53): [("καὶ ὅτι τὴν μητέρα Ῥέαν", "ἐξ ἧς παῖς Διόνυσος αὐτῷ")],
+    ("qwc-aa", 98): [("καὶ γὰρ οὗτος τῇ θυγατρὶ", "ἐκδικηθῆναι")],
+    ("qya-ac", 44): [("τῶν μετὰ τὴν τομὴν", "βεβιασμένων"), ("καὶ Διὸς πρὸς μητέρα", "ἀφροδίσιοι συμπλοκαὶ"), ("οὐκ οἶδ’ ὅ τι", "ἢ γυναικός")],
+    ("qya-ac", 45): [("τιμωρίαν ψευδῆ", "ἐκτιννύων")],
+    ("qya-ac", 46): [("μίγνυται δ’ αὖθις", "ὃς ἦν ἐλεγχθείς")],
+    ("qya-ac", 99): [("τὰς δὲ πεντήκοντα", "γενόμενος παρθένων")],
+    ("qya-ac", 142): [("πρὶν ἢ Χάρμον", "γενομένης ἐπιθυμίας")],
+    ("qya-ac", 163): [("ἃς αἰσχρὰς ἠπίστατο", "συναγρυπνήσας ἐραστής")],
+    ("qya-ag", 172): [("ἡβήσαντες δὲ ἀδελφαῖς", "συνουσίαν ἠσκημένοι")],
+    ("qya-ag", 383): [("ὡς δὴ προὖπτον αὐτῶν", "τῆς ἐπιθυμίας μελῶν")],
+    ("qya-ag", 385): [("καὶ τὰ μόρια ἐφέξει", "σαλευομένης ἐπιθυμίας")],
+    ("qya-ag", 777): [("Ἀλλ’ οὐδὲ συνιᾶσιν", "ἀκρασίας ἐξουσία")],
 }
 
 
 def greek_of(wid, u):
     cuts = SENTENCE_CUTS.get((wid, u.seq))
-    if not cuts:
-        return u.text
-    text = u.text
+    return cut_text(u.text, cuts) if cuts else u.text
+
+
+def cut_text(text, cuts):
     for start, end in cuts if isinstance(cuts, list) else [cuts]:
         i = 0 if start is None else text.index(start)
         j = len(text) if end is None else text.index(end, i) + len(end)
         text = text[:i] + "〔原文从略〕 " + text[j:]
     return text
+
+
+def split_greek(wid, u):
+    """超长单元：按原文切节（保持与译文节次一致），切好后再删从略语句。"""
+    cut = SENTENCE_CUTS.get((wid, u.seq))
+    ps = pieces.pieces(u.text)
+    if cut:
+        assert any(cut[0] in p for p in ps), (wid, u.seq)
+        ps = [cut_text(p, cut) if cut[0] in p else p for p in ps]
+    return ps
 
 
 STATUS_ZH = {"draft": "AI 初译，未审校", "reviewed": "AI 翻译、AI 审校",
@@ -261,7 +300,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                     grc.append({"k": "vl"} if verse else {"k": "t", "v": " "})
                 if verse and i < len(labels) and labels[i]:
                     grc.append({"k": "vn", "v": short_label(labels[i])})
-                grc += segments(greek_of(wid, u), verse)
+                grc += (segments("\n".join(split_greek(wid, u)), True) if (wid, u.seq) in pieces.SPLIT_UNITS
+                         else segments(greek_of(wid, u), verse))
             text = "\n".join(body).strip()
             generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
             if generic:
@@ -289,7 +329,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted or generic else "\n".join(greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
+                          "grc": "" if omitted or generic else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
+                                                                   else greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
         if gap:
