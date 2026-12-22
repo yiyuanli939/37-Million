@@ -3,8 +3,9 @@ eul_wid: rrg-ak
 title_zh: 论哲人的神圣技艺
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

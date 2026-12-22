@@ -3,8 +3,9 @@ eul_wid: rrg-an
 title_zh: 波斯人所发现之铜的浸染法
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

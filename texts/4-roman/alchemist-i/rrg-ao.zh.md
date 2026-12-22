@@ -3,8 +3,9 @@ eul_wid: rrg-ao
 title_zh: 黑色干粉的制法
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

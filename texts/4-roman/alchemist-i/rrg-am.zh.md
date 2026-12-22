@@ -3,8 +3,9 @@ eul_wid: rrg-am
 title_zh: 论形相是复合的而非单纯的
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

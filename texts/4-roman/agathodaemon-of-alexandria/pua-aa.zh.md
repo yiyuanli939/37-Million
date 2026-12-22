@@ -3,8 +3,9 @@ eul_wid: pua-aa
 title_zh: 阿伽托代蒙论俄耳甫斯神谕：汇编与注解
 author_zh: 亚历山大里亚的阿伽托代蒙
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

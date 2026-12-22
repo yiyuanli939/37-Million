@@ -3,8 +3,9 @@ eul_wid: rrg-bf
 title_zh: 查士丁尼皇帝的用法
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

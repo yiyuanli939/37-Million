@@ -3,8 +3,9 @@ eul_wid: rrg-ch
 title_zh: 黄金的制作
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
