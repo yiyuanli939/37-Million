@@ -3,8 +3,9 @@ eul_wid: umi-al
 title_zh: 月令养生诗
 author_zh: 佚名医学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

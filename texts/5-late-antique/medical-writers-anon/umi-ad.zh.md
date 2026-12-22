@@ -3,8 +3,9 @@ eul_wid: umi-ad
 title_zh: 论尿（依波斯人之说）
 author_zh: 佚名医学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

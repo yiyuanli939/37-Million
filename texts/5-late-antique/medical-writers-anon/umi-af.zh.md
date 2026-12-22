@@ -3,8 +3,9 @@ eul_wid: umi-af
 title_zh: 论希波克拉底《格言》
 author_zh: 佚名医学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: umi-ab
 title_zh: 论放血所出血液的颜色（波斯医学）
 author_zh: 佚名医学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
