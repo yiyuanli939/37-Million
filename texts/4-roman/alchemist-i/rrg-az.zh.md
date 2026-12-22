@@ -1,6 +1,6 @@
 ---
 eul_wid: rrg-az
-title_zh: 论片状雄黄的白化
+title_zh: 论片状砷黄的白化
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
 status: draft

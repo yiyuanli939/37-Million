@@ -1,6 +1,6 @@
 ---
 eul_wid: rrg-ap
-title_zh: 除锈变紫之后的处理为何
+title_zh: 锈化之后的处理为何
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
 status: draft

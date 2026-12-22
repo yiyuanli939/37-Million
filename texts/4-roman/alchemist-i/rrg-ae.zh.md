@@ -1,6 +1,6 @@
 ---
 eul_wid: rrg-ae
-title_zh: 金、银、铜焊接用硝沫的制法
+title_zh: 金、银、铜焊接用碱沫的制法
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
 status: draft

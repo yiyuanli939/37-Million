@@ -1,6 +1,6 @@
 ---
 eul_wid: odi-ab
-title_zh: 论星占残篇
+title_zh: 论水钟残篇
 author_zh: 亚历山大里亚的希罗
 source_commit: 6466091
 status: draft

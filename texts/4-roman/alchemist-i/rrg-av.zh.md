@@ -1,6 +1,6 @@
 ---
 eul_wid: rrg-av
-title_zh: 论无印银的制作
+title_zh: 论无记银的制作
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
 status: draft

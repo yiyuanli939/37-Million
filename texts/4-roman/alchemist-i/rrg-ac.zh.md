@@ -1,6 +1,6 @@
 ---
 eul_wid: rrg-ac
-title_zh: 欲以雷石制模范与铸件，当如此行
+title_zh: 欲以青铜制模子与铸件，当如此行
 author_zh: 佚名炼金术士（一）
 source_commit: 6466091
 status: draft
