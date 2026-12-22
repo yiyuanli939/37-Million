@@ -3,8 +3,9 @@ eul_wid: skw-ai
 title_zh: 塞松科西斯（残篇乙）
 author_zh: 佚名
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
