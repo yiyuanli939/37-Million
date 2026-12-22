@@ -3,8 +3,9 @@ eul_wid: rye-bd
 title_zh: 论言辞的开场讲话
 author_zh: 忒弥斯提奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
