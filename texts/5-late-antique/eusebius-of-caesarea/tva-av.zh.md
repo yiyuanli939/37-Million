@@ -3,8 +3,9 @@ eul_wid: tva-av
 title_zh: 福音的证明
 author_zh: 优西比乌
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
