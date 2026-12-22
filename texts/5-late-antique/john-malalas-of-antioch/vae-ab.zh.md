@@ -3,8 +3,9 @@ eul_wid: vae-ab
 title_zh: 编年纪选录
 author_zh: 安条克的约翰·马拉拉斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
