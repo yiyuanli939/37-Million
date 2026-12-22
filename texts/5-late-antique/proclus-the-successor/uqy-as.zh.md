@@ -3,8 +3,9 @@ eul_wid: uqy-as
 title_zh: 铭体诗
 author_zh: 普罗克洛
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -26,7 +27,7 @@ translator: Claude (AI)
 狄奥尼索斯：他右手持着酒杯，
 
 ### @7
-用火红的常春藤束住头上金黄的
+用油亮的常春藤束住头上金黄的
 
 ### @8
 长发，左手掌中握着神杖，

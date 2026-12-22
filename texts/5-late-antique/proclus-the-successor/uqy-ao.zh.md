@@ -3,8 +3,9 @@ eul_wid: uqy-ao
 title_zh: 自然学要义
 author_zh: 普罗克洛
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
