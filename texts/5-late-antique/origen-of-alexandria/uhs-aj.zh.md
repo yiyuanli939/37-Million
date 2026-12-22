@@ -3,8 +3,9 @@ eul_wid: uhs-aj
 title_zh: 论雅歌（青年时期所作两卷）
 author_zh: 奥利金
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
