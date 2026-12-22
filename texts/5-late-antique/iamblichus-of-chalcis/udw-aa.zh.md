@@ -3,8 +3,9 @@ eul_wid: udw-aa
 title_zh: 尼科马科斯《算术导论》注
 author_zh: 扬布里柯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

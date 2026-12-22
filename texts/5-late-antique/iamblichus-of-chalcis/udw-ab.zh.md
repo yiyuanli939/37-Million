@@ -3,8 +3,9 @@ eul_wid: udw-ab
 title_zh: 论毕达哥拉斯派的生活
 author_zh: 扬布里柯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
