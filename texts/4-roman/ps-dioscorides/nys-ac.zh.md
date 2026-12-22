@@ -3,8 +3,9 @@ eul_wid: nys-ac
 title_zh: 论石
 author_zh: 伪狄奥斯科里德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

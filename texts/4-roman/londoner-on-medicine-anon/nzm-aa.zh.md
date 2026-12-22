@@ -3,8 +3,9 @@ eul_wid: nzm-aa
 title_zh: 伦敦医学纸草残篇
 author_zh: 佚名（伦敦纸草医家）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
