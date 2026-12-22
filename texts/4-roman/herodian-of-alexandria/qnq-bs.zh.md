@@ -4,8 +4,9 @@ title_zh: 论数词
 author_zh: 亚历山大里亚的希罗狄安
 source_commit: 6466091
 keep_greek: yes
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

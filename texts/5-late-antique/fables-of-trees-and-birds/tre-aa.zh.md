@@ -3,8 +3,9 @@ eul_wid: tre-aa
 title_zh: 海德堡纸草残篇
 author_zh: 树与鸟的寓言
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -74,7 +75,7 @@ translator: Claude (AI)
 一只鸢抓走了一只雏鸟，这钩爪的、见什么都爱抢的家伙，
 
 ### @16
-立在那一本双干的树
+立在那双干树的
 中间，用嘴和颚
 吞食着它。夜莺见了，高声啼叫，
 为伊堤斯，为伊堤斯哀哭。

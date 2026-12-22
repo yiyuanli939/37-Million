@@ -3,12 +3,13 @@ eul_wid: sck-aa
 title_zh: 丧子哀歌
 author_zh: 哀歌
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
-如今我要为你痛哭——你早已〔……〕（？）——
+如今我就要为你痛哭——虽然你尚在人世，为时尚早（？）——
 我像对待死者一样，在你死前就立起坟墓，
 孩子啊，〔立起〕战车与一切……
 你被称为携光者，孩子；

@@ -3,8 +3,9 @@ eul_wid: ttm-aa
 title_zh: 论鸟鸣残篇
 author_zh: 百鸟集会
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

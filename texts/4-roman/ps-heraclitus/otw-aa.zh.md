@@ -3,8 +3,9 @@ eul_wid: otw-aa
 title_zh: 论神与虔敬残篇
 author_zh: 伪赫拉克利特
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

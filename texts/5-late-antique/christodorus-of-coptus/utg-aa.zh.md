@@ -3,8 +3,9 @@ eul_wid: utg-aa
 title_zh: 生平证言
 author_zh: 科普托斯的克里斯托多罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

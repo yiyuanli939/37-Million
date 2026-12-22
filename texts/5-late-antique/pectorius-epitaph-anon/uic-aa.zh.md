@@ -3,8 +3,9 @@ eul_wid: uic-aa
 title_zh: 佩克托里俄斯墓志铭
 author_zh: 佚名
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1-4
