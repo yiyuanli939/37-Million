@@ -3,8 +3,9 @@ eul_wid: vli-aa
 title_zh: 尤利安波斯远征记
 author_zh: 史家马格努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
