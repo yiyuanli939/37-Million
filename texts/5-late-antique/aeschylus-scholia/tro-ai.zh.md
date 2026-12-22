@@ -3,9 +3,10 @@ eul_wid: tro-ai
 title_zh: 《普罗米修斯》等剧古注
 author_zh: 埃斯库罗斯古注
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

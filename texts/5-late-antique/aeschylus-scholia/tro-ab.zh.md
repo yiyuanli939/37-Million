@@ -3,9 +3,10 @@ eul_wid: tro-ab
 title_zh: 埃斯库罗斯原特里克利尼乌斯古注
 author_zh: 埃斯库罗斯古注
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

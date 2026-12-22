@@ -3,9 +3,10 @@ eul_wid: tro-ah
 title_zh: 特里克利尼乌斯《阿伽门农》古注
 author_zh: 埃斯库罗斯古注
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

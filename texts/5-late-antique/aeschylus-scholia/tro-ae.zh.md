@@ -3,9 +3,10 @@ eul_wid: tro-ae
 title_zh: 《被缚的普罗米修斯》旧古注
 author_zh: 埃斯库罗斯古注
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
