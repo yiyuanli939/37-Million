@@ -1,6 +1,6 @@
 ---
 eul_wid: nyi-ac
-title_zh: 《论药物》
+title_zh: 论药物
 author_zh: 狄奥斯科里德斯
 source_commit: 6466091
 status: draft
