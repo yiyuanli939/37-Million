@@ -3,8 +3,9 @@ eul_wid: ums-aa
 title_zh: 帕提亚驿程志
 author_zh: 佚名地理学家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

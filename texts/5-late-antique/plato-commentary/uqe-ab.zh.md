@@ -3,8 +3,9 @@ eul_wid: uqe-ab
 title_zh: 柏拉图晚期注
 author_zh: 柏拉图注疏
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

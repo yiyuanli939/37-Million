@@ -3,8 +3,9 @@ eul_wid: vng-ab
 title_zh: 《预备练习》导论
 author_zh: 阿弗托尼奥斯注佚名作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

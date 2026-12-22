@@ -3,8 +3,9 @@ eul_wid: sfm-aa
 title_zh: 阿拉伯志残篇
 author_zh: 史家乌拉尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: szc-ac
 title_zh: 阿尔忒米多罗斯《地理志》节要
 author_zh: 赫拉克勒亚的马尔西安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

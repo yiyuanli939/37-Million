@@ -3,8 +3,9 @@ eul_wid: vls-ab
 title_zh: 《辨谬篇》注疏
 author_zh: 《辨谬篇》佚名注者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

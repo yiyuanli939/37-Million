@@ -3,8 +3,9 @@ eul_wid: ufa-aa
 title_zh: 驳摩尼教教义
 author_zh: 吕科波利斯的亚历山大
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

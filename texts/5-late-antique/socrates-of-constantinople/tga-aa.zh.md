@@ -3,8 +3,9 @@ eul_wid: tga-aa
 title_zh: 教会史
 author_zh: 苏格拉底（教会史家）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

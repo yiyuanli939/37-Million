@@ -3,8 +3,9 @@ eul_wid: txi-aa
 title_zh: 预备练习
 author_zh: 安条克的阿弗托尼奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: uim-aa
 title_zh: 《尼各马可伦理学》第二至五卷注
 author_zh: 《尼各马可伦理学》佚名注者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

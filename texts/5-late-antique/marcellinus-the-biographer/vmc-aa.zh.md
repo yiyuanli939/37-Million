@@ -3,8 +3,9 @@ eul_wid: vmc-aa
 title_zh: 修昔底德传
 author_zh: 传记家马尔刻利努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

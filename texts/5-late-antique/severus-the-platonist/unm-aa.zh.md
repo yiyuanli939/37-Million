@@ -3,8 +3,9 @@ eul_wid: unm-aa
 title_zh: 论灵魂
 author_zh: 柏拉图派塞维鲁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

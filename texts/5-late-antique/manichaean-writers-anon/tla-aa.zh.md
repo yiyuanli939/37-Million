@@ -3,8 +3,9 @@ eul_wid: tla-aa
 title_zh: 论他身体的诞生
 author_zh: 摩尼教佚名作家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

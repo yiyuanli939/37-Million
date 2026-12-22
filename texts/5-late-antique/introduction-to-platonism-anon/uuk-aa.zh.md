@@ -3,8 +3,9 @@ eul_wid: uuk-aa
 title_zh: 柏拉图哲学导论
 author_zh: 佚名《柏拉图哲学导论》作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

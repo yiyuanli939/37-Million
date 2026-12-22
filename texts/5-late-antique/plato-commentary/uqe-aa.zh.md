@@ -3,8 +3,9 @@ eul_wid: uqe-aa
 title_zh: 柏拉图古注
 author_zh: 柏拉图注疏
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

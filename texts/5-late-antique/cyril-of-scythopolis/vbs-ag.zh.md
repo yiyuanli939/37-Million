@@ -3,8 +3,9 @@ eul_wid: vbs-ag
 title_zh: 忒奥格尼斯传
 author_zh: 斯基托波利斯的西里尔
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

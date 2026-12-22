@@ -3,8 +3,9 @@ eul_wid: tuq-ab
 title_zh: 亚里士多德通行本传
 author_zh: 亚里士多德传记
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

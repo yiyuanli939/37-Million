@@ -3,8 +3,9 @@ eul_wid: vbi-aa
 title_zh: 基督教地形学
 author_zh: 科斯马斯（印度航行者）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

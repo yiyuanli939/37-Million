@@ -3,8 +3,9 @@ eul_wid: szc-aa
 title_zh: 墨尼波斯《内海周航记》节要
 author_zh: 赫拉克勒亚的马尔西安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

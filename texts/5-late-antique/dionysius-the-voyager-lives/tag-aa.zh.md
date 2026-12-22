@@ -3,8 +3,9 @@ eul_wid: tag-aa
 title_zh: 狄奥尼修斯传
 author_zh: 周游者狄奥尼修斯传记
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

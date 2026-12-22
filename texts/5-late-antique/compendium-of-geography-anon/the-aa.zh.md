@@ -3,8 +3,9 @@ eul_wid: the-aa
 title_zh: 地理学简述
 author_zh: 佚名《地理学简述》作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
