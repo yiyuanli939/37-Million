@@ -1,5 +1,20 @@
 # 发布队列：每行一卷。"V0001" 正式发布；"V0001 sample" 排试样（预发布）；"V0001 rebuild <批次号>" 删除后按当前译文重排。
 # 改动本文件并推送即触发 .github/workflows/release.yml。已发布的正式卷会跳过。
+V0184
+V0185
+V0187
+V0188
+V0189
+V0190
+V0194
+V0186
+V0191
+V0192
+V0193
+V0195
+V0196
+V0197
+V0198
 V0001
 V0002
 V0003
@@ -266,16 +281,6 @@ V0121 update n3
 V0122 update n3
 # 从略处学者说明（批次 n4）
 V0007 update n4
-V0097 update n4
-V0098 update n4
-V0099 update n4
-V0100 update n4
-V0101 update n4
-V0102 update n4
-V0104 update n4
-V0139 update n4
-V0141 update n4
-V0154 update n4
 V0169 update n4
 V0170 update n4
 V0171 update n4
@@ -285,6 +290,23 @@ V0174 update n4
 V0175 update n4
 V0176 update n4
 V0177 update n4
+V0178
+V0179
+V0180
+V0181
+V0097 update n4
+V0098 update n4
+V0099 update n4
+V0100 update n4
+V0101 update n4
+V0102 update n4
+V0104 update n4
+# 已含从略说明，不另发：V0139 update n4
+# 已含从略说明，不另发：V0141 update n4
+# 已含从略说明，不另发：V0154 update n4
+V0139 update n4
+V0141 update n4
+V0154 update n4
 V0006 update n5
 V0008 update n5
 V0011 update n5
@@ -317,6 +339,20 @@ V0112 update n5
 V0113 update n5
 V0114 update n5
 V0115 update n5
+V0200
+V0201
+V0202
+V0203
+V0204
+V0205
+V0206
+V0207
+V0208
+V0209
+V0210
+V0211
+V0212
+V0213
 V0094
 V0095
 V0096
@@ -365,3 +401,124 @@ V0166
 V0167
 V0168
 V0154 update n6
+V0116 update n5
+V0199
+# V0229–V0243
+V0229
+V0230
+V0231
+V0232
+V0233
+V0234
+V0235
+V0236
+V0237
+V0238
+V0239
+V0240
+V0241
+V0242
+V0243
+V0140
+V0150
+V0151
+V0151 update n6
+V0152
+V0153
+V0141
+V0142
+V0143
+V0139 update n1
+V0141 update n1
+V0142 update n1
+V0144
+V0145
+V0146
+V0147
+V0148
+V0149
+# V0229–V0239 按统一译名修订（批次 v2b）
+V0229 update v2b
+V0230 update v2b
+V0231 update v2b
+V0232 update v2b
+V0233 update v2b
+V0234 update v2b
+V0235 update v2b
+V0236 update v2b
+V0237 update v2b
+V0238 update v2b
+V0239 update v2b
+V0214
+V0215
+V0216
+V0217
+V0218
+V0219
+V0220
+V0221
+# V0214–V0221 重新触发（此前 V0097 update n4 排版失败中断了队列）
+V0214 update n1
+V0215 update n1
+V0216 update n1
+V0217 update n1
+V0218 update n1
+V0219 update n1
+V0220 update n1
+V0221 update n1
+V0222
+V0223
+V0224
+V0225
+V0226
+V0227
+V0228
+V0169
+V0182
+V0183
+V0170
+V0172
+V0173
+V0169 update n1
+V0170 update n1
+V0171 update n1
+V0172 update n1
+V0173 update n1
+V0182 update n1
+V0183 update n1
+V0174
+V0175
+V0176
+V0177
+V0259
+V0260
+V0261
+V0262
+V0263
+V0264
+V0265
+V0266
+V0267
+V0268
+V0269
+V0270
+V0271
+V0272
+V0273
+V0364
+V0365
+V0274
+V0275
+V0276
+V0277
+V0278
+V0409
+V0410
+V0411
+V0412
+V0334
+V0335
+V0336
+V0337
+V0279
+V0280
