@@ -3,8 +3,9 @@ eul_wid: sfc-ab
 title_zh: 婚宴筹备残篇
 author_zh: 喜剧家欧安革洛斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -14,7 +15,7 @@ translator: Claude (AI)
 
 ### @2
 办得体面。这些不必向别人打听，
-我要亲眼看过，一五一十说给你听。
+我亲眼看着的，一五一十说给你听。
 
 ### @3
 甲：橄榄嘛，……
