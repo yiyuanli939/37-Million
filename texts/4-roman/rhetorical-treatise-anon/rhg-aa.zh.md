@@ -3,8 +3,9 @@ eul_wid: rhg-aa
 title_zh: 帕里斯向特洛伊议事会的演说
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

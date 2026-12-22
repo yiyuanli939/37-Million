@@ -3,8 +3,9 @@ eul_wid: rhg-aq
 title_zh: 论〈风格类型论〉一书
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

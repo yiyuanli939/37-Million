@@ -3,8 +3,9 @@ eul_wid: pws-aa
 title_zh: 修辞术
 author_zh: 佩林托斯的鲁福斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

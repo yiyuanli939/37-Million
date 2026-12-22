@@ -3,8 +3,9 @@ eul_wid: nzw-aa
 title_zh: 论崇高
 author_zh: 伪朗吉努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

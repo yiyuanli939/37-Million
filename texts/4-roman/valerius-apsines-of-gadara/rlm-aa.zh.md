@@ -3,8 +3,9 @@ eul_wid: rlm-aa
 title_zh: 论隐意问题
 author_zh: 加大拉的瓦莱里乌斯·阿普西涅斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: rhg-al
 title_zh: 觅材导论
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

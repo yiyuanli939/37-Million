@@ -3,8 +3,9 @@ eul_wid: qbs-ac
 title_zh: 第二护教辞
 author_zh: 殉道者查士丁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

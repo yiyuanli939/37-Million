@@ -3,8 +3,9 @@ eul_wid: rnu-aa
 title_zh: 诗篇释义残篇
 author_zh: 亚历山大里亚长老
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: rhg-af
 title_zh: 论完美言辞的四个部分
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

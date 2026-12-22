@@ -3,8 +3,9 @@ eul_wid: rhg-aj
 title_zh: 修辞术纲要（详本）
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

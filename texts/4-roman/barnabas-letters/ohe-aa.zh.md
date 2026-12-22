@@ -3,8 +3,9 @@ eul_wid: ohe-aa
 title_zh: 巴拿巴书信
 author_zh: 伪巴拿巴
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

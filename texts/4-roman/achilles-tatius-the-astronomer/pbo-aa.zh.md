@@ -3,8 +3,9 @@ eul_wid: pbo-aa
 title_zh: 导论摘编
 author_zh: 天文学家阿喀琉斯·塔提奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,8 +3,9 @@ eul_wid: rhg-an
 title_zh: 论言辞的修辞格（乙篇）
 author_zh: 佚名修辞学作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

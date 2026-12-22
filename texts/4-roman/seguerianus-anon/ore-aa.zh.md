@@ -3,8 +3,9 @@ eul_wid: ore-aa
 title_zh: 修辞术
 author_zh: 塞格里亚诺斯佚名作者
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

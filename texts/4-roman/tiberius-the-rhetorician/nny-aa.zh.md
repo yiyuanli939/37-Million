@@ -3,8 +3,9 @@ eul_wid: nny-aa
 title_zh: 论德摩斯梯尼的修辞格
 author_zh: 修辞学家提比略
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
