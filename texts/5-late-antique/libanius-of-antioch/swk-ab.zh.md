@@ -3,7 +3,7 @@ eul_wid: swk-ab
 source_commit: 6466091
 status: reviewed
 translator: Claude (AI)
-title_zh: 巴西略与利巴尼乌斯往来书信
+title_zh: 巴西尔与利巴尼乌斯往来书信
 author_zh: 安条克的利巴尼乌斯
 reviewer: Claude (AI, 独立审校)
 ---
