@@ -3,8 +3,9 @@ eul_wid: qmm-bh
 title_zh: 论人体各部分的用途
 author_zh: 盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
