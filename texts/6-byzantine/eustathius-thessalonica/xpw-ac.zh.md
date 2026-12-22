@@ -3,9 +3,10 @@ eul_wid: xpw-ac
 title_zh: 荷马〈奥德赛〉注
 author_zh: 忒萨洛尼基的欧斯塔提奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @97
