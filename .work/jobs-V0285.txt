@@ -1,0 +1,7 @@
+/home/claude/37-Million/.work/prompt-qwm-by-1-14.md
+/home/claude/37-Million/.work/prompt-qwm-bz-1-4.md
+/home/claude/37-Million/.work/prompt-qwm-ca-1-13.md
+/home/claude/37-Million/.work/prompt-qwm-ca-14-26.md
+/home/claude/37-Million/.work/prompt-qwm-ca-27-34.md /home/claude/37-Million/.work/prompt-qwm-cb-1-6.md
+/home/claude/37-Million/.work/prompt-qwm-cc-1-19.md
+/home/claude/37-Million/.work/prompt-qwm-cd-1-8.md /home/claude/37-Million/.work/prompt-qwm-ce-1-9.md

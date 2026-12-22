@@ -1,0 +1,19 @@
+/home/claude/37-Million/.work/prompt-qwm-ap-1-16.md
+/home/claude/37-Million/.work/prompt-qwm-ap-17-32.md
+/home/claude/37-Million/.work/prompt-qwm-ap-33-48.md
+/home/claude/37-Million/.work/prompt-qwm-ap-49-64.md
+/home/claude/37-Million/.work/prompt-qwm-ap-65-81.md
+/home/claude/37-Million/.work/prompt-qwm-ap-82-97.md
+/home/claude/37-Million/.work/prompt-qwm-ap-98-113.md
+/home/claude/37-Million/.work/prompt-qwm-ap-114-129.md
+/home/claude/37-Million/.work/prompt-qwm-ap-130-144.md
+/home/claude/37-Million/.work/prompt-qwm-ap-145-158.md
+/home/claude/37-Million/.work/prompt-qwm-ap-159-173.md
+/home/claude/37-Million/.work/prompt-qwm-ap-174-187.md
+/home/claude/37-Million/.work/prompt-qwm-ap-188-200.md /home/claude/37-Million/.work/prompt-qwm-aq-1-6.md
+/home/claude/37-Million/.work/prompt-qwm-ar-1-11.md /home/claude/37-Million/.work/prompt-qwm-as-1-7.md
+/home/claude/37-Million/.work/prompt-qwm-at-1-16.md
+/home/claude/37-Million/.work/prompt-qwm-at-17-33.md
+/home/claude/37-Million/.work/prompt-qwm-au-1-15.md
+/home/claude/37-Million/.work/prompt-qwm-av-1-14.md
+/home/claude/37-Million/.work/prompt-qwm-av-15-22.md /home/claude/37-Million/.work/prompt-qwm-aw-1-5.md
