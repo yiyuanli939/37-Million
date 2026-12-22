@@ -28,6 +28,7 @@ LICENSE = "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
 MARK = re.compile(r"\[(para|bis|so|et|abrasum|spk_[^\]]*|ln_[^\]]*)\]")
 # 不翻译、不收入的原文段落：{eul_wid: [(起, 止, 说明)]}。成书、对齐数据里原位置注明。
 NOT_TRANSLATED = {
+    "qeu-aj": [(1, 54, "伪琉善《爱欲篇》全篇：论爱少年与爱女人的对话，涉及以未成年人为对象的情欲")],
     "ajg-aa": [(16517, 17790, "《希腊诗选》中以少年为对象的情色诗集，涉及对未成年人的性描写")],
 }
 
@@ -346,7 +347,20 @@ SENTENCE_CUTS = {
 }
 
 
+# 按字符区间切除的从略处：tools/cuts-*.json 里 [wid, 单元, 起, 止]
+SPAN_CUTS = {}
+for _f in sorted(Path(__file__).parent.glob("cuts-*.json")):
+    for _w, _u, _i, _j in json.loads(_f.read_text(encoding="utf-8")):
+        SPAN_CUTS.setdefault((_w, _u), []).append((_i, _j))
+
+
 def greek_of(wid, u):
+    spans = SPAN_CUTS.get((wid, u.seq))
+    if spans:
+        text = u.text
+        for i, j in sorted(spans, reverse=True):
+            text = text[:i] + "〔原文从略〕 " + text[j:]
+        return text
     cuts = SENTENCE_CUTS.get((wid, u.seq))
     return cut_text(u.text, cuts) if cuts else u.text
 
@@ -652,7 +666,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "author_en": r["author_en"], "title_en": r["work_en"], "range": rng,
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
               "omitted": [f"{omissions.span(l)}（{omissions.units_ref(x, y)}{'' if full else '，单元内部分语句'}）从略："
-                          f"{omissions.REASON}" for x, y, l, full in spans]}
+                          f"{omissions.REASON}" for x, y, l, full in spans]
+              + [f"@{u} 有内容从略，原文与译文均不收" for (w, u) in sorted(SPAN_CUTS) if w == wid and lo <= u <= hi]}
         works.append(wk)
         if spans:
             omitted_works.append((author_zh, work_zh, wid, spans))
