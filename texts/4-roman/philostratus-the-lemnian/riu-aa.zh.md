@@ -3,8 +3,9 @@ eul_wid: riu-aa
 title_zh: 画记
 author_zh: 莱姆诺斯的菲洛斯特拉托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -142,8 +143,6 @@ translator: Claude (AI)
 > 据传，索福克勒斯家中曾接待过阿斯克勒庇俄斯的神像。原文“ἀνθρήνιον”指蜂巢或类似蜂窝之物，译作“蜂巢”。
 
 ### @26
-许阿铿托斯。十四。
-
 〔此处原诗为涉及未成年人的情色内容，本书从略。〕
 
 ### @27

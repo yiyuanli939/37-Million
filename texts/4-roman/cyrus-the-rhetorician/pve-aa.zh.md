@@ -3,8 +3,9 @@ eul_wid: pve-aa
 title_zh: 论争点
 author_zh: 修辞家居鲁士
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

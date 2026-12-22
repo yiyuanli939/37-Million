@@ -3,8 +3,9 @@ eul_wid: okq-ac
 title_zh: 演说集
 author_zh: 普鲁萨的金嘴狄翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

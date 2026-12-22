@@ -3,8 +3,9 @@ eul_wid: qok-ac
 title_zh: 论马其顿政制残篇
 author_zh: 马其顿的波吕埃诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

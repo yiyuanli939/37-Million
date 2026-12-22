@@ -3,8 +3,9 @@ eul_wid: nno-aa
 title_zh: 论异语与语病
 author_zh: 萨第斯的波利比乌斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

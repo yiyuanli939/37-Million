@@ -3,8 +3,9 @@ eul_wid: oug-aa
 title_zh: 致菲洛克塞诺斯书信
 author_zh: 安条克的狄奥尼修斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

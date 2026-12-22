@@ -3,8 +3,9 @@ eul_wid: pmi-aa
 title_zh: 无头书信补遗
 author_zh: 修辞家弗龙通
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

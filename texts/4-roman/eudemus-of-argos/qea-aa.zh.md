@@ -3,9 +3,10 @@ eul_wid: qea-aa
 title_zh: 论修辞用语
 author_zh: 阿尔戈斯的欧德摩斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

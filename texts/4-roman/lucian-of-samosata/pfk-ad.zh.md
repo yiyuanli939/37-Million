@@ -3,8 +3,9 @@ eul_wid: pfk-ad
 title_zh: 为问候时的失误辩解
 author_zh: 萨摩萨塔的琉善
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

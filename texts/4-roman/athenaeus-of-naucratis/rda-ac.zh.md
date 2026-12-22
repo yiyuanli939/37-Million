@@ -3,8 +3,9 @@ eul_wid: rda-ac
 title_zh: 论叙利亚诸王
 author_zh: 瑙克拉提斯的阿特纳奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

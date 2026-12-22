@@ -3,8 +3,9 @@ eul_wid: pfk-bb
 title_zh: 如何撰写历史
 author_zh: 萨摩萨塔的琉善
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

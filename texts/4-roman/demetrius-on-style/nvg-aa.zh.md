@@ -3,8 +3,9 @@ eul_wid: nvg-aa
 title_zh: 书信体二例（伪作）
 author_zh: 德米特里（《论风格》作者）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

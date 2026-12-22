@@ -3,8 +3,9 @@ eul_wid: pfk-as
 title_zh: 赫耳墨提摩斯，或论诸派
 author_zh: 萨摩萨塔的琉善
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

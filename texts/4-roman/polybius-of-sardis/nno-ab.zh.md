@@ -3,8 +3,9 @@ eul_wid: nno-ab
 title_zh: 辞格残篇
 author_zh: 萨第斯的波利比乌斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

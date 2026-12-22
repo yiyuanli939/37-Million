@@ -3,8 +3,9 @@ eul_wid: qng-aa
 title_zh: 论强力的方法
 author_zh: 塔尔索斯的赫摩根尼
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

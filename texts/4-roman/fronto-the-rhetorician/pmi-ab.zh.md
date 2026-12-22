@@ -3,8 +3,9 @@ eul_wid: pmi-ab
 title_zh: 致马可·凯撒及往来书信
 author_zh: 修辞家弗龙通
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

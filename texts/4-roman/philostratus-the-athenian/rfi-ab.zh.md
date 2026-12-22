@@ -3,8 +3,9 @@ eul_wid: rfi-ab
 title_zh: 智者传
 author_zh: 雅典的菲洛斯特拉托斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

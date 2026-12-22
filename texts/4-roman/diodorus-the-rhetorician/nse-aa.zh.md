@@ -3,8 +3,9 @@ eul_wid: nse-aa
 title_zh: 残篇：二人
 author_zh: 修辞家狄奥多罗斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

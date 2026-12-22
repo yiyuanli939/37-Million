@@ -3,8 +3,9 @@ eul_wid: qok-ab
 title_zh: 谋略集
 author_zh: 马其顿的波吕埃诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

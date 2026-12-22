@@ -3,8 +3,9 @@ eul_wid: rvm-aa
 title_zh: 论论证
 author_zh: 青年修辞家米努基阿努斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
