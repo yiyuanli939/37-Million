@@ -3,8 +3,9 @@ eul_wid: skw-aj
 title_zh: 塞松科西斯（残篇丙）
 author_zh: 佚名
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -21,7 +22,7 @@ translator: Claude (AI)
 黄金……被歹徒……漂泊，才流落到这些地方……”
 
 ### @3
-……照这样的约定，塞松科西斯向……述说自己的过失。
+……按这番叮嘱，塞松科西斯向……述说自己的过失。
 有一次，墨阿墨里斯出来散步，来到塞松科西斯所在的地方。
 她停步观看流水；目光转向塞松科西斯，看见了这个男子……
 为此她心中苦恼，就走开了。
