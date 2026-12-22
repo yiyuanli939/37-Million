@@ -3,8 +3,9 @@ eul_wid: nyi-ab
 title_zh: 论芍药及其功效
 author_zh: 狄奥斯科里德斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
