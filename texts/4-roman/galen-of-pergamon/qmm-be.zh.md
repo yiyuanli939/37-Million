@@ -3,8 +3,9 @@ eul_wid: qmm-be
 title_zh: 动脉中是否依自然本性含有血液
 author_zh: 盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

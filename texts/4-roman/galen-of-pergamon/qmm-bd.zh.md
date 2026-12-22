@@ -3,8 +3,9 @@ eul_wid: qmm-bd
 title_zh: 论自著各书的次序——致欧根尼阿诺斯
 author_zh: 盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

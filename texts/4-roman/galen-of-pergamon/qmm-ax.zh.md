@@ -3,8 +3,9 @@ eul_wid: qmm-ax
 title_zh: 柏拉图《蒂迈欧》医学内容注（残篇）
 author_zh: 盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
