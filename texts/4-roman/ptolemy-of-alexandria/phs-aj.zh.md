@@ -3,8 +3,9 @@ eul_wid: phs-aj
 title_zh: 行星假说
 author_zh: 托勒密
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

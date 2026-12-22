@@ -3,8 +3,9 @@ eul_wid: phs-ak
 title_zh: 托勒密《论倾向》等残篇与证言
 author_zh: 托勒密
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
