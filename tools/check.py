@@ -123,6 +123,8 @@ def check_file(path, man, variants):
             continue
         text_only = "\n".join(l for l in body.split("\n") if not l.startswith("> "))
         outside = PAREN.sub("", text_only)
+        # 几何题里的点名（大写字母，如 ΓEA）不算残留希腊文
+        outside = re.sub(r"(?<![Ͱ-Ͽἀ-῿])[A-ZΑ-Ω]{1,5}(?![Ͱ-Ͽἀ-῿])", "", outside)
         g = GREEK.findall(outside)
         if len(g) > 3 and meta.get("keep_greek") != "yes":
             errs.append(f"{tag}：残留希腊文 {''.join(g[:20])}")
