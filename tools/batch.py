@@ -237,6 +237,8 @@ def cmd_review_prompts(a):
 
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    if wid in ("yem-aa", "xia-aa", "xie-aa", "xib-aa"):
+        return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
     if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
