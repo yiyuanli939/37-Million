@@ -366,6 +366,7 @@ V0167
 V0168
 V0154 update n6
 V0116 update n5
+<<<<<<< HEAD
 # V0229–V0243
 V0229
 V0230
@@ -382,3 +383,38 @@ V0240
 V0241
 V0242
 V0243
+=======
+V0140
+V0150
+V0151
+V0151 update n6
+V0152
+V0153
+V0139 update n4
+V0141 update n4
+V0154 update n4
+V0141
+V0142
+V0143
+V0139 update n1
+V0141 update n1
+V0142 update n1
+V0144
+V0145
+V0146
+V0147
+V0148
+V0149
+>>>>>>> origin/main
+# V0229–V0239 按统一译名修订（批次 v2b）
+V0229 update v2b
+V0230 update v2b
+V0231 update v2b
+V0232 update v2b
+V0233 update v2b
+V0234 update v2b
+V0235 update v2b
+V0236 update v2b
+V0237 update v2b
+V0238 update v2b
+V0239 update v2b

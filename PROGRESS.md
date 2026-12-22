@@ -11,6 +11,13 @@
 
 ## 记录
 
+### 2026-12-21 V0139–V0153 线程（分支 claude/project-thread-lkqe37）
+- 2026-12-21 23:35 UTC：V0139–V0153 全部译审并发布（V0139、V0141 另有 n4 修订版），已同步 Hugging Face。本线程无遗留。
+- 超长单元用 `tools/pieces.py` 分节翻译和排版（V0140 msa-ab）。
+- 发布任务按 releases.txt 顺序执行，遇到第一个未译完的卷就整体失败，后面的行不会执行。
+- 工具：`tools/jobs.py` 切任务，`tools/prompts/brief.md`、`brief_review.md` 为子任务说明，`tools/assemble_vol.py` 组装，`tools/my_files.py` 列文件。
+- 从略清单见各卷 `release-notes/`。
+
 ### 2026-12-21 全书译名统一
 - merge-conflicts.tsv 的异译已裁定：定名写入 `glossary/names.tsv`，旧译→新译对照在 `glossary/renames.tsv`。同名异人、异地的条目不合并。
 - 各分支翻完后：先合并 main（names.tsv 冲突时以 main 的定名为准，只追加本分支的新专名），再运行 `tools/apply_names.py --all`，然后才登记发布。
