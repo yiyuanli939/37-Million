@@ -1,7 +1,7 @@
 ---
 eul_wid: uzu-ac
 title_zh: 爱比克泰德《手册》注
-author_zh: 奇里乞亚的辛普利基乌斯
+author_zh: 奇里乞亚的辛普里丘
 source_commit: 6466091
 status: draft
 translator: Claude (AI)
