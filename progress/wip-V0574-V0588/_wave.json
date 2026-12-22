@@ -1,0 +1,1817 @@
+{
+ "items": [
+  {
+   "order": 3649,
+   "eul_wid": "ufu-ab",
+   "start": 1,
+   "end": 78,
+   "words": 19570,
+   "author": "Menander the Rhetorician of Laodicea",
+   "work": "On Demonstratives",
+   "path": "texts/5-late-antique/menander-the-rhetorician/ufu-ab.zh.md",
+   "units": 78
+  },
+  {
+   "order": 3650,
+   "eul_wid": "ueq-aa",
+   "start": 1,
+   "end": 2,
+   "words": 329,
+   "author": "Nicolaus of Myra",
+   "work": "Preliminary Exercises (On Comparison)",
+   "path": "texts/5-late-antique/nicolaus-of-myra/ueq-aa.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3651,
+   "eul_wid": "ueq-ab",
+   "start": 1,
+   "end": 79,
+   "words": 12888,
+   "author": "Nicolaus of Myra",
+   "work": "Preliminary Exercises (Complete)",
+   "path": "texts/5-late-antique/nicolaus-of-myra/ueq-ab.zh.md",
+   "units": 79
+  },
+  {
+   "order": 3652,
+   "eul_wid": "ueq-ac",
+   "start": 1,
+   "end": 4,
+   "words": 1365,
+   "author": "Nicolaus of Myra",
+   "work": "Preliminary Exercises (Selected Chapters)",
+   "path": "texts/5-late-antique/nicolaus-of-myra/ueq-ac.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3653,
+   "eul_wid": "uxm-aa",
+   "start": 1,
+   "end": 15,
+   "words": 1960,
+   "author": "Severus of Antioch",
+   "work": "Narratives and Ethopoeiae",
+   "path": "texts/5-late-antique/severus-of-antioch/uxm-aa.zh.md",
+   "units": 15
+  },
+  {
+   "order": 3654,
+   "eul_wid": "spc-aa",
+   "start": 1,
+   "end": 198,
+   "words": 53456,
+   "author": "Sopater of Athens",
+   "work": "Scholia-Hermogenes's Status or Rhetorical Art",
+   "path": "texts/5-late-antique/sopater-of-athens/spc-aa.zh.md",
+   "units": 198
+  },
+  {
+   "order": 3655,
+   "eul_wid": "spc-ab",
+   "start": 1,
+   "end": 21,
+   "words": 5080,
+   "author": "Sopater of Athens",
+   "work": "Introduction to Aristides",
+   "path": "texts/5-late-antique/sopater-of-athens/spc-ab.zh.md",
+   "units": 21
+  },
+  {
+   "order": 3656,
+   "eul_wid": "spc-ac",
+   "start": 1,
+   "end": 349,
+   "words": 87837,
+   "author": "Sopater of Athens",
+   "work": "Division of Questions",
+   "path": "texts/5-late-antique/sopater-of-athens/spc-ac.zh.md",
+   "units": 349
+  },
+  {
+   "order": 3657,
+   "eul_wid": "upa-aa",
+   "start": 1,
+   "end": 12,
+   "words": 3195,
+   "author": "Troilus of Constantinople",
+   "work": "Introduction to Hermogenes' Art of Rhetoric",
+   "path": "texts/5-late-antique/troilus-of-constantinople/upa-aa.zh.md",
+   "units": 12
+  },
+  {
+   "order": 3658,
+   "eul_wid": "twe-bk",
+   "start": 1,
+   "end": 36,
+   "words": 10915,
+   "author": "Athanasius the Great of Alexandria",
+   "work": "Fourth Oratithe Arians",
+   "path": "texts/5-late-antique/athanasius-alexandria/twe-bk.zh.md",
+   "units": 36
+  },
+  {
+   "order": 3659,
+   "eul_wid": "sqg-bo",
+   "start": 1,
+   "end": 5,
+   "words": 204,
+   "author": "Epiphanius of Salamis",
+   "work": "On the Stoics (from On Faith)",
+   "path": "texts/5-late-antique/epiphanius-salamis/sqg-bo.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3660,
+   "eul_wid": "sne-bn",
+   "start": 1,
+   "end": 463,
+   "words": 11286,
+   "author": "Gregory of Nazianzus",
+   "work": "Poems Concerning Others",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-bn.zh.md",
+   "units": 463
+  },
+  {
+   "order": 3661,
+   "eul_wid": "sne-bt",
+   "start": 1,
+   "end": 1446,
+   "words": 29343,
+   "author": "Gregory of Nazianzus",
+   "work": "Poems About Himself",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-bt.zh.md",
+   "units": 1446
+  },
+  {
+   "order": 3662,
+   "eul_wid": "sne-bu",
+   "start": 1,
+   "end": 74,
+   "words": 4379,
+   "author": "Gregory of Nazianzus",
+   "work": "Theological Letters",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-bu.zh.md",
+   "units": 74
+  },
+  {
+   "order": 3663,
+   "eul_wid": "sne-by",
+   "start": 1,
+   "end": 1663,
+   "words": 38364,
+   "author": "Gregory of Nazianzus",
+   "work": "Moral Poem Thirty",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-by.zh.md",
+   "units": 1663
+  },
+  {
+   "order": 3664,
+   "eul_wid": "sne-cc",
+   "start": 1,
+   "end": 515,
+   "words": 10974,
+   "author": "Gregory of Nazianzus",
+   "work": "Dogmatic Poems",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-cc.zh.md",
+   "units": 515
+  },
+  {
+   "order": 3665,
+   "eul_wid": "sne-cl",
+   "start": 1,
+   "end": 803,
+   "words": 41589,
+   "author": "Gregory of Nazianzus",
+   "work": "Letters on Friendship and Duty",
+   "path": "texts/5-late-antique/gregory-nazianzus/sne-cl.zh.md",
+   "units": 803
+  },
+  {
+   "order": 3666,
+   "eul_wid": "uau-aj",
+   "start": 1,
+   "end": 41,
+   "words": 3397,
+   "author": "Pseudo-Justin the Christian Apologist",
+   "work": "On the Resurrection",
+   "path": "texts/5-late-antique/pseudo-justin/uau-aj.zh.md",
+   "units": 41
+  },
+  {
+   "order": 3667,
+   "eul_wid": "ssy-aa",
+   "start": 1,
+   "end": 1,
+   "words": 54,
+   "author": "Synodical Letter of the Council of Caesarea",
+   "work": "Fragment of a Letter",
+   "path": "texts/5-late-antique/council-of-caesarea-fragment/ssy-aa.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3668,
+   "eul_wid": "suc-aa",
+   "start": 1,
+   "end": 103,
+   "words": 30103,
+   "author": "Aristides the Music Theorist",
+   "work": "On Music",
+   "path": "texts/5-late-antique/aristides-the-musicologist/suc-aa.zh.md",
+   "units": 103
+  },
+  {
+   "order": 3669,
+   "eul_wid": "vpe-aa",
+   "start": 1,
+   "end": 24,
+   "words": 3455,
+   "author": "Astronomical Work  Anonymous",
+   "work": "Introduction to Harmonics",
+   "path": "texts/5-late-antique/astronomical-work-anon/vpe-aa.zh.md",
+   "units": 24
+  },
+  {
+   "order": 3670,
+   "eul_wid": "vpo-aa",
+   "start": 1,
+   "end": 71,
+   "words": 16064,
+   "author": "Christian Dialogue on Astrology  Anonymous",
+   "work": "On Astrology, Dialogue",
+   "path": "texts/5-late-antique/christian-on-astrology-anon/vpo-aa.zh.md",
+   "units": 71
+  },
+  {
+   "order": 3671,
+   "eul_wid": "ses-aa",
+   "start": 1,
+   "end": 28,
+   "words": 644,
+   "author": "Cleopatra the Alchemist",
+   "work": "On Weights and Measures",
+   "path": "texts/5-late-antique/cleopatra-the-alchemist/ses-aa.zh.md",
+   "units": 28
+  },
+  {
+   "order": 3672,
+   "eul_wid": "vou-aa",
+   "start": 1,
+   "end": 4,
+   "words": 149,
+   "author": "Collection of Musical Riddles Anonymous",
+   "work": "Poems Found at Delphi",
+   "path": "texts/5-late-antique/musical-riddles-anon/vou-aa.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3673,
+   "eul_wid": "shk-aa",
+   "start": 1,
+   "end": 259,
+   "words": 35015,
+   "author": "Cyranides  Anonymous",
+   "work": "Cyranides",
+   "path": "texts/5-late-antique/cyranides-anon/shk-aa.zh.md",
+   "units": 259
+  },
+  {
+   "order": 3674,
+   "eul_wid": "uka-aa",
+   "start": 1,
+   "end": 4,
+   "words": 951,
+   "author": "Damigeron the Magus",
+   "work": "On Stones",
+   "path": "texts/5-late-antique/damigeron-the-magus/uka-aa.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3675,
+   "eul_wid": "upk-aa",
+   "start": 1,
+   "end": 10,
+   "words": 2734,
+   "author": "Disciple of Isidore of Miletus Anonymous",
+   "work": "Euclid's Elements Book XV",
+   "path": "texts/5-late-antique/disciple-of-isidore-anon/upk-aa.zh.md",
+   "units": 10
+  },
+  {
+   "order": 3676,
+   "eul_wid": "tco-aa",
+   "start": 1,
+   "end": 348,
+   "words": 84096,
+   "author": "Hephaestion of Thebes",
+   "work": "Effects, Four Epitomes",
+   "path": "texts/5-late-antique/hephaestion-of-thebes/tco-aa.zh.md",
+   "units": 348
+  },
+  {
+   "order": 3677,
+   "eul_wid": "tco-ab",
+   "start": 1,
+   "end": 332,
+   "words": 73251,
+   "author": "Hephaestion of Thebes",
+   "work": "Effects",
+   "path": "texts/5-late-antique/hephaestion-of-thebes/tco-ab.zh.md",
+   "units": 332
+  },
+  {
+   "order": 3678,
+   "eul_wid": "tco-ac",
+   "start": 1,
+   "end": 2,
+   "words": 382,
+   "author": "Hephaestion of Thebes",
+   "work": "Astrological Excerpt B",
+   "path": "texts/5-late-antique/hephaestion-of-thebes/tco-ac.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3679,
+   "eul_wid": "tco-ad",
+   "start": 1,
+   "end": 2,
+   "words": 422,
+   "author": "Hephaestion of Thebes",
+   "work": "Astrological Excerpt A",
+   "path": "texts/5-late-antique/hephaestion-of-thebes/tco-ad.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3680,
+   "eul_wid": "tco-ae",
+   "start": 1,
+   "end": 1,
+   "words": 174,
+   "author": "Hephaestion of Thebes",
+   "work": "Astrological Excerpt C",
+   "path": "texts/5-late-antique/hephaestion-of-thebes/tco-ae.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3681,
+   "eul_wid": "ukk-aa",
+   "start": 1,
+   "end": 6,
+   "words": 923,
+   "author": "Isis Prophetissa",
+   "work": "Isis to Horus (Long)",
+   "path": "texts/5-late-antique/isis-prophetissa/ukk-aa.zh.md",
+   "units": 6
+  },
+  {
+   "order": 3682,
+   "eul_wid": "ukk-ab",
+   "start": 1,
+   "end": 6,
+   "words": 452,
+   "author": "Isis Prophetissa",
+   "work": "Isis to Horus (Short)",
+   "path": "texts/5-late-antique/isis-prophetissa/ukk-ab.zh.md",
+   "units": 6
+  },
+  {
+   "order": 3683,
+   "eul_wid": "toc-aa",
+   "start": 1,
+   "end": 7,
+   "words": 2127,
+   "author": "Leontius the Mechanic",
+   "work": "On the Construction of Aratus' Sphere",
+   "path": "texts/5-late-antique/leontius-the-mechanic/toc-aa.zh.md",
+   "units": 7
+  },
+  {
+   "order": 3684,
+   "eul_wid": "smk-aa",
+   "start": 1,
+   "end": 32,
+   "words": 2900,
+   "author": "Magical Treatises Anonymous",
+   "work": "Magical Papyri Christian Fragments",
+   "path": "texts/5-late-antique/magical-treatises-anon/smk-aa.zh.md",
+   "units": 32
+  },
+  {
+   "order": 3685,
+   "eul_wid": "smk-ab",
+   "start": 1,
+   "end": 4,
+   "words": 343,
+   "author": "Magical Treatises Anonymous",
+   "work": "Magical Papyri, Ostraca",
+   "path": "texts/5-late-antique/magical-treatises-anon/smk-ab.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3686,
+   "eul_wid": "smk-ac",
+   "start": 1,
+   "end": 3,
+   "words": 166,
+   "author": "Magical Treatises Anonymous",
+   "work": "Magical Papyri, Tablets",
+   "path": "texts/5-late-antique/magical-treatises-anon/smk-ac.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3687,
+   "eul_wid": "smk-ad",
+   "start": 1,
+   "end": 240,
+   "words": 62531,
+   "author": "Magical Treatises Anonymous",
+   "work": "Magical Papyri",
+   "path": "texts/5-late-antique/magical-treatises-anon/smk-ad.zh.md",
+   "units": 240
+  },
+  {
+   "order": 3688,
+   "eul_wid": "sac-aa",
+   "start": 1,
+   "end": 14,
+   "words": 2145,
+   "author": "Maximus of Ephesus",
+   "work": "On Beginnings, Epitome",
+   "path": "texts/5-late-antique/maximus-of-ephesus/sac-aa.zh.md",
+   "units": 14
+  },
+  {
+   "order": 3689,
+   "eul_wid": "sac-ab",
+   "start": 1,
+   "end": 55,
+   "words": 4038,
+   "author": "Maximus of Ephesus",
+   "work": "On Beginnings",
+   "path": "texts/5-late-antique/maximus-of-ephesus/sac-ab.zh.md",
+   "units": 55
+  },
+  {
+   "order": 3690,
+   "eul_wid": "vok-aa",
+   "start": 1,
+   "end": 74,
+   "words": 4250,
+   "author": "Musical Work Bellermanniana Anonymous",
+   "work": "Anonymous Writings-Music, Bellermannian",
+   "path": "texts/5-late-antique/musicbellermanniana-anon/vok-aa.zh.md",
+   "units": 74
+  },
+  {
+   "order": 3691,
+   "eul_wid": "veu-aa",
+   "start": 1,
+   "end": 36,
+   "words": 7247,
+   "author": "Olympiodorus the Alchemist of Alexandria",
+   "work": "To the Active Zosimus, What Was Said by Hermes and the Philosophers",
+   "path": "texts/5-late-antique/olympiodorus-the-alchemist/veu-aa.zh.md",
+   "units": 36
+  },
+  {
+   "order": 3692,
+   "eul_wid": "veu-ab",
+   "start": 1,
+   "end": 3,
+   "words": 575,
+   "author": "Olympiodorus the Alchemist of Alexandria",
+   "work": "On Sacred Art",
+   "path": "texts/5-late-antique/olympiodorus-the-alchemist/veu-ab.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3693,
+   "eul_wid": "sde-aa",
+   "start": 1,
+   "end": 2,
+   "words": 282,
+   "author": "Ostanes the Alchemist",
+   "work": "Ostanes the Philosopher to Petasius-This Sacred and Divine Art",
+   "path": "texts/5-late-antique/ostanes-the-alchemist/sde-aa.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3694,
+   "eul_wid": "sei-aa",
+   "start": 1,
+   "end": 2,
+   "words": 186,
+   "author": "Pappus the Alchemist",
+   "work": "Pappus the Philosopher Oath",
+   "path": "texts/5-late-antique/pappus-the-alchemist/sei-aa.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3695,
+   "eul_wid": "sum-aa",
+   "start": 1,
+   "end": 96,
+   "words": 14743,
+   "author": "Paul of Alexandria the Astrologer",
+   "work": "Elements of Astrology",
+   "path": "texts/5-late-antique/paul-of-alexandria/sum-aa.zh.md",
+   "units": 96
+  },
+  {
+   "order": 3696,
+   "eul_wid": "sum-ab",
+   "start": 1,
+   "end": 4,
+   "words": 980,
+   "author": "Paul of Alexandria the Astrologer",
+   "work": "Summary",
+   "path": "texts/5-late-antique/paul-of-alexandria/sum-ab.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3697,
+   "eul_wid": "sxo-aa",
+   "start": 1,
+   "end": 9,
+   "words": 1806,
+   "author": "Pelagius the Theologian",
+   "work": "Pelagius the Philosopher-This Divine and Sacred Art",
+   "path": "texts/5-late-antique/pelagius-the-theologian/sxo-aa.zh.md",
+   "units": 9
+  },
+  {
+   "order": 3698,
+   "eul_wid": "vvi-aa",
+   "start": 1,
+   "end": 691,
+   "words": 46310,
+   "author": "Pseudo-Maurice the Tactician",
+   "work": "Strategicon",
+   "path": "texts/5-late-antique/ps-maurice-the-tactician/vvi-aa.zh.md",
+   "units": 691
+  },
+  {
+   "order": 3699,
+   "eul_wid": "tow-aa",
+   "start": 1,
+   "end": 4,
+   "words": 931,
+   "author": "Salmanas the Alchemist",
+   "work": "Method by Which Spherical Hail is Made by the Renowned Craftsman Arabus Salmanas",
+   "path": "texts/5-late-antique/salmanas-the-alchemist/tow-aa.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3700,
+   "eul_wid": "sse-aa",
+   "start": 1,
+   "end": 14,
+   "words": 2678,
+   "author": "Synesius the Alchemist",
+   "work": "Synesius the Philosopher to Dioscorus-the Book of Democritus, as in Notes",
+   "path": "texts/5-late-antique/synesius-the-alchemist/sse-aa.zh.md",
+   "units": 14
+  },
+  {
+   "order": 3701,
+   "eul_wid": "ugy-aa",
+   "start": 1,
+   "end": 61,
+   "words": 10276,
+   "author": "The Naturalist",
+   "work": "Physiologus, First Redaction",
+   "path": "texts/5-late-antique/the-naturalist/ugy-aa.zh.md",
+   "units": 61
+  },
+  {
+   "order": 3702,
+   "eul_wid": "tyc-aa",
+   "start": 1,
+   "end": 2,
+   "words": 356,
+   "author": "Zosimus of Panopolis",
+   "work": "True Book of Sophos the Egyptian and the Divine Lord of the Hebrews Sabaoth",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-aa.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3703,
+   "eul_wid": "tyc-ab",
+   "start": 1,
+   "end": 8,
+   "words": 1826,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus-Instruments and Furnaces, Genuine Notes-the Omega Element",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ab.zh.md",
+   "units": 8
+  },
+  {
+   "order": 3704,
+   "eul_wid": "tyc-ac",
+   "start": 1,
+   "end": 3,
+   "words": 1178,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus the Divine-Virtue,-the Composition of Waters Practice A",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ac.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3705,
+   "eul_wid": "tyc-ad",
+   "start": 1,
+   "end": 5,
+   "words": 1529,
+   "author": "Zosimus of Panopolis",
+   "work": "On Instruments and Furnaces, Genuine Notes-the Omega Element",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ad.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3706,
+   "eul_wid": "tyc-ae",
+   "start": 1,
+   "end": 3,
+   "words": 512,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Evaporation of the Divine Water that Coagulates Mercury",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ae.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3707,
+   "eul_wid": "tyc-af",
+   "start": 1,
+   "end": 6,
+   "words": 1093,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Substances and the Four Bodies According to Democritus",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-af.zh.md",
+   "units": 6
+  },
+  {
+   "order": 3708,
+   "eul_wid": "tyc-ag",
+   "start": 1,
+   "end": 5,
+   "words": 270,
+   "author": "Zosimus of Panopolis",
+   "work": "On What is According to the Art, Substance and NSubstance",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ag.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3709,
+   "eul_wid": "tyc-ah",
+   "start": 1,
+   "end": 8,
+   "words": 1666,
+   "author": "Zosimus of Panopolis",
+   "work": "First Book of the Last Abstinence of Zosimus the Theban",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ah.zh.md",
+   "units": 8
+  },
+  {
+   "order": 3710,
+   "eul_wid": "tyc-ai",
+   "start": 1,
+   "end": 5,
+   "words": 334,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus's True Book of the Egyptian Sage and Divine Sabaoth",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ai.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3711,
+   "eul_wid": "tyc-aj",
+   "start": 1,
+   "end": 4,
+   "words": 569,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus of Panopolis, *Genuine Writing-the Divine Art*",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-aj.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3712,
+   "eul_wid": "tyc-ak",
+   "start": 1,
+   "end": 4,
+   "words": 285,
+   "author": "Zosimus of Panopolis",
+   "work": "Advisory Recommendations for Practitioners of the Art",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ak.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3713,
+   "eul_wid": "tyc-al",
+   "start": 1,
+   "end": 2,
+   "words": 303,
+   "author": "Zosimus of Panopolis",
+   "work": "InterpretatiEverything Simply and-Lights",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-al.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3714,
+   "eul_wid": "tyc-am",
+   "start": 1,
+   "end": 21,
+   "words": 3721,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus the Divine-Virtue and Interpretation",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-am.zh.md",
+   "units": 21
+  },
+  {
+   "order": 3715,
+   "eul_wid": "tyc-an",
+   "start": 1,
+   "end": 4,
+   "words": 301,
+   "author": "Zosimus of Panopolis",
+   "work": "On That All Liquids Are Called Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-an.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3716,
+   "eul_wid": "tyc-ao",
+   "start": 1,
+   "end": 4,
+   "words": 606,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Use of Round Alum, Counterargument",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ao.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3717,
+   "eul_wid": "tyc-ap",
+   "start": 1,
+   "end": 2,
+   "words": 194,
+   "author": "Zosimus of Panopolis",
+   "work": "On That the Art Has Spoken About One Dye",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ap.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3718,
+   "eul_wid": "tyc-aq",
+   "start": 1,
+   "end": 2,
+   "words": 290,
+   "author": "Zosimus of Panopolis",
+   "work": "On Bodies Being the Nourishment of Dyes",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-aq.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3719,
+   "eul_wid": "tyc-ar",
+   "start": 1,
+   "end": 7,
+   "words": 1140,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus the Divine-Virtue Practice A",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ar.zh.md",
+   "units": 7
+  },
+  {
+   "order": 3720,
+   "eul_wid": "tyc-as",
+   "start": 1,
+   "end": 2,
+   "words": 55,
+   "author": "Zosimus of Panopolis",
+   "work": "Excerpt-the Binding of the Virgin",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-as.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3721,
+   "eul_wid": "tyc-at",
+   "start": 1,
+   "end": 9,
+   "words": 1921,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Extensive Edition of the Work",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-at.zh.md",
+   "units": 9
+  },
+  {
+   "order": 3722,
+   "eul_wid": "tyc-au",
+   "start": 1,
+   "end": 5,
+   "words": 618,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Work to be Done at Every Time",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-au.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3723,
+   "eul_wid": "tyc-av",
+   "start": 1,
+   "end": 8,
+   "words": 1446,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Body of Magnesia and Economy",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-av.zh.md",
+   "units": 8
+  },
+  {
+   "order": 3724,
+   "eul_wid": "tyc-aw",
+   "start": 1,
+   "end": 4,
+   "words": 888,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus-Instruments and Furnaces",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-aw.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3725,
+   "eul_wid": "tyc-ax",
+   "start": 1,
+   "end": 3,
+   "words": 480,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus-Instruments and Furnaces",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ax.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3726,
+   "eul_wid": "tyc-ay",
+   "start": 1,
+   "end": 3,
+   "words": 620,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Evaporation of Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ay.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3727,
+   "eul_wid": "tyc-az",
+   "start": 1,
+   "end": 3,
+   "words": 131,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Difference of Burnt Copper",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-az.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3728,
+   "eul_wid": "tyc-ba",
+   "start": 1,
+   "end": 2,
+   "words": 268,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Difference of Burnt Copper",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ba.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3729,
+   "eul_wid": "tyc-bb",
+   "start": 1,
+   "end": 4,
+   "words": 791,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Economy of the Magnet Body",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bb.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3730,
+   "eul_wid": "tyc-bc",
+   "start": 1,
+   "end": 4,
+   "words": 876,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus to Theodorus, Chapters",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bc.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3731,
+   "eul_wid": "tyc-bd",
+   "start": 1,
+   "end": 1,
+   "words": 115,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Causes of Composition",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bd.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3732,
+   "eul_wid": "tyc-be",
+   "start": 1,
+   "end": 3,
+   "words": 668,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Tribikos and the Tube",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-be.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3733,
+   "eul_wid": "tyc-bf",
+   "start": 1,
+   "end": 2,
+   "words": 213,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Tribikos and the Tube",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bf.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3734,
+   "eul_wid": "tyc-bg",
+   "start": 1,
+   "end": 2,
+   "words": 327,
+   "author": "Zosimus of Panopolis",
+   "work": "Excerpt-Parts of Alchemy",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bg.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3735,
+   "eul_wid": "tyc-bh",
+   "start": 1,
+   "end": 2,
+   "words": 66,
+   "author": "Zosimus of Panopolis",
+   "work": "Making of Silver from Tutia",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bh.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3736,
+   "eul_wid": "tyc-bi",
+   "start": 1,
+   "end": 2,
+   "words": 265,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Preparation of Ochre",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bi.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3737,
+   "eul_wid": "tyc-bj",
+   "start": 1,
+   "end": 7,
+   "words": 1269,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Philosopher's Stone",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bj.zh.md",
+   "units": 7
+  },
+  {
+   "order": 3738,
+   "eul_wid": "tyc-bk",
+   "start": 1,
+   "end": 3,
+   "words": 563,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Scale of Blondness",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bk.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3739,
+   "eul_wid": "tyc-bl",
+   "start": 1,
+   "end": 2,
+   "words": 154,
+   "author": "Zosimus of Panopolis",
+   "work": "InterpretatiLights",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bl.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3740,
+   "eul_wid": "tyc-bm",
+   "start": 1,
+   "end": 4,
+   "words": 475,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Burning of Bodies",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bm.zh.md",
+   "units": 4
+  },
+  {
+   "order": 3741,
+   "eul_wid": "tyc-bn",
+   "start": 1,
+   "end": 2,
+   "words": 185,
+   "author": "Zosimus of Panopolis",
+   "work": "Poem of Zosimus, Act 3",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bn.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3742,
+   "eul_wid": "tyc-bo",
+   "start": 1,
+   "end": 1,
+   "words": 184,
+   "author": "Zosimus of Panopolis",
+   "work": "Poem of Zosimus, Act 3",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bo.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3743,
+   "eul_wid": "tyc-bp",
+   "start": 1,
+   "end": 1,
+   "words": 308,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus Speaks-Lime",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bp.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3744,
+   "eul_wid": "tyc-bq",
+   "start": 1,
+   "end": 2,
+   "words": 373,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus Speaks-Lime",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bq.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3745,
+   "eul_wid": "tyc-br",
+   "start": 1,
+   "end": 1,
+   "words": 33,
+   "author": "Zosimus of Panopolis",
+   "work": "Excerpt-Bronze Men",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-br.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3746,
+   "eul_wid": "tyc-bs",
+   "start": 1,
+   "end": 1,
+   "words": 73,
+   "author": "Zosimus of Panopolis",
+   "work": "Excerpt-White Lead",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bs.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3747,
+   "eul_wid": "tyc-bt",
+   "start": 1,
+   "end": 3,
+   "words": 428,
+   "author": "Zosimus of Panopolis",
+   "work": "Creation of Mercury",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bt.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3748,
+   "eul_wid": "tyc-bu",
+   "start": 1,
+   "end": 3,
+   "words": 680,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bu.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3749,
+   "eul_wid": "tyc-bv",
+   "start": 1,
+   "end": 3,
+   "words": 111,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bv.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3750,
+   "eul_wid": "tyc-bw",
+   "start": 1,
+   "end": 1,
+   "words": 102,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bw.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3751,
+   "eul_wid": "tyc-bx",
+   "start": 1,
+   "end": 1,
+   "words": 73,
+   "author": "Zosimus of Panopolis",
+   "work": "On the Drying Agent",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bx.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3752,
+   "eul_wid": "tyc-by",
+   "start": 1,
+   "end": 2,
+   "words": 399,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus' Practice B",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-by.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3753,
+   "eul_wid": "tyc-bz",
+   "start": 1,
+   "end": 2,
+   "words": 306,
+   "author": "Zosimus of Panopolis",
+   "work": "Alchemical Excerpt",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-bz.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3754,
+   "eul_wid": "tyc-ca",
+   "start": 1,
+   "end": 3,
+   "words": 686,
+   "author": "Zosimus of Panopolis",
+   "work": "Alchemical Excerpt",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ca.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3755,
+   "eul_wid": "tyc-cb",
+   "start": 1,
+   "end": 5,
+   "words": 722,
+   "author": "Zosimus of Panopolis",
+   "work": "On Divine Matters",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cb.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3756,
+   "eul_wid": "tyc-cc",
+   "start": 1,
+   "end": 1,
+   "words": 59,
+   "author": "Zosimus of Panopolis",
+   "work": "Washing of Cadmia",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cc.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3757,
+   "eul_wid": "tyc-cd",
+   "start": 1,
+   "end": 2,
+   "words": 420,
+   "author": "Zosimus of Panopolis",
+   "work": "Aerial Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cd.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3758,
+   "eul_wid": "tyc-ce",
+   "start": 1,
+   "end": 3,
+   "words": 534,
+   "author": "Zosimus of Panopolis",
+   "work": "On Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ce.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3759,
+   "eul_wid": "tyc-cf",
+   "start": 1,
+   "end": 2,
+   "words": 701,
+   "author": "Zosimus of Panopolis",
+   "work": "On Divine Water",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cf.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3760,
+   "eul_wid": "tyc-cg",
+   "start": 1,
+   "end": 5,
+   "words": 400,
+   "author": "Zosimus of Panopolis",
+   "work": "Zosimus, Act II",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cg.zh.md",
+   "units": 5
+  },
+  {
+   "order": 3761,
+   "eul_wid": "tyc-ch",
+   "start": 1,
+   "end": 1,
+   "words": 91,
+   "author": "Zosimus of Panopolis",
+   "work": "On Blondness",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ch.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3762,
+   "eul_wid": "tyc-ci",
+   "start": 1,
+   "end": 1,
+   "words": 73,
+   "author": "Zosimus of Panopolis",
+   "work": "On Whitening",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ci.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3763,
+   "eul_wid": "tyc-cj",
+   "start": 1,
+   "end": 1,
+   "words": 123,
+   "author": "Zosimus of Panopolis",
+   "work": "On Whitening",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cj.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3764,
+   "eul_wid": "tyc-ck",
+   "start": 1,
+   "end": 3,
+   "words": 311,
+   "author": "Zosimus of Panopolis",
+   "work": "On Weights",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-ck.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3765,
+   "eul_wid": "tyc-cl",
+   "start": 1,
+   "end": 1,
+   "words": 56,
+   "author": "Zosimus of Panopolis",
+   "work": "On Causes",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cl.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3766,
+   "eul_wid": "tyc-cm",
+   "start": 1,
+   "end": 2,
+   "words": 70,
+   "author": "Zosimus of Panopolis",
+   "work": "On Dyeing",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cm.zh.md",
+   "units": 2
+  },
+  {
+   "order": 3767,
+   "eul_wid": "tyc-cn",
+   "start": 1,
+   "end": 1,
+   "words": 35,
+   "author": "Zosimus of Panopolis",
+   "work": "Diagram",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cn.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3768,
+   "eul_wid": "tyc-co",
+   "start": 1,
+   "end": 1,
+   "words": 62,
+   "author": "Zosimus of Panopolis",
+   "work": "On Rust",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-co.zh.md",
+   "units": 1
+  },
+  {
+   "order": 3769,
+   "eul_wid": "tyc-cp",
+   "start": 1,
+   "end": 3,
+   "words": 480,
+   "author": "Zosimus of Panopolis",
+   "work": "On Soot",
+   "path": "texts/5-late-antique/zosimus-of-panopolis/tyc-cp.zh.md",
+   "units": 3
+  },
+  {
+   "order": 3770,
+   "eul_wid": "vdg-aa",
+   "start": 1,
+   "end": 7,
+   "words": 1033,
+   "author": "Anthemius of Tralles",
+   "work": "Mathematical Fragment from Bobbio",
+   "path": "texts/5-late-antique/anthemius-of-tralles/vdg-aa.zh.md",
+   "units": 7
+  },
+  {
+   "order": 3771,
+   "eul_wid": "vdg-ab",
+   "start": 1,
+   "end": 10,
+   "words": 1982,
+   "author": "Anthemius of Tralles",
+   "work": "On Paradoxical Machines",
+   "path": "texts/5-late-antique/anthemius-of-tralles/vdg-ab.zh.md",
+   "units": 10
+  },
+  {
+   "order": 3772,
+   "eul_wid": "vju-aa",
+   "start": 1,
+   "end": 13,
+   "words": 1997,
+   "author": "Damianus of Larissa",
+   "work": "Optics",
+   "path": "texts/5-late-antique/damianus-of-larissa/vju-aa.zh.md",
+   "units": 13
+  },
+  {
+   "order": 3773,
+   "eul_wid": "uvy-aa",
+   "start": 1,
+   "end": 116,
+   "words": 30172,
+   "author": "Eutocius of Ascalon",
+   "work": "Commentaries-the Books-the Sphere and Cylinder",
+   "path": "texts/5-late-antique/eutocius-of-ascalon/uvy-aa.zh.md",
+   "units": 116
+  },
+  {
+   "order": 3774,
+   "eul_wid": "uvy-ab",
+   "start": 1,
+   "end": 30,
+   "words": 7294,
+   "author": "Eutocius of Ascalon",
+   "work": "Commentary-the Books-the Equilibrium of Planes",
+   "path": "texts/5-late-antique/eutocius-of-ascalon/uvy-ab.zh.md",
+   "units": 30
+  },
+  {
+   "order": 3775,
+   "eul_wid": "uvy-ac",
+   "start": 1,
+   "end": 17,
+   "words": 3374,
+   "author": "Eutocius of Ascalon",
+   "work": "Commentary-the Measurement of the Circle",
+   "path": "texts/5-late-antique/eutocius-of-ascalon/uvy-ac.zh.md",
+   "units": 17
+  },
+  {
+   "order": 3776,
+   "eul_wid": "uvy-ad",
+   "start": 1,
+   "end": 95,
+   "words": 20057,
+   "author": "Eutocius of Ascalon",
+   "work": "Commentary-Conics",
+   "path": "texts/5-late-antique/eutocius-of-ascalon/uvy-ad.zh.md",
+   "units": 95
+  },
+  {
+   "order": 3777,
+   "eul_wid": "txs-aa",
+   "start": 1,
+   "end": 300,
+   "words": 60604,
+   "author": "Pappus of Alexandria",
+   "work": "Commentary-Ptolemy's Mathematical Syntax 5–6",
+   "path": "texts/5-late-antique/pappus-of-alexandria/txs-aa.zh.md",
+   "units": 300
+  }
+ ],
+ "jobs": [
+  [
+   "/home/claude/37-Million/.work/prompt-ufu-ab-1-38.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-ufu-ab-39-78.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-ueq-ab-1-54.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-1-33.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-34-68.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-69-99.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-100-134.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-135-170.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-aa-171-198.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-ueq-aa-1-2.md",
+   "/home/claude/37-Million/.work/prompt-ueq-ab-55-79.md",
+   "/home/claude/37-Million/.work/prompt-ueq-ac-1-4.md",
+   "/home/claude/37-Million/.work/prompt-uxm-aa-1-15.md",
+   "/home/claude/37-Million/.work/prompt-spc-ab-1-21.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-1-33.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-34-67.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-68-103.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-104-135.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-136-176.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-177-215.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-216-249.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-250-288.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-289-327.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-twe-bk-1-36.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-bn-1-463.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-bt-1-387.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-bt-388-834.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-bt-835-1446.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-spc-ac-328-349.md",
+   "/home/claude/37-Million/.work/prompt-upa-aa-1-12.md",
+   "/home/claude/37-Million/.work/prompt-sqg-bo-1-5.md",
+   "/home/claude/37-Million/.work/prompt-sne-bu-1-74.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-by-1-361.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-by-362-754.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-by-755-1167.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-by-1168-1663.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cc-1-515.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cl-1-170.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cl-171-346.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cl-347-527.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cl-528-709.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sne-cl-710-803.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-suc-aa-1-32.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-suc-aa-33-63.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-suc-aa-64-103.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vpo-aa-1-40.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vpo-aa-41-71.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-shk-aa-1-29.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-shk-aa-30-67.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-shk-aa-68-141.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-shk-aa-142-259.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uau-aj-1-41.md",
+   "/home/claude/37-Million/.work/prompt-ssy-aa-1-1.md",
+   "/home/claude/37-Million/.work/prompt-vpe-aa-1-24.md",
+   "/home/claude/37-Million/.work/prompt-ses-aa-1-28.md",
+   "/home/claude/37-Million/.work/prompt-vou-aa-1-4.md",
+   "/home/claude/37-Million/.work/prompt-uka-aa-1-4.md",
+   "/home/claude/37-Million/.work/prompt-upk-aa-1-10.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-1-39.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-40-79.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-80-121.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-122-158.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-159-195.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-196-231.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-232-268.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-269-305.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-aa-306-348.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-1-42.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-43-86.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-87-126.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-127-165.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-166-205.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-206-244.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-245-289.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ab-290-332.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-1-23.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-24-53.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-54-88.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-89-114.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-115-141.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-142-170.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-smk-ad-171-240.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tco-ac-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tco-ad-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tco-ae-1-1.md",
+   "/home/claude/37-Million/.work/prompt-ukk-aa-1-6.md",
+   "/home/claude/37-Million/.work/prompt-ukk-ab-1-6.md",
+   "/home/claude/37-Million/.work/prompt-toc-aa-1-7.md",
+   "/home/claude/37-Million/.work/prompt-smk-aa-1-32.md",
+   "/home/claude/37-Million/.work/prompt-smk-ab-1-4.md",
+   "/home/claude/37-Million/.work/prompt-smk-ac-1-3.md",
+   "/home/claude/37-Million/.work/prompt-sac-aa-1-14.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-veu-aa-1-36.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sac-ab-1-55.md",
+   "/home/claude/37-Million/.work/prompt-vok-aa-1-74.md",
+   "/home/claude/37-Million/.work/prompt-veu-ab-1-3.md",
+   "/home/claude/37-Million/.work/prompt-sde-aa-1-2.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sum-aa-1-60.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sum-aa-61-96.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vvi-aa-1-135.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vvi-aa-136-261.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vvi-aa-262-413.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vvi-aa-414-549.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-vvi-aa-550-691.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-ugy-aa-1-61.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-sei-aa-1-2.md",
+   "/home/claude/37-Million/.work/prompt-sum-ab-1-4.md",
+   "/home/claude/37-Million/.work/prompt-sxo-aa-1-9.md",
+   "/home/claude/37-Million/.work/prompt-tow-aa-1-4.md",
+   "/home/claude/37-Million/.work/prompt-sse-aa-1-14.md",
+   "/home/claude/37-Million/.work/prompt-tyc-aa-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ab-1-8.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ac-1-3.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tyc-ad-1-5.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ae-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-af-1-6.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ag-1-5.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ah-1-8.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ai-1-5.md",
+   "/home/claude/37-Million/.work/prompt-tyc-aj-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ak-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-al-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-am-1-21.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tyc-an-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ao-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ap-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-aq-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ar-1-7.md",
+   "/home/claude/37-Million/.work/prompt-tyc-as-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-at-1-9.md",
+   "/home/claude/37-Million/.work/prompt-tyc-au-1-5.md",
+   "/home/claude/37-Million/.work/prompt-tyc-av-1-8.md",
+   "/home/claude/37-Million/.work/prompt-tyc-aw-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ax-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ay-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-az-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ba-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bb-1-4.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tyc-bc-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bd-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-be-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bf-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bg-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bh-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bi-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bj-1-7.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bk-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bl-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bm-1-4.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bn-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bo-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bp-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bq-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-br-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bs-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bt-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bu-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bv-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bw-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bx-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-by-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-bz-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ca-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cb-1-5.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-aa-1-37.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-aa-38-73.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-aa-74-116.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-ab-1-30.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-tyc-cc-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cd-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ce-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cf-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cg-1-5.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ch-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ci-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cj-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-ck-1-3.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cl-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cm-1-2.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cn-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-co-1-1.md",
+   "/home/claude/37-Million/.work/prompt-tyc-cp-1-3.md",
+   "/home/claude/37-Million/.work/prompt-vdg-aa-1-7.md",
+   "/home/claude/37-Million/.work/prompt-vdg-ab-1-10.md",
+   "/home/claude/37-Million/.work/prompt-vju-aa-1-13.md",
+   "/home/claude/37-Million/.work/prompt-uvy-ac-1-17.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-ad-1-41.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-uvy-ad-42-95.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-1-47.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-48-96.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-97-142.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-143-188.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-189-230.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-231-271.md"
+  ],
+  [
+   "/home/claude/37-Million/.work/prompt-txs-aa-272-300.md"
+  ]
+ ],
+ "words": 912487
+}
