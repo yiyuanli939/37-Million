@@ -235,8 +235,14 @@ def cmd_review_prompts(a):
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
 
 
+# 辞书、语法、集注类作者：保留希腊词头（体例见 tools/prompts/lexicon.md）
+LEXICA = {"taq", "tjc", "tme", "tmo", "uua", "tem", "vdq", "slq", "tqk", "vtk", "uhi", "voa", "rzi", "vtu"}
+
+
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    if wid.split("-")[0] in LEXICA:
+        return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
     if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
