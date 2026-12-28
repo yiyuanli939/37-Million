@@ -245,7 +245,7 @@ def scholia_note(wid, stage):
         return "\n" + (ROOT / "tools/prompts/lexicon-etym.md").read_text(encoding="utf-8")
     if wid.split("-")[0] in LEXICA:
         return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
-    if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
+    if man(wid)["domain"] != "Scholia" and not wid.startswith(("cto-", "xpw-")):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
     return "\n" + t
