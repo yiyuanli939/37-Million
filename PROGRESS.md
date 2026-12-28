@@ -11,6 +11,10 @@
 
 ## 记录
 
+### V0454–V0468 线程（分支 claude/project-thread-lkqe37）
+- 2026-12-22：V0454–V0468 全部初译、审校并发布。下一段见项目记录。
+- 从略按 2026-12-22 范围执行；部分从略的原文切割在 tools/build_volume.py 的 SENTENCE_CUTS 与 tools/cuts-V0466.json。
+
 ### V0319–V0333 线程（分支 claude/project-thread-lkqe37，2026-12-22）
 - V0319–V0333 全部初译、独立审校并排入发布。
 - V0322 的 nyi-ac @889–1198 被安全分类器拦截，书中与 release-notes/V0322.md 标“暂缺译文”，未拆分重试。
