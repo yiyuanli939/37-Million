@@ -3,9 +3,10 @@ eul_wid: taq-aa
 title_zh: 致欧罗吉奥斯书
 author_zh: 亚历山大里亚的赫西基奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

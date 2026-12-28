@@ -3,9 +3,10 @@ eul_wid: tqa-at
 title_zh: 语法残篇（冠词与代词）
 author_zh: 佚名希腊语法学家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,9 +3,10 @@ eul_wid: tqa-ab
 title_zh: 希罗狄安名词变格摘要（残篇）
 author_zh: 佚名希腊语法学家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

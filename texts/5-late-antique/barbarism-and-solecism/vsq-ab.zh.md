@@ -3,9 +3,10 @@ eul_wid: vsq-ab
 title_zh: 论外来语病与句法错误（短篇）
 author_zh: 佚名（语病论）
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

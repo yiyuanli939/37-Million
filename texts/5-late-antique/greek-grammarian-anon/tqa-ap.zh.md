@@ -3,9 +3,10 @@ eul_wid: tqa-ap
 title_zh: 语法残篇（字母论）
 author_zh: 佚名希腊语法学家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

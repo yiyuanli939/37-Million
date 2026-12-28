@@ -3,9 +3,10 @@ eul_wid: tqa-au
 title_zh: 论分词
 author_zh: 佚名希腊语法学家
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

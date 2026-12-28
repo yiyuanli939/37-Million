@@ -3,8 +3,9 @@ eul_wid: tqu-aq
 title_zh: 论尿简编（托名盖伦）
 author_zh: 伪盖伦
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
