@@ -178,7 +178,7 @@ def cmd_assemble(a):
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
-    if scholia_note(a.wid, "translate"):
+    if scholia_note(a.wid, "translate") or r["domain"] == "Lexicography":
         meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
@@ -235,11 +235,19 @@ def cmd_review_prompts(a):
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
 
 
+# 辞书、语法、集注类作者：保留希腊词头（体例见 tools/prompts/lexicon.md）
+LEXICA = {"taq", "tjc", "tme", "tmo", "uua", "tem", "vdq", "slq", "tqk", "vtk", "uhi", "voa", "rzi", "vtu"}
+
+
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    if wid in ("yem-aa", "xia-aa", "xie-aa", "xib-aa"):
+        return "\n" + (ROOT / "tools/prompts/lexicon-etym.md").read_text(encoding="utf-8")
+    if wid.split("-")[0] in LEXICA:
+        return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
     if man(wid)["domain"] in ("Grammar", "Lexicography"):
         return "\n词条和被讨论的希腊语词保留原文，只译释义与叙述部分。\n"
-    if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
+    if man(wid)["domain"] != "Scholia" and not wid.startswith(("cto-", "xpw-")):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
     return "\n" + t
