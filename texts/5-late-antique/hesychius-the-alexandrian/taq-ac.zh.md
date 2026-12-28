@@ -1,7 +1,7 @@
 ---
 eul_wid: taq-ac
 title_zh: 辞书（Π–Ω）
-author_zh: 赫叙基奥斯
+author_zh: 亚历山大里亚的赫西基奥斯
 source_commit: 6466091
 status: reviewed
 translator: Claude (AI)
