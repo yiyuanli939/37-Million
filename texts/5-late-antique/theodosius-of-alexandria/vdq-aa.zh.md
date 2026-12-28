@@ -3,9 +3,10 @@ eul_wid: vdq-aa
 title_zh: 论以-ον结尾的尖音词变格
 author_zh: 亚历山大里亚的忒奥多西奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
