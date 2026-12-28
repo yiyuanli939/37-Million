@@ -3,8 +3,9 @@ eul_wid: uxw-af
 title_zh: 圣教父三段论
 author_zh: 凯撒里亚的约翰
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

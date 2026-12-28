@@ -3,9 +3,10 @@ eul_wid: uua-ab
 title_zh: 铭辞
 author_zh: 拜占庭的斯特凡诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
@@ -34,8 +35,6 @@ keep_greek: yes
 Μ卷，阿开亚人的壁垒在特洛伊人手下坍倒；
 Ν卷，波塞冬暗中把优势赐给达那奥斯人；
 Ξ卷，〔从略〕
-
-> 此处一行叙述以欺骗手段进行的亲属间性事，从略。
 
 ### @5
 Ο卷，克洛诺斯之子对波塞冬和赫拉发怒；
