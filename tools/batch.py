@@ -245,6 +245,8 @@ def scholia_note(wid, stage):
         return "\n" + (ROOT / "tools/prompts/lexicon-etym.md").read_text(encoding="utf-8")
     if wid.split("-")[0] in LEXICA:
         return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
+    if man(wid)["domain"] in ("Grammar", "Lexicography"):
+        return "\n词条和被讨论的希腊语词保留原文，只译释义与叙述部分。\n"
     if man(wid)["domain"] != "Scholia" and not wid.startswith(("cto-", "xpw-")):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
