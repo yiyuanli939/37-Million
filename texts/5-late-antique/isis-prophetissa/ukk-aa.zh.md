@@ -3,8 +3,9 @@ eul_wid: ukk-aa
 title_zh: 伊西斯致荷鲁斯（长本）
 author_zh: 女先知伊西斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

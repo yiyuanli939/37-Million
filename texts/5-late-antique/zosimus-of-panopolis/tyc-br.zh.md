@@ -3,8 +3,9 @@ eul_wid: tyc-br
 title_zh: 摘录——铜人
 author_zh: 帕诺波利斯的佐西莫斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
