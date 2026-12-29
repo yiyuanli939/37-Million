@@ -25,7 +25,7 @@ WORK = ROOT / ".work"
 NAMES = ROOT / "glossary" / "names.tsv"
 TERMS = ROOT / "glossary" / "terms.tsv"
 # 同形而所指不同的词，不按译名表整串回填
-AMBIGUOUS = {"Ἑρμείας", "Σευηριανός", "Τιμόθεος", "Ἰησοῦς", "Γαλάται", "Γαλατία", "Ζακανθαῖοι", "Ζάκανθα", "Σαρδώ", "Ὀλκάδες", "Ἰταλικοί", "Πυθία", "Μάρκος"}
+AMBIGUOUS = {"Ἑρμείας", "Σευηριανός", "Τιμόθεος", "Ἰησοῦς", "Γαλάται", "Γαλατία", "Ζακανθαῖοι", "Ζάκανθα", "Σαρδώ", "Ὀλκάδες", "Ἰταλικοί", "Πυθία", "Μάρκος", "Μιχαήλ", "Μιχαὴλ", "Ζωή"}
 NAME_FIELDS = ["希腊文", "中文", "类别", "来源", "首见作品", "异译"]
 
 
@@ -244,6 +244,9 @@ LEXICA = {"taq", "tjc", "tme", "tmo", "uua", "tem", "vdq", "slq", "tqk", "vtk", 
 
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
+    f = ROOT / "tools/titles-V0848-V0862.tsv"
+    if f.exists() and any(l.startswith(wid + "\t") and l.endswith("\tg") for l in f.read_text(encoding="utf-8").split("\n")):
+        return "\n" + (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
     if wid.startswith("qnq-"):
         return "\n" + (ROOT / "tools/prompts/grammar.md").read_text(encoding="utf-8")
     if wid in ("yem-aa", "xia-aa", "xie-aa", "xib-aa"):
