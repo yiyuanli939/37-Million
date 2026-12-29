@@ -11,6 +11,11 @@ for f in ("cuts-V0878-V0892.json", "nongreek-V0878-V0892.json"):
 subprocess.run([sys.executable, str(T / "collect_cuts_v878.py")], check=True)
 cuts, nong = (json.loads((T / f"{k}-V0878-V0892.json").read_text(encoding="utf-8")) for k in ("cuts", "nongreek"))
 names = json.loads((T / "titles-V0878-V0892.json").read_text(encoding="utf-8"))
+# 底本编排问题（题名照清单，内容实情在此说明）
+EXTRA = {
+    "V0880": ["底本归在《阿塔纳修颂（演说第21篇）》名下的文字，自 @49 起实为演说第22篇，@67 起为第23篇，@81 起为第24篇（居普良颂）。"],
+    "V0881": ["底本归在演说第16篇名下的 @36–48 似为第17篇；归在第40篇《论圣洗》名下的末段实为第41篇《论五旬节》。"],
+}
 man = {r["eul_wid"]: r for r in read_csv(MANIFEST)}
 vols = {r["volume"]: r for r in read_csv(VOLUMES)}
 for vid in sys.argv[1:]:
@@ -59,5 +64,6 @@ for vid in sys.argv[1:]:
         notes.append("未翻译部分：涉及未成年人或年龄不明者、亲属之间、强迫等情形的性内容不译不收，原位置注明。单元：" + "、".join(om) + "。")
     if lost:
         notes.append("暂缺译文：" + "、".join(lost) + "。")
+    notes += EXTRA.get(vid, [])
     (ROOT / "release-notes" / f"{vid}.md").write_text("\n".join(notes) + "\n", encoding="utf-8")
     print(vid, "从略", len(om), "暂缺", len(lost))
