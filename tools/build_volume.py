@@ -1809,6 +1809,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
             generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
             if generic:
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
+            untranslated = text.startswith("〔此处原文暂缺译文") and wid == "vhc-af"
+            if untranslated:  # 尚未译出的单元，原文也暂不收录
+                grc = [{"k": "t", "v": "〔原文暂缺〕"}]
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
             if omitted or partial:
@@ -1832,7 +1835,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted or generic else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
+                          "grc": "" if omitted or generic or untranslated else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
                                                                    else greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
