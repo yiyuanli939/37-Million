@@ -1318,7 +1318,30 @@ for _pat, _mark in (("cuts-*.json", "〔原文从略〕 "), ("nongreek-*.json", 
             SPAN_CUTS.setdefault((_w, _u), []).append((_i, _j, _mark))
 
 
+# 底本里希腊文与古拉丁译文混排的作品：拉丁译文不属希腊原文，排版时滤去（只收原本的希腊语文字）
+GREEK_ONLY = {"ogc002652"}
+
+
+def drop_latin(text):
+    """删去不含希腊字母的拉丁词和夹在其间的标点、数字；希腊词原样保留。"""
+    out, skipping = [], False
+    for tok in text.split():
+        if re.search(r"[Ͱ-Ͽἀ-῿]", tok):
+            out.append(tok)
+            skipping = False
+        elif re.search(r"[A-Za-z]", tok):
+            skipping = True
+        elif not skipping:
+            out.append(tok)
+    return " ".join(out)
+
+
 def greek_of(wid, u):
+    text = _greek_cut(wid, u)
+    return drop_latin(text) if wid in GREEK_ONLY else text
+
+
+def _greek_cut(wid, u):
     spans = SPAN_CUTS.get((wid, u.seq))
     if spans:
         text = u.text

@@ -53,7 +53,7 @@ def units_ref(a, b):
 def note(author, title, wid, a, b, labels):
     """书中原位置的学者说明。"""
     return (f"〔此处从略。出处：{author}《{title}》，{span(labels)}"
-            f"（Eulogikon 语料 {wid} {units_ref(a, b)}）。原因：{REASON}。〕")
+            f"（{"Open Greek Corpus" if wid.startswith("ogc") else "Eulogikon"} 语料 {wid} {units_ref(a, b)}）。原因：{REASON}。〕")
 
 
 def volume_lines(works):
