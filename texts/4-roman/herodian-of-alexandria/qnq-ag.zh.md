@@ -3,9 +3,10 @@ eul_wid: qnq-ag
 title_zh: 阿波罗尼奥斯《属类》注
 author_zh: 亚历山大里亚的希罗狄安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

@@ -3,9 +3,10 @@ eul_wid: qnq-ai
 title_zh: 论自屈折与非自屈折词
 author_zh: 亚历山大里亚的希罗狄安
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
 keep_greek: yes
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
