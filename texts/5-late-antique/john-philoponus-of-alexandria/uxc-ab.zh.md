@@ -3,8 +3,9 @@ eul_wid: uxc-ab
 title_zh: 亚里士多德《后分析篇》注
 author_zh: 约翰·菲洛波诺斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
