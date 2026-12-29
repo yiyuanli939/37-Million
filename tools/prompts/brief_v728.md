@@ -1,5 +1,7 @@
 # 翻译任务说明（V0728–V0742：教父释经著作，扩充语料）
 
+ogc000945 是对话体（西里尔与帕拉狄乌斯问答），原文常无说话人标记，按语气分段即可。ogc001305（优西比乌）每个单元先引诗篇经文再作注。
+
 仓库根目录 /home/claude/37-Million。任务文件 `.work/jobs/<卷>-NN.md` 列出“作品 @单元范围 → 输出路径”。
 
 先读 `STYLE.md`。专名 grep `glossary/names.tsv`、术语 grep `glossary/terms.tsv`（不要通读；名表没有的按 `glossary/transliteration.md` 音译）。
@@ -23,7 +25,7 @@
 
 ## 每项产出
 1. 译文写入指定 `.zh.md`。
-2. `.meta.json`：{"title_zh":"约翰福音注 / 十二小先知书注 / 论心灵与真实中的敬拜和事奉 / 诗篇注","new_names":[{"grc":"主格","zh":"…","type":"人/地/神/族","source":"通行/音译"}],"doubts":[{"unit":1,"note":"…"}],"omitted":[],"cuts":[]}
+2. `.meta.json`：{"title_zh":"约翰福音注 / 十二小先知书注 / 论在灵与真理中的敬拜和事奉 / 诗篇注","new_names":[{"grc":"主格","zh":"…","type":"人/地/神/族","source":"通行/音译"}],"doubts":[{"unit":1,"note":"…"}],"omitted":[],"cuts":[]}
    new_names 只列名表没有的专名；doubts 从简（只记实质问题，OCR 小错可合并成一条）。
 3. `python3 tools/check_segment.py <wid> <起>-<止> <.zh.md>` 改到通过。
 

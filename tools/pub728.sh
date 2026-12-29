@@ -8,8 +8,8 @@ T='
 Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01CbntvsyM8HUh2qKeEadC4o'
 python3 tools/batch.py names $wid
-python3 tools/batch.py assemble $wid --title-zh "$title" --author-zh 亚历山大里亚的西里尔 --status reviewed
-p=texts/5-late-antique/cyrillus-theology/$wid
+python3 tools/batch.py assemble $wid --title-zh "$title" --author-zh "${AUTHOR:-亚历山大里亚的西里尔}" --status reviewed
+p=$(dirname $(ls texts/*/*/$wid.zh.md))/$wid
 for f in $(ls .work/$wid/*.review.md 2>/dev/null | sort -V); do echo; cat $f; done >> $p.review.md
 python3 tools/check.py $p.zh.md | tail -3
 python3 tools/mk_cuts_meta.py $wid
@@ -17,7 +17,7 @@ python3 tools/build_volume.py $vol --out /tmp/out-$vol | tail -3
 mkdir -p .work/done/$wid; mv .work/$wid/*.{zh.md,meta.json,review.md} .work/done/$wid/ 2>/dev/null || true
 git rm -rqf --ignore-unmatch progress/wip-$vol; rm -rf progress/wip-$vol
 git add texts release-notes tools glossary progress
-git commit -qm "译：西里尔《$title》$range（$vol）$T"
+git commit -qm "译：《$title》$range（$vol）$T"
 git fetch -q origin main
 if ! git merge -q --no-edit origin/main >/dev/null 2>&1; then
   files=$(git diff --name-only --diff-filter=U)
