@@ -161,6 +161,9 @@ def cmd_assemble(a):
     r = man(a.wid)
     d = WORK / a.wid
     segs = sorted(d.glob("*.zh.md"), key=lambda p: int(p.name.split("-")[0]))
+    upto = int(os.environ.get("ASSEMBLE_UPTO", 0))
+    if upto:
+        segs = [p for p in segs if int(p.name.split("-")[0]) <= upto]
     units = []
     for s in segs:
         _, u = zh.parse(s.read_text(encoding="utf-8"))
