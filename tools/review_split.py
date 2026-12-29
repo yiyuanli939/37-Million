@@ -19,11 +19,11 @@ def target(wid):
     return zh_path(r["period"], r["author_slug"], wid)
 
 
-def split(wid, words, frm=1):
+def split(wid, words, frm=1, to=None):
     p = target(wid)
     meta, units = zh.load(p)
     out = subprocess.run([sys.executable, str(ROOT / "tools/batch.py"), "review-prompts", wid,
-                          f"{frm}-{units[-1][1]}", "--words", str(words)], capture_output=True, text=True, check=True).stdout
+                          f"{frm}-{to or units[-1][1]}", "--words", str(words)], capture_output=True, text=True, check=True).stdout
     jobs = json.loads(out[out.index("["):])
     rv = WORK / wid / "rv"
     rv.mkdir(parents=True, exist_ok=True)
@@ -57,13 +57,15 @@ def merge(wid):
     new = []
     for f in sorted(glob.glob(str(rv / "*.zh.md")), key=key):
         new += zh.parse(Path(f).read_text(encoding="utf-8"))[1]
-    # 用 split --from 只审了后半部分时，前面已审校的单元照旧保留
-    new = [u for u in units if u[1] < new[0][0]] + new
-    prev = units[0][0] - 1  # 分卷接力时文件可以不从 @1 起
+    # 只审了中间一段时（split --from/--to），前后已审校的单元照旧保留
+    lo, hi = new[0][0], new[-1][1]
+    prev = lo - 1
     for a, b, _ in new:
         assert a == prev + 1, (a, prev)
         prev = b
-    assert prev == units[-1][1]
+    old = [u for u in units if u[1] >= lo and u[0] <= hi]
+    assert old[0][0] == lo and old[-1][1] == hi, (old[0][0], old[-1][1], lo, hi)
+    new = [u for u in units if u[1] < lo] + new + [u for u in units if u[0] > hi]
     p.write_text(zh.render(meta, new), encoding="utf-8")
     R = p.with_suffix("").with_suffix(".review.md")
     txt = R.read_text(encoding="utf-8") if R.exists() else ""
@@ -79,8 +81,9 @@ def main():
     ap.add_argument("wid")
     ap.add_argument("--words", type=int, default=4000)
     ap.add_argument("--from", dest="frm", type=int, default=1, help="只切出从这个单元起的审校段（之前的已审校）")
+    ap.add_argument("--to", type=int, help="只切到这个单元为止")
     a = ap.parse_args()
-    split(a.wid, a.words, a.frm) if a.cmd == "split" else merge(a.wid)
+    split(a.wid, a.words, a.frm, a.to) if a.cmd == "split" else merge(a.wid)
 
 
 if __name__ == "__main__":
