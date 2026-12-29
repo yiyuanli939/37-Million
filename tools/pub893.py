@@ -24,6 +24,12 @@ for wid, lo, hi in parts:
     segs = [p for p in d.glob("*.zh.md") if lo <= int(p.name.split("-")[0]) <= hi]
     cover = sorted(u for p in segs for x in zh.parse(p.read_text(encoding="utf-8"))[1] for u in range(x[0], x[1] + 1))
     assert cover == list(range(lo, hi + 1)), (wid, "覆盖不全", set(range(lo, hi + 1)) - set(cover))
+    hold = ROOT / ".work/hold" / wid
+    hold.mkdir(parents=True, exist_ok=True)
+    for p in d.glob("*.*"):
+        m = re.match(r"(\d+)-", p.name)
+        if m and not lo <= int(m.group(1)) <= hi and p.name.endswith((".zh.md", ".meta.json", ".review.md")):
+            shutil.move(str(p), str(hold / p.name))
     sh("python3", "tools/batch.py", "names", wid)
     sh("python3", "tools/batch.py", "assemble", wid, "--title-zh", titles[wid], "--author-zh", "金口约翰", "--status", "reviewed")
     r = man[wid]
@@ -52,6 +58,8 @@ if vol in extra:
 (ROOT / "release-notes" / f"{vol}.md").write_text("\n".join(notes) + "\n", encoding="utf-8")
 print(sh("python3", "tools/build_volume.py", vol, "--out", f"/tmp/out-{vol}")[-600:])
 for wid, lo, hi in parts:
+    for p in (ROOT / ".work/hold" / wid).glob("*"):
+        shutil.move(str(p), str(ROOT / ".work" / wid / p.name))
     done = ROOT / ".work/done" / wid
     done.mkdir(parents=True, exist_ok=True)
     for p in (ROOT / ".work" / wid).glob("*"):
