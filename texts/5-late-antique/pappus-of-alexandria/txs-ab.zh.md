@@ -3,8 +3,9 @@ eul_wid: txs-ab
 title_zh: 数学汇编
 author_zh: 帕波斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

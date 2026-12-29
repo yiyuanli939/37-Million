@@ -1,10 +1,11 @@
 ---
 eul_wid: spw-ac
-title_zh: 论简明数表
+title_zh: 论实用天文表
 author_zh: 亚历山大里亚的忒翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

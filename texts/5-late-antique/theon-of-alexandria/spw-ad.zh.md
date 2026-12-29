@@ -3,8 +3,9 @@ eul_wid: spw-ad
 title_zh: 见证
 author_zh: 亚历山大里亚的忒翁
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

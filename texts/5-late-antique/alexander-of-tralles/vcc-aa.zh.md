@@ -3,8 +3,9 @@ eul_wid: vcc-aa
 title_zh: 论眼病
 author_zh: 特拉勒斯的亚历山大
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

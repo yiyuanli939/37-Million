@@ -3,8 +3,9 @@ eul_wid: vcc-ac
 title_zh: 论寄生虫书简
 author_zh: 特拉勒斯的亚历山大
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1

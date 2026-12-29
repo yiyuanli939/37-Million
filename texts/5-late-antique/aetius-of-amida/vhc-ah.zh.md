@@ -3,8 +3,9 @@ eul_wid: vhc-ah
 title_zh: 医书·第四卷
 author_zh: 阿米达的阿埃提奥斯
 source_commit: 6466091
-status: draft
+status: reviewed
 translator: Claude (AI)
+reviewer: Claude (AI, 独立审校)
 ---
 
 ### @1
