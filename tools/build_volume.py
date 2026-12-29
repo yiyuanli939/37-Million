@@ -1660,6 +1660,38 @@ for _k, _v in [
 ]:
     UNIT_CUTS.setdefault(_k, []).append(_v)
 
+# 希罗狄安语法著作（V0373–V0378）
+for _k, _vs in {
+    ("qnq-af", 10): [('μειράκιον', 'μειράκιον')],
+    ("qnq-ao", 8): [('ἀπόλωλα δὲ παρθενίαν', 'ἀπόλωλα δὲ παρθενίαν'), ('παρθενίαν.', 'παρθενίαν')],
+    ("qnq-au", 30): [('μιγεὶς Ἄρης', 'ἔσχεν')],
+    ("qnq-au", 88): [('οὗ ἐρασθεῖσα', 'ἀπήγξατο')],
+    ("qnq-au", 156): [('πλησιάσαι ταῖς νύμφαις καὶ', 'πλησιάσαι ταῖς νύμφαις καὶ')],
+    ("qnq-au", 170): [('Ἡρακλέους ἐρώμενος', 'Ἡρακλέους ἐρώμενος')],
+    ("qnq-au", 174): [('ἐρώμενος Ἀγαμέμνονος', 'ἐρώμενος Ἀγαμέμνονος')],
+    ("qnq-au", 220): [('Ποσειδάωνι δαμασσαμένη', 'Ποσειδάωνι δαμασσαμένη')],
+    ("qnq-au", 239): [('ὃ μίγνυται ταῖς Ἀμαζόσιν', 'ὃ μίγνυται ταῖς Ἀμαζόσιν')],
+    ("qnq-au", 267): [('ἔνθα Ποσειδῶν αὐτῇ συνῆλθεν', 'ἔνθα Ποσειδῶν αὐτῇ συνῆλθεν')],
+    ("qnq-au", 304): [('ἐμίγην', 'ἐμίγην')],
+    ("qnq-au", 339): [('ταῖς δεσποίναις συμμιγέντων', 'ταῖς δεσποίναις συμμιγέντων')],
+    ("qnq-au", 345): [('τῶν θεῶν μίξεως Διὸς καὶ Ἥρας', 'τῶν θεῶν μίξεως Διὸς καὶ Ἥρας')],
+    ("qnq-au", 365): [('«ἐν κασωρίοισι λείχων»', '«ἐν κασωρίοισι λείχων»')],
+    ("qnq-au", 373): [('ἠράσθη Διόμου τοῦ υἱοῦ αὐτοῦ', 'ἠράσθη Διόμου τοῦ υἱοῦ αὐτοῦ')],
+    ("qnq-au", 387): [('Ἡρακλέους ἐρωμένου', 'Ἡρακλέους ἐρωμένου')],
+    ("qnq-au", 522): [('ἀλλ’ εἰκὸς', 'πασχητιῶντας')],
+    ("qnq-bi", 2): [('ἀλλ’ εἰκὸς', 'πασχητιῶντας')],
+    ("qnq-ax", 45): [('προμιγῆναι', 'πρόθεσις.')],
+    ("qnq-ay", 5): [('καί κ’ ἐπιθυμήσειε', 'ἀμφιπόλοιο'), ('«τῇ Δανᾷ', 'Ζεύς»')],
+    ("qnq-ay", 11): [('πλησιάσαι ταῖς νύμφαις καὶ', 'πλησιάσαι ταῖς νύμφαις καὶ')],
+    ("qnq-bf", 88): [('ἢ παρὰ τὸ δείρειν', '(Ran. 519).')],
+    ("qnq-bf", 93): [('ἣ τοὺς ἐπιξενουμένους', 'ἐπιγνωσθῇ.')],
+    ("qnq-bl", 10): [('ὁ ἐρώμενος Ἀνακρέοντος', 'ὁ ἐρώμενος Ἀνακρέοντος')],
+    ("qnq-ak", 2): [('ὁ ἐρώμενος Ἀνακρέοντος', 'ὁ ἐρώμενος Ἀνακρέοντος')],
+    ("qnq-au", 404): [('καί κ’ ἐπιθυμήσειε', 'ἀμφιπόλοιο')],
+    ("qnq-ax", 21): [('ὡς σέο νῦν ἔραμαι', 'ὡς σέο νῦν ἔραμαι')],
+}.items():
+    UNIT_CUTS.setdefault(_k, []).extend(_vs)
+
 
 def cut_greek(wid, units):
     """按 UNIT_CUTS 删去原文语句；起止语找不到就报错，不把该删的原文排出去。"""
@@ -1777,6 +1809,9 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
             generic = text == OMITTED_GENERIC  # 整条从略，原位置只排占位行
             if generic:
                 grc = [{"k": "t", "v": "〔原文从略〕"}]
+            untranslated = text.startswith("〔此处原文暂缺译文") and wid == "vhc-af"
+            if untranslated:  # 尚未译出的单元，原文也暂不收录
+                grc = [{"k": "t", "v": "〔原文暂缺〕"}]
             omitted = omissions.is_omitted(text)
             partial = not omitted and omissions.is_partial("\n".join("> " + x["text"] for x in wnotes[len(wnotes) - len(nts):]))
             if omitted or partial:
@@ -1800,7 +1835,7 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
                              "start": i == 0, "grc": g, "zh": z, "anchor": "",
                              "notes": unit_notes if i == len(pairs) - 1 else []})
             jsonl.append({"eul_wid": wid, "unit": f"{a}-{b}", "labels": [u.label for u in us],
-                          "grc": "" if omitted or generic else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
+                          "grc": "" if omitted or generic or untranslated else "\n".join("\n".join(split_greek(wid, u)) if (wid, u.seq) in pieces.SPLIT_UNITS
                                                                    else greek_of(wid, u) for u in us), "zh": "\n".join(body).strip(),
                           "status": status, "volume": vid})
         gap = [i for i in range(lo, hi + 1) if i not in done]
