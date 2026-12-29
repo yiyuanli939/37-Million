@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import parse_greek
 
-F = Path(__file__).parent / "cuts-V0691-V0701.json"
+F = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).parent / "cuts-V0691-V0701.json"
 old = json.loads(F.read_text(encoding="utf-8")) if F.exists() else []
 cache = {}
 for line in open(sys.argv[1], encoding="utf-8"):
