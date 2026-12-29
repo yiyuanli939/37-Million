@@ -1318,7 +1318,7 @@ for _f in sorted(Path(__file__).parent.glob("cuts-*.json")):
 
 
 # 底本里希腊文与古拉丁译文混排的作品：拉丁译文不属希腊原文，排版时滤去（只收原本的希腊语文字）
-GREEK_ONLY = {"ogc002652"}
+GREEK_ONLY = {"ogc002652", "ogc002011", "ogc002012", "ogc002014"}
 
 
 def drop_latin(text):
