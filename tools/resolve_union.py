@@ -4,6 +4,8 @@ import subprocess, sys
 for f in sys.argv[1:]:
     get = lambda n: subprocess.run(["git", "show", f":{n}:{f}"], capture_output=True, text=True).stdout.split("\n")
     base, ours, theirs = get(1), get(2), get(3)
+    if not any(theirs) or not any(ours):
+        sys.exit(f"{f}：没有冲突阶段可读（已被 git add？），未改动")
     key = (lambda l: l.split("\t")[0]) if f.endswith(".tsv") else (lambda l: l)
     have = {key(l) for l in theirs}
     seen = set(base)
