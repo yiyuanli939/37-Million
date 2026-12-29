@@ -54,9 +54,9 @@ configs:
 
 把 [Eulogikon](https://github.com/eulogikon/ancient-greek-texts) 开放语料中的全部古希腊文献（4060 部作品，约 4400 万希腊词）译成中文，分卷排成希腊文—中文对照 PDF。
 
-- **来源**：希腊原文取自 Eulogikon（公有领域，Public Domain Mark 1.0；元数据 CC0），固定提交见 [source.lock]({GH}/blob/main/source.lock)。
+- **来源**：希腊原文取自 Eulogikon（公有领域，Public Domain Mark 1.0；元数据 CC0），固定提交见 [source.lock]({GH}/blob/main/source.lock)。V0713 起的扩充部分取自 Open Greek Corpus。
 - **翻译与审校**：译文由 AI（Claude）直接从希腊原文译出，再由独立的 AI 审校流程逐单元复核，**未经人工校订**（经人工校订的部分会单独标注）。未参照任何受版权保护的现代中译本。
-- **许可**：中文译文以 CC BY 4.0 发布；希腊原文为公有领域。
+- **许可**：中文译文以 CC BY 4.0 发布；V0001–V0712 的希腊原文为公有领域；V0713 起的数字版本按各自许可（公有领域、CC BY、CC BY-SA）使用，见各卷“底本”页。
 - **工作仓库**：{GH}（译文文字、译名表、脚本；PDF 也发布在其 Releases）。
 
 ## 未收录内容

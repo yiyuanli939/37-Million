@@ -1,0 +1,885 @@
+eul_wid,slug,source,license,edition,author_en,work_en,period,group,words,units
+ogc003237,septuaginta.sapientia-salomonis,first1k,CC-BY-SA-4.0,1st1K-grc1,Septuaginta,Sapientia Salomonis,Hellenistic,Jewish,6928,79
+ogc003218,septuaginta.machabaeorum-ii,first1k,CC-BY-SA-4.0,1st1K-grc1,Septuaginta,Machabaeorum Ii,Hellenistic,Jewish,11852,129
+ogc003219,septuaginta.machabaeorum-iii,first1k,CC-BY-SA-4.0,1st1K-grc1,Septuaginta,Machabaeorum Iii,Hellenistic,Jewish,5060,55
+ogc003220,septuaginta.machabaeorum-iv,first1k,CC-BY-SA-4.0,1st1K-grc1,Septuaginta,Machabaeorum Iv,Hellenistic,Jewish,7909,91
+ogc002574,novum-testamentum.evangelium-secundum-matthaeum,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Evangelium Secundum Matthaeum,Roman,Christian,18287,205
+ogc002573,novum-testamentum.evangelium-secundum-marcum,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Evangelium Secundum Marcum,Roman,Christian,11268,126
+ogc002572,novum-testamentum.evangelium-secundum-lucam,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Evangelium Secundum Lucam,Roman,Christian,19450,219
+ogc002571,novum-testamentum.evangelium-secundum-joannem,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Evangelium Secundum Joannem,Roman,Christian,15585,174
+ogc002548,novum-testamentum.acta-apostolorum,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Acta Apostolorum,Roman,Christian,18400,204
+ogc002556,novum-testamentum.epistula-pauli-ad-corinthios-i,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Corinthios I,Roman,Christian,6813,78
+ogc002557,novum-testamentum.epistula-pauli-ad-corinthios-ii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Corinthios Ii,Roman,Christian,4469,50
+ogc002559,novum-testamentum.epistula-pauli-ad-galatas,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Galatas,Roman,Christian,2230,26
+ogc002558,novum-testamentum.epistula-pauli-ad-ephesios,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Ephesios,Roman,Christian,2417,28
+ogc002562,novum-testamentum.epistula-pauli-ad-philippenses,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Philippenses,Roman,Christian,1631,19
+ogc002555,novum-testamentum.epistula-pauli-ad-colossenses,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Colossenses,Roman,Christian,1578,18
+ogc002564,novum-testamentum.epistula-pauli-ad-thessalonicenses-i,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Thessalonicenses I,Roman,Christian,1475,17
+ogc002565,novum-testamentum.epistula-pauli-ad-thessalonicenses-ii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Thessalonicenses Ii,Roman,Christian,822,10
+ogc002566,novum-testamentum.epistula-pauli-ad-timotheum-i,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Timotheum I,Roman,Christian,1594,19
+ogc002567,novum-testamentum.epistula-pauli-ad-timotheum-ii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Timotheum Ii,Roman,Christian,1239,15
+ogc002568,novum-testamentum.epistula-pauli-ad-titum,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Titum,Roman,Christian,659,8
+ogc002561,novum-testamentum.epistula-pauli-ad-philemonem,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Philemonem,Roman,Christian,334,4
+ogc002560,novum-testamentum.epistula-pauli-ad-hebraeos,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Pauli Ad Hebraeos,Roman,Christian,4971,57
+ogc002550,novum-testamentum.epistula-jacobi,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Jacobi,Roman,Christian,1734,20
+ogc002569,novum-testamentum.epistula-petri-i,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Petri I,Roman,Christian,1668,19
+ogc002570,novum-testamentum.epistula-petri-ii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Petri Ii,Roman,Christian,1095,13
+ogc002551,novum-testamentum.epistula-joannis-i,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Joannis I,Roman,Christian,2135,24
+ogc002552,novum-testamentum.epistula-joannis-ii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Joannis Ii,Roman,Christian,245,3
+ogc002553,novum-testamentum.epistula-joannis-iii,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Joannis Iii,Roman,Christian,219,3
+ogc002554,novum-testamentum.epistula-juda,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Epistula Juda,Roman,Christian,456,5
+ogc002549,novum-testamentum.apocalypsis-joannis,perseus,CC-BY-SA-4.0,perseus-grc2,Novum Testamentum,Apocalypsis Joannis,Roman,Christian,9841,108
+ogc001084,didache-xii-apostolorum.didaxai-tw-n-postolw-n,first1k,CC-BY-SA-4.0,1st1K-grc1,Didache XII Apostolorum,Διδαχαὶ τῶν ἀποστολῶν,Roman,Christian,2191,23
+ogc000805,clemens-romanus-et-clementina.epistula-i-ad-corinthios,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Epistula I Ad Corinthios,Roman,,9830,101
+ogc000806,clemens-romanus-et-clementina.epistula-ii-ad-corinthios-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Epistula Ii Ad Corinthios [Sp.],Roman,,3013,33
+ogc001883,ignatius-scr-eccl.epistulae-vii-genuinae-recensio-media,first1k,CC-BY-SA-4.0,1st1K-grc1,Ignatius,Epistulae Vii Genuinae (Recensio Media),Roman,Christian,7748,78
+ogc003011,polycarpus.epistula-ad-philippenses,first1k,CC-BY-SA-4.0,1st1K-grc1,Polycarpus,Epistula Ad Philippenses,Roman,,1129,11
+ogc002411,martyrium-polycarpi.epistula-ecclesiae-smyrnensis-de-martyrio-sancti-polycarpi,first1k,CC-BY-SA-4.0,1st1K-grc1,Martyrium Polycarpi,Epistula Ecclesiae Smyrnensis De Martyrio Sancti Polycarpi,Roman,,2641,26
+ogc001701,hermas.pastor,first1k,CC-BY-SA-4.0,1st1K-grc1,Hermas,Pastor,Roman,Christian,27283,267
+ogc003746,papias.fragmenta,cgpg,CC-BY-4.0,cgpg,Papias,Fragmenta,Roman,Christian,708,4
+ogc003775,quadratus-apologeta.fragmentum-apologiae,cgpg,CC-BY-4.0,cgpg,quadratus-apologeta,"Fragmentum apologiae (apud Eusebium, HE 4.3)",Roman,Christian,48,1
+ogc003092,pseudo-justinus-martyr.epistula-ad-diognetum,first1k,CC-BY-SA-4.0,1st1K-grc1,Pseudo-Justinus Martyr,Epistula Ad Diognetum,Roman,,2612,28
+ogc003244,serapion.fragmenta,first1k,CC-BY-SA-4.0,1st1K-grc1,serapion,Fragmenta,Hellenistic,,1930,7
+ogc003691,hermias-apologetics.irrisio-gentilium-philosophorum,cgpg,CC-BY-4.0,cgpg,Hermias,Irrisio Gentilium Philosophorum,Roman,Christian,1818,6
+ogc002538,nicomachus-mathematics.problemata-arithmetica,first1k,CC-BY-SA-4.0,1st1K-grc1,Nicomachus,Problemata arithmetica,Roman,Mathematics,1216,6
+ogc002658,origenes.scholia-in-matthaeum,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Scholia In Matthaeum,Roman,Scholia,4212,19
+ogc000796,clemens-alexandrinus.eclogae-propheticae,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Alexandrinus,Eclogae Propheticae,Roman,,4974,36
+ogc000798,clemens-alexandrinus.fragmenta,perseus,CC-BY-SA-4.0,perseus-grc2,Clemens Alexandrinus,Fragmenta,Roman,,678,5
+ogc000801,clemens-alexandrinus.quis-dives-salvetur,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Alexandrinus,Quis Dives Salvetur,Roman,,9184,45
+ogc000803,clemens-romanus-et-clementina.contestatio-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Contestatio [Sp.],Roman,,660,5
+ogc000804,clemens-romanus-et-clementina.epistula-clementis-ad-jacobum-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Epistula Clementis Ad Jacobum [Sp.],Roman,,2474,18
+ogc000807,clemens-romanus-et-clementina.epistula-petri-ad-jacobum-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Epistula Petri Ad Jacobum [Sp.],Roman,,470,3
+ogc000808,clemens-romanus-et-clementina.epistulae-de-virginitate-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Epistulae De Virginitate [Sp.],Roman,,2050,19
+ogc000809,clemens-romanus-et-clementina.homiliae-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Clemens Romanus Et Clementina,Homiliae [Sp.],Roman,,64014,447
+ogc002621,origenes.adnotationes-in-deuteronomium-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Deuteronomium (Fragmenta E Catenis),Roman,,1848,11
+ogc002622,origenes.adnotationes-in-exodum,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Exodum,Roman,,246,2
+ogc002623,origenes.adnotationes-in-genesim,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Genesim,Roman,,634,4
+ogc002624,origenes.adnotationes-in-jesu-filium-nave-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Jesu Filium Nave (Fragmenta E Catenis),Roman,,171,2
+ogc002625,origenes.adnotationes-in-judices,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Judices,Roman,,136,1
+ogc002627,origenes.adnotationes-in-numeros,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Adnotationes In Numeros,Roman,,209,2
+ogc002633,origenes.de-engastrimytho-homilia-in-i-reg-i-sam-28-3-25,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,De Engastrimytho (= Homilia In I Reg. [I Sam.] 28.3-25),Roman,,3559,15
+ogc002636,origenes.excerpta-in-psalmos-dub,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Excerpta In Psalmos [Dub.],Roman,,8653,47
+ogc002638,origenes.expositio-in-proverbia-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Expositio In Proverbia (Fragmenta E Catenis),Roman,,17470,139
+ogc002639,origenes.fragmenta-ex-commentariis-in-ezechielem,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Fragmenta Ex Commentariis In Ezechielem,Roman,,328,2
+ogc002640,origenes.fragmenta-in-evangelium-joannis-in-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Fragmenta In Evangelium Joannis (In Catenis),Roman,,21971,113
+ogc002642,origenes.fragmenta-in-jeremiam-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmenta In Jeremiam (In Catenis),Roman,,8228,54
+ogc002643,origenes.fragmenta-in-lamentationes-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmenta In Lamentationes (In Catenis),Roman,,10238,73
+ogc002644,origenes.fragmenta-in-librum-primum-regnorum-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmenta In Librum Primum Regnorum (In Catenis),Roman,,1905,14
+ogc002645,origenes.fragmenta-in-lucam-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmenta In Lucam (In Catenis),Roman,,13901,86
+ogc002647,origenes.fragmentum-in-lamentationes-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmentum In Lamentationes (In Catenis),Roman,,166,1
+ogc002648,origenes.fragmentum-in-librum-primum-regnorum-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Fragmentum In Librum Primum Regnorum (In Catenis),Roman,,83,1
+ogc002650,origenes.homiliae-in-job-fragmenta-in-catenis-typus-ii-e-codd-marc-gr,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,"Homiliae In Job (Fragmenta In Catenis, Typus II) (E Codd. Marc. Gr. 21, 538)",Roman,,8466,62
+ogc002651,origenes.homiliae-in-job-fragmenta-in-catenis-typus-iii-e-codd-vat,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,"Homiliae In Job (Fragmenta In Catenis, Typus I+II) (E Codd. Vat.)",Roman,,6070,48
+ogc002652,origenes.homiliae-in-lucam,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,Homiliae In Lucam,Roman,,17157,73
+ogc002653,origenes.in-jeremiam-homiliae-1-11,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,In Jeremiam (Homiliae 1-11),Roman,,24039,96
+ogc002654,origenes.in-jeremiam-homiliae-12-20,first1k,CC-BY-SA-4.0,opp-grc1,Origenes,In Jeremiam (Homiliae 12-20),Roman,,30505,123
+ogc002659,origenes.selecta-in-deuteronomium-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Deuteronomium (Fragmenta E Catenis),Roman,,2396,19
+ogc002660,origenes.selecta-in-exodum-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Exodum (Fragmenta E Catenis),Roman,,3151,19
+ogc002661,origenes.selecta-in-genesim-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Genesim (Fragmenta E Catenis),Roman,,9696,81
+ogc002662,origenes.selecta-in-jesu-nave-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Jesu Nave (Fragmenta E Catenis),Roman,,928,8
+ogc002663,origenes.selecta-in-judices-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Judices (Fragmenta E Catenis),Roman,,265,3
+ogc002664,origenes.selecta-in-leviticum-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Leviticum (Fragmenta E Catenis),Roman,,1469,12
+ogc002665,origenes.selecta-in-numeros,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Numeros,Roman,,1686,17
+ogc002666,origenes.selecta-in-psalmos-dub-fragmenta-e-catenis,first1k,CC-BY-SA-4.0,1st1K-grc1,Origenes,Selecta In Psalmos [Dub.] (Fragmenta E Catenis),Roman,,98277,714
+ogc002956,plutarchus.eklogh-peri-tw-n-duna-twn,first1k,CC-BY-SA-4.0,1st1K-grc1,Plutarchus,Ἐκλογὴ περὶ τῶν ἀδυνάτων,Roman,,143,2
+ogc003065,pseudo-apollodorus.tlg0548-tlg002,perseus,CC-BY-SA-4.0,perseus-grc2,Pseudo-Apollodorus,Epitome,Roman,,7864,76
+ogc000193,amphilochius.epistula-synodalis,pta,CC-BY-SA-4.0,pta-grc1,Amphilochius,Epistula Synodalis,Late Antique,Christian,776,4
+ogc000503,athanasius-theology.contra-gentes,pta,CC-BY-SA-4.0,pta-grc1,Athanasius,Contra Gentes,Late Antique,Christian,18006,59
+ogc000508,athanasius-theology.de-incarnatione-verbi,pta,CC-BY-SA-4.0,pta-grc1,Athanasius,De Incarnatione Verbi,Late Antique,Christian,19800,62
+ogc000550,athanasius-theology.oratio-iii-contra-arianos,first1k,CC-BY-SA-4.0,1st1K-grc1,Athanasius,Oratio III contra Arianos,Late Antique,Christian,24011,75
+ogc000495,athanasius-of-alexandria.apologia-ad-constantium,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Apologia ad Constantium,Late Antique,Christian,8465,79
+ogc000497,athanasius-of-alexandria.epistula-ad-dracontium,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Epistula ad Dracontium,Late Antique,Christian,1880,17
+ogc000498,athanasius-of-alexandria.epistula-ad-ioannem-et-antiochum,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Epistula ad Ioannem et Antiochum,Late Antique,Christian,183,2
+ogc000500,athanasius-of-alexandria.epistula-ad-palladium,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Epistula ad Palladium,Late Antique,Christian,245,3
+ogc000501,athanasius-of-alexandria.petitiones-arianorum,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Petitiones Arianorum,Late Antique,Christian,708,6
+ogc000502,athanasius-of-alexandria.tomus-ad-antiochenos,pta,CC-BY-SA-4.0,pta-grc1,athanasius-of-alexandria,Tomus ad Antiochenos,Late Antique,Christian,2233,20
+ogc000617,basilius-theology.de-legendis-gentilium-libris,perseus,CC-BY-SA-4.0,perseus-grc2,Basilius,De Legendis Gentilium Libris,Late Antique,Christian,4685,45
+ogc000620,basilius-theology.epistulae,perseus,CC-BY-SA-4.0,perseus-grc2,Basilius,Epistulae,Late Antique,Christian,133862,636
+ogc000940,cyrillus-theology.commentarii-in-joannem,cgpg,CC-BY-4.0,calfa-pg73-5895ab908dd4,Cyrillus,Commentarii In Joannem,Late Antique,Christian,390621,1509
+ogc000943,cyrillus-theology.commentarius-in-xii-prophetas-minores,first1k,CC-BY-SA-4.0,1st1K-grc1,Cyrillus,Commentarius In Xii Prophetas Minores,Late Antique,Christian,303419,1562
+ogc000945,cyrillus-theology.de-adoratione-et-cultu-in-spiritu-et-veritate,pta,CC-BY-SA-4.0,pta-grc1,Cyrillus,De Adoratione Et Cultu In Spiritu Et Veritate,Late Antique,Christian,203973,546
+ogc001305,eusebius-scr-eccl.commentaria-in-psalmos,pta,CC-BY-SA-4.0,pta-grcBibex2,Eusebius,Commentaria In Psalmos,Late Antique,Christian,332478,1519
+ogc001306,eusebius-scr-eccl.commentarius-in-isaiam,pta,CC-BY-SA-4.0,pta-grc1,Eusebius,Commentarius In Isaiam,Late Antique,Christian,158793,608
+ogc001307,eusebius-scr-eccl.constantini-imperatoris-oratio-ad-coetum-sanctorum,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,Constantini Imperatoris Oratio Ad Coetum Sanctorum,Late Antique,Christian,11558,84
+ogc001310,eusebius-scr-eccl.de-laudibus-constantini,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,De Laudibus Constantini,Late Antique,Christian,19427,139
+ogc001311,eusebius-scr-eccl.de-martyribus-palaestinae-recensio-brevior,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,De Martyribus Palaestinae (Recensio Brevior),Late Antique,Christian,7853,66
+ogc001317,eusebius-scr-eccl.epistula-ad-flacillum,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,Epistula Ad Flacillum,Late Antique,Christian,174,1
+ogc001320,eusebius-scr-eccl.historia-ecclesiastica,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,Historia Ecclesiastica,Late Antique,Christian,100415,441
+ogc001321,eusebius-scr-eccl.onomasticon,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,Onomasticon,Late Antique,Christian,14335,66
+ogc001326,eusebius-scr-eccl.vita-constantini,first1k,CC-BY-SA-4.0,1st1K-grc1,Eusebius,Vita Constantini,Late Antique,Christian,38418,300
+ogc001556,gregorius-nazianzenus.adversus-eunomianos-orat-27,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius Nazianzenus,Adversus Eunomianos (Orat. 27),Late Antique,Christian,2059,9
+ogc001563,gregorius-nazianzenus.christus-patiens-dub-fort-auctore-constantino-manasse,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius Nazianzenus,Christus Patiens [Dub.] (Fort. Auctore Constantino Manasse),Late Antique,Christian,15692,191
+ogc001567,gregorius-nazianzenus.de-filio-orat-29,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius Nazianzenus,De Filio (Orat. 29),Late Antique,Christian,4822,21
+ogc001574,gregorius-nazianzenus.de-spiritu-sancto-orat-31,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius Nazianzenus,De Spiritu Sancto (Orat. 31),Late Antique,Christian,6147,33
+ogc001575,gregorius-nazianzenus.de-theologia-orat-28,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius Nazianzenus,De Theologia (Orat. 28),Late Antique,Christian,7322,31
+ogc003740,oecumenius.fragmenta-in-epistulam-ad-galatas-in-catenis,cgpg,CC-BY-4.0,cgpg,Oecumenius,Fragmenta In Epistulam Ad Galatas (In Catenis),Late Antique,Christian,15377,39
+ogc003741,oecumenius.fragmenta-in-epistulam-ad-philippenses-in-catenis,cgpg,CC-BY-4.0,cgpg,Oecumenius,Fragmenta In Epistulam Ad Philippenses (In Catenis),Late Antique,Christian,14401,37
+ogc003247,severian-of-gabala.de-centurione-et-contra-manichaeos-et-apolinaristas,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,De centurione et contra Manichaeos et Apolinaristas,Late Antique,Christian,5422,34
+ogc003248,severian-of-gabala.de-christo-pastore-et-ove,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De Christo pastore et ove,Late Antique,Christian,4467,19
+ogc003251,severian-of-gabala.de-fide-et-lege-naturae,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De fide et lege naturae,Late Antique,Christian,3791,17
+ogc003254,severian-of-gabala.de-serpente-homilia,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De serpente homilia,Late Antique,Christian,7624,34
+ogc003256,severian-of-gabala.de-spiritu-sancto,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De spiritu sancto,Late Antique,Christian,7288,30
+ogc003259,severian-of-gabala.homilia-de-legislatore,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Homilia de legislatore,Late Antique,Christian,4800,21
+ogc003262,severian-of-gabala.homilia-de-pace,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Homilia de pace,Late Antique,Christian,2344,11
+ogc003267,severian-of-gabala.in-chananaeam-et-pharaonem,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Chananaeam et Pharaonem,Late Antique,Christian,6311,26
+ogc003274,severian-of-gabala.in-dictum-apostoli-non-quod-volo-facio,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In dictum apostoli: Non quod volo facio,Late Antique,Christian,5666,23
+ogc003275,severian-of-gabala.in-filium-prodigum,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In filium prodigum,Late Antique,Christian,4495,23
+ogc003276,severian-of-gabala.in-genesim-sermo-2,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Genesim sermo 2,Late Antique,Christian,1737,7
+ogc003278,severian-of-gabala.in-illud-in-principium-erat-verbum,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In illud: in principium erat verbum,Late Antique,Christian,2813,12
+ogc003282,severian-of-gabala.in-illud-quomodo-scit-litteras,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In illud: Quomodo scit litteras,Late Antique,Christian,5384,22
+ogc003284,severian-of-gabala.in-incarnationem-domini,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,In incarnationem domini,Late Antique,Christian,7771,33
+ogc003294,severian-of-gabala.in-proditionem-servatoris,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In proditionem servatoris,Late Antique,Christian,2869,12
+ogc003295,severian-of-gabala.in-psalmum-95,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In psalmum 95,Late Antique,Christian,4841,21
+ogc003298,severian-of-gabala.in-temptationem-domini-nostri-iesu-christi,pta,CC-BY-4.0,pta-grc2,severian-of-gabala,In Temptationem Domini Nostri Iesu Christi,Late Antique,Christian,1783,12
+ogc003299,severian-of-gabala.in-theophaniam,pta,CC-BY-SA-4.0,pta-grcBibex,severian-of-gabala,In theophaniam,Late Antique,Christian,2390,13
+ogc003302,severian-of-gabala.quomodo-animam-acceperit-adamus,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Quomodo animam acceperit Adamus,Late Antique,Christian,2600,14
+ogc003303,severianus.de-caeco-et-zacchaeo-olim-sub-auctore-joanne-chrysostomo,pta,CC-BY-SA-4.0,pta-grc1,Severianus,De Caeco Et Zacchaeo (Olim Sub Auctore Joanne Chrysostomo),Late Antique,Christian,5183,22
+ogc003304,severianus.de-caeco-nato-olim-sub-auctore-joanne-chrysostomo,pta,CC-BY-SA-4.0,pta-grc1,Severianus,De Caeco Nato (Olim Sub Auctore Joanne Chrysostomo),Late Antique,Christian,6108,26
+ogc003305,severianus.de-tribus-pueris-olim-sub-auctore-joanne-chrysostomo,pta,CC-BY-SA-4.0,pta-grc1,Severianus,De Tribus Pueris (Olim Sub Auctore Joanne Chrysostomo),Late Antique,Christian,2871,12
+ogc003306,severianus.in-genesim-sermo-1-olim-sub-auctore-joanne-chrysostomo,pta,CC-BY-SA-4.0,pta-grc1,Severianus,In Genesim (Sermo 1) (Olim Sub Auctore Joanne Chrysostomo),Late Antique,Christian,1674,7
+ogc003307,severianus.in-illud-quando-ipsi-subiciet-omnia-olim-sub-auctore-joanne,pta,CC-BY-SA-4.0,pta-grc1,Severianus,In Illud: Quando Ipsi Subiciet Omnia (Olim Sub Auctore Joanne Chrysostomo),Late Antique,Christian,3962,16
+ogc000015,adamantius-judaeus.physiognomonica,first1k,CC-BY-SA-4.0,1st1K-grc1,Adamantius Judaeus,Physiognomonica,Late Antique,,8081,53
+ogc001227,epiphanius.anacephalaeosis-sp,first1k,CC-BY-SA-4.0,1st1K-grc1,Epiphanius,Anacephalaeosis [Sp.],Late Antique,,3280,34
+ogc001228,epiphanius.ancoratus,first1k,CC-BY-SA-4.0,1st1K-grc1,Epiphanius,Ancoratus,Late Antique,,39093,368
+ogc001229,epiphanius.panarion-adversus-haereses,first1k,CC-BY-SA-4.0,1st1K-grc1,Epiphanius,Panarion (= Adversus Haereses),Late Antique,,189607,1747
+ogc001338,evagrius-scholasticus.historia-ecclesiastica,first1k,CC-BY-SA-4.0,1st1K-grc1,Evagrius Scholasticus,Historia Ecclesiastica,Late Antique,,54253,249
+ogc002394,malchus-philadelphensis.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,malchus-philadelphensis,Fragmenta,Late Antique,,8198,36
+ogc002407,marcus-diaconus.vita-porphyrii-episcopi-gazensis,first1k,CC-BY-SA-4.0,1st1K-grc1,Marcus Diaconus,Vita Porphyrii Episcopi Gazensis,Late Antique,,22144,94
+ogc002454,methodius.de-martyribus-fragmenta,first1k,CC-BY-SA-4.0,opp-grc1,methodius,De Martyribus (Fragmenta),Late Antique,,57,1
+ogc002455,methodius.fragmenta-in-job-in-catenis,first1k,CC-BY-SA-4.0,opp-grc1,methodius,Fragmenta In Job (In Catenis),Late Antique,,1503,12
+ogc002456,methodius.fragmenta-incerta-sp,first1k,CC-BY-SA-4.0,opp-grc1,methodius,Fragmenta Incerta [Sp.],Late Antique,,142,2
+ogc002797,philostorgius.historia-ecclesiastica-fragmenta-ap-photium,first1k,CC-BY-SA-4.0,1st1K-grc1,Philostorgius,Historia Ecclesiastica (Fragmenta Ap. Photium),Late Antique,,32245,171
+ogc003130,salaminius-hermias-sozomenus.historia-ecclesiastica,first1k,CC-BY-SA-4.0,1st1K-grc1,Salaminius Hermias Sozomenus,Historia Ecclesiastica,Late Antique,,112961,1063
+ogc003439,theodoretus.historia-ecclesiastica,first1k,CC-BY-SA-4.0,opp-grc1,Theodoretus,Historia Ecclesiastica,Late Antique,,68487,618
+ogc003440,theodoretus.historia-religiosa-philotheus,first1k,CC-BY-SA-4.0,1st1K-grc1,Theodoretus,Historia Religiosa (= Philotheus),Late Antique,,44497,145
+ogc000868,constantinus-vii-porphyrogenitus-imperator.de-administrando-imperio,byzantium_gr,PD,byzantium-gr,Constantinus VII Porphyrogenitus Imperator,De Administrando Imperio,Byzantine,History,39545,164
+ogc000869,constantinus-vii-porphyrogenitus-imperator.de-cerimoniis-aulae-byzantinae-lib-1-1-92,byzantium_gr,PD,byzantium-gr,Constantinus VII Porphyrogenitus Imperator,De Cerimoniis Aulae Byzantinae (Lib. 1.1-92),Byzantine,History,75831,375
+ogc000870,constantinus-vii-porphyrogenitus-imperator.de-thematibus,byzantium_gr,PD,byzantium-gr,Constantinus VII Porphyrogenitus Imperator,De Thematibus,Byzantine,History,9330,40
+ogc001538,georgius-acropolites.annales,byzantium_gr,PD,byzantium-gr,Georgius Acropolites,Annales,Byzantine,History,38662,152
+ogc001539,georgius-acropolites.contra-latinos,byzantium_gr,PD,byzantium-gr,Georgius Acropolites,Contra Latinos,Byzantine,History,10401,46
+ogc001543,georgius-pachymeres.suggrafikai-i-stori-ai-libri-vi-de-michaele-palaeologo,byzantium_gr,PD,byzantium-gr,Georgius Pachymeres,Συγγραφικαὶ ἱστορίαι (Libri Vi De Michaele Palaeologo),Byzantine,History,96278,380
+ogc002127,joannes-scylitzes.synopsis-historiarum,byzantium_gr,PD,byzantium-gr,Joannes Scylitzes,Synopsis Historiarum,Byzantine,History,29932,132
+ogc002144,laonicus-chalcocondyles.historiae,byzantium_gr,PD,byzantium-gr,Laonicus Chalcocondyles,Historiae,Byzantine,History,103936,403
+ogc002148,leo-diaconus.historia,byzantium_gr,PD,byzantium-gr,Leo Diaconus,Historia,Byzantine,History,32939,113
+ogc002465,michael-attaliates.historia,byzantium_gr,PD,byzantium-gr,Michael Attaliates,Historia,Byzantine,History,58625,225
+ogc002466,michael-psellus.chronographia,byzantium_gr,PD,byzantium-gr,Michael Psellus,Chronographia,Byzantine,History,76504,510
+ogc002522,nicetas-choniates.historia-xronikh-dih-ghsis,byzantium_gr,PD,byzantium-gr,Nicetas Choniates,Historia (Χρονικὴ διήγησις),Byzantine,History,159273,1020
+ogc003175,scylitzes-continuatus.continuatio-scylitzae,byzantium_gr,PD,byzantium-gr,Scylitzes Continuatus,Continuatio Scylitzae,Byzantine,History,21241,100
+ogc003468,theophanes-confessor.chronographia,byzantium_gr,PD,byzantium-gr,Theophanes Confessor,Chronographia,Byzantine,History,131778,521
+ogc003481,theophylactus-simocatta.historiae,byzantium_gr,PD,byzantium-gr,Theophylactus Simocatta,Historiae,Byzantine,History,63243,323
+ogc003677,acta-justini-et-septem-sodalium.acta-justini-et-septem-sodalium-recensio-b,cgpg,CC-BY-4.0,cgpg,Acta Justini Et Septem Sodalium,Acta Justini Et Septem Sodalium (Recensio B),Byzantine,Christian,653,3
+ogc003930,anaphora-archiereon-ad-annam-palaeologinam.anaphora-archiereon,cgpg,CC-BY-4.0,cgpg,anaphora-archiereon-ad-annam-palaeologinam,Anaphora archiereorum ad Annam Palaeologinam,Byzantine,Christian,1844,8
+ogc003919,anonymi-de-essentia-et-operatione-dei.de-essentia-et-operatione-dei,cgpg,CC-BY-4.0,cgpg,anonymi-de-essentia-et-operatione-dei,De essentia et operatione Dei,Byzantine,Christian,10983,34
+ogc003920,anonymi-delectus-legum.delectus-legum-compendiarius,cgpg,CC-BY-4.0,cgpg,anonymi-delectus-legum,Delectus legum compendiarius,Byzantine,Christian,17626,48
+ogc003942,anonymi-in-acta-apostolorum.hypothesis-actorum,cgpg,CC-BY-4.0,cgpg,anonymi-in-acta-apostolorum,Ὑπόθεσις τῆς βίβλου τῶν Πράξεων,Byzantine,Christian,521,2
+ogc003943,anonymi-in-acta-apostolorum.hypothesis-actorum-altera,cgpg,CC-BY-4.0,cgpg,anonymi-in-acta-apostolorum,Ὑπόθεσις τῶν Πράξεων τῶν ἀποστόλων (καὶ ἄλλως),Byzantine,Christian,340,1
+ogc003944,anonymi-in-acta-apostolorum.hypothesis-epistularum-iambica,cgpg,CC-BY-4.0,cgpg,anonymi-in-acta-apostolorum,Ἡ τῶν ἐπιστολῶν ὑπόθεσις διὰ ἰάμβων,Byzantine,Christian,1071,5
+ogc003924,anonymi-logoi-duo.logoi-duo,cgpg,CC-BY-4.0,cgpg,anonymi-logoi-duo,Λόγοι δύο,Byzantine,Christian,20670,89
+ogc003678,anonymus-de-vita-mohammedis.narratio-de-vita-mohammedis,cgpg,CC-BY-4.0,cgpg,anonymus-de-vita-mohammedis,Narratio de vita Mohammedis (on Muhammad the pseudo-prophet),Byzantine,Christian,1214,4
+ogc003680,basilius-i-macedo.altera-paraenesis-ad-leonem-filium,cgpg,CC-BY-4.0,cgpg,basilius-i-macedo,Altera paraenesis ad Leonem filium,Byzantine,Christian,531,2
+ogc003681,basilius-i-macedo.paraenesis-ad-leonem-filium,cgpg,CC-BY-4.0,cgpg,basilius-i-macedo,Paraenesis ad Leonem filium (Exhortationum capita LXVI),Byzantine,Christian,6487,18
+ogc003926,constantinus-vii-porphyrogenitus-imperator.de-cerimoniis-aulae-byzantinae-lib-1-84-2-56-reiske,cgpg,CC-BY-4.0,cgpg,Constantinus VII Porphyrogenitus Imperator,De cerimoniis aulae Byzantinae (lib. 1.84-2.56),Byzantine,Christian,73308,325
+ogc003915,constantinus-vii-porphyrogenitus-imperator.narratio-de-imagine-edessena,cgpg,CC-BY-4.0,cgpg,Constantinus VII Porphyrogenitus Imperator,Narratio De Imagine Edessena,Byzantine,Christian,5761,15
+ogc003921,constantinus-vii-porphyrogenitus-imperator.novellae-constitutiones,cgpg,CC-BY-4.0,cgpg,Constantinus VII Porphyrogenitus Imperator,Novellae constitutiones,Byzantine,Christian,10075,28
+ogc003940,constantinus-vii-porphyrogenitus-imperator.prooemium-excerptorum-de-legationibus,cgpg,CC-BY-4.0,cgpg,Constantinus VII Porphyrogenitus Imperator,Prooemium excerptorum de legationibus,Byzantine,Christian,807,3
+ogc003683,constantinus-siculus.versus-in-leonem-philosophum,cgpg,CC-BY-4.0,cgpg,constantinus-siculus,"Versus in Leonem Philosophum (carmina de apostasia Leonis, cum responsione)",Byzantine,Christian,257,2
+ogc003684,demetrius-cydones.occisorum-thessalonicae-monodia,cgpg,CC-BY-4.0,cgpg,demetrius-cydones,Occisorum Thessalonicae monodia,Byzantine,Christian,2522,7
+ogc003685,ducas.historia-turcobyzantina,cgpg,CC-BY-4.0,cgpg,Ducas,Historia Turcobyzantina,Byzantine,Christian,68729,209
+ogc003934,georgius-pachymeres.paraphrasis-in-omnia-opera-dionysii-areopagitae,cgpg,CC-BY-4.0,cgpg,Georgius Pachymeres,Paraphrasis in omnia opera Dionysii Areopagitae,Byzantine,Christian,101727,324
+ogc003911,gregorius-palamas.homiliae,cgpg,CC-BY-4.0,cgpg,gregorius-palamas,Homiliae,Byzantine,Christian,117770,329
+ogc003916,hierocles-grammaticus.synecdemus,cgpg,CC-BY-4.0,cgpg,hierocles-grammaticus,Synecdemus,Byzantine,Christian,1598,8
+ogc003692,hilarion-monachus.oratio-dialectica-de-pane-mystico,cgpg,CC-BY-4.0,cgpg,hilarion-monachus,Logos dialektikos / Oratio dialectica de pane mystico Graecorum et azymo Latinorum,Byzantine,Christian,1412,4
+ogc003917,isidorus-thessalonicensis.sermones-in-deiparam,cgpg,CC-BY-4.0,cgpg,isidorus-thessalonicensis,Sermones in Deiparam,Byzantine,Christian,24024,77
+ogc003697,joannes-hierosolymitanus.adversus-iconoclastas-olim-sub-auctore-joanne-damasceno,cgpg,CC-BY-4.0,cgpg,Joannes,Adversus Iconoclastas (Olim Sub Auctore Joanne Damasceno),Byzantine,Christian,2934,8
+ogc003698,joannes-hierosolymitanus.narratio,cgpg,CC-BY-4.0,cgpg,Joannes,Narratio,Byzantine,Christian,555,2
+ogc003695,joannes-cameniates.de-expugnatione-thessalonicae,cgpg,CC-BY-4.0,cgpg,Joannes Cameniates,De Expugnatione Thessalonicae,Byzantine,Christian,22463,57
+ogc003699,joannes-zonaras.epitome-historiarum-lib-12-clausula-varia-dub,cgpg,CC-BY-4.0,cgpg,Joannes Zonaras,"Epitome Historiarum (Lib. 12, Clausula Varia) [Dub.]",Byzantine,Christian,774,2
+ogc003700,joannes-zonaras.epitome-historiarum-lib-13-18,cgpg,CC-BY-4.0,cgpg,Joannes Zonaras,Epitome Historiarum (Lib. 13-18),Byzantine,Christian,55505,164
+ogc003696,joannes-diaconus-hadrianopolitanus.carmen-politicum,cgpg,CC-BY-4.0,cgpg,joannes-diaconus-hadrianopolitanus,Carmen politicum (encomiastic political verses to the emperor Palaiologos),Byzantine,Christian,3073,13
+ogc003701,job-monachus.prooemium-in-psalmos,cgpg,CC-BY-4.0,cgpg,job-monachus,Prooemium (to an exposition of the Psalms),Byzantine,Christian,340,2
+ogc003914,joel.chronographia-compendiaria,cgpg,CC-BY-4.0,cgpg,Joel,Chronographia Compendiaria,Byzantine,Christian,12515,34
+ogc003702,josephus-genesius.basilei-ai,cgpg,CC-BY-4.0,cgpg,Josephus Genesius,Βασιλεῖαι,Byzantine,Christian,22686,83
+ogc003703,josephus-ii-patriarcha.confessio-fidei,cgpg,CC-BY-4.0,cgpg,josephus-ii-patriarcha,"Confessio fidei ('He teleutaia gnome tou patriarchou', Florence, 9 June 1439)",Byzantine,Christian,236,1
+ogc003705,laudatio-sancti-demetrii.narratio-de-capta-thessalonica,cgpg,CC-BY-4.0,cgpg,laudatio-sancti-demetrii,Ex laudatione martyris Demetrii narratio (on the 904 capture of Thessalonica),Byzantine,Christian,623,2
+ogc003706,leo-vi-sapiens.carmen-compunctorium,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Carmen compunctorium (anacreonticum de extremo iudicio),Byzantine,Christian,793,3
+ogc003707,leo-vi-sapiens.carmina-et-epigrammata-varia,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Carmina et epigrammata varia (iambi; carmen hexametricum de mensibus; excerpta de S. Clemente),Byzantine,Christian,1428,5
+ogc003708,leo-vi-sapiens.exapostilaria-anastasima,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Exapostilaria anastasima (cum theotokiis),Byzantine,Christian,1707,5
+ogc003709,leo-vi-sapiens.notitiae-episcopatuum-et-documenta-de-praecedentia,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Notitiae episcopatuum et documenta de praecedentia (Diatyposis Leonis; ps.-Epiphanii Ekthesis; Notitia patriarchatuum; Ekthesis nea),Byzantine,Christian,8741,39
+ogc003710,leo-vi-sapiens.novellae-constitutiones,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Novellae constitutiones (cum prooemio; const. I-CXIII et diataxeis additae ad CXVII),Byzantine,Christian,37023,119
+ogc003711,leo-vi-sapiens.oracula,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Oracula (cum vaticinio prosaico appendice),Byzantine,Christian,2594,12
+ogc003712,leo-vi-sapiens.orationes,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Orationes (homiliae et panegyrici) I-XX (collectio Combefis),Byzantine,Christian,50199,140
+ogc003713,leo-vi-sapiens.tactica,cgpg,CC-BY-4.0,cgpg,Leo VI Sapiens,Tactica (cum pinace et prooemio),Byzantine,Christian,85912,225
+ogc003714,martyrium-ignatii.martyrium-ignatii-antiocheni-martyrium-antiochenum,cgpg,CC-BY-4.0,cgpg,Martyrium Ignatii,Martyrium Ignatii Antiocheni (Martyrium Antiochenum),Byzantine,Christian,1280,5
+ogc003717,michael-glycas.annales,cgpg,CC-BY-4.0,cgpg,Michael Glycas,Annales,Byzantine,Christian,114545,303
+ogc003718,michael-glycas.epistolae,cgpg,CC-BY-4.0,cgpg,Michael Glycas,Epistolae (I-XXIX; chapters of Eis tas aporias tes Theias Graphes),Byzantine,Christian,55680,163
+ogc003719,michael-psellus.characteres-gregorii-theologi-basilii-magni-chrysostomi-et-gregorii-nysseni,cgpg,CC-BY-4.0,cgpg,Michael Psellus,"Characteres Gregorii Theologi, Basilii Magni, Chrysostomi et Gregorii Nysseni",Byzantine,Christian,1239,4
+ogc003721,michael-psellus.de-actionum-nominibus,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De actionum nominibus (Attic legal antiquities),Byzantine,Christian,2907,8
+ogc003723,michael-psellus.de-lapidum-virtutibus,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De lapidum virtutibus,Byzantine,Christian,902,6
+ogc003724,michael-psellus.de-legum-nominibus,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De legum nominibus (glossary of Roman-law terms and Latin legal loanwords),Byzantine,Christian,752,3
+ogc003725,michael-psellus.de-locis-et-nominibus-atticis-sp,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De locis et nominibus Atticis,Byzantine,Christian,1031,3
+ogc003726,michael-psellus.de-mortis-determinatione,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De mortis determinatione (Antigraphe on whether the term of life is fixed),Byzantine,Christian,732,3
+ogc003727,michael-psellus.de-omnifaria-doctrina,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De omnifaria doctrina (Didaskalia pantodape),Byzantine,Christian,19897,54
+ogc003728,michael-psellus.de-operatione-daemonum-sp,cgpg,CC-BY-4.0,cgpg,Michael Psellus,De operatione daemonum dialogus (Timotheus; now held spurious),Byzantine,Christian,6560,27
+ogc003729,michael-psellus.epistulae,cgpg,CC-BY-4.0,cgpg,Michael Psellus,"Epistolae (numbered PG selection, with the In equum aereum epigram at the head of the first row)",Byzantine,Christian,5190,18
+ogc003730,michael-psellus.in-mercurii-trismegisti-pimandrum,cgpg,CC-BY-4.0,cgpg,Michael Psellus,In Mercurii Trismegisti Pimandrum (brief note),Byzantine,Christian,305,1
+ogc003731,michael-psellus.monodia-in-sanctae-sophiae-collapsam,cgpg,CC-BY-4.0,cgpg,Michael Psellus,Monodia in Sanctae Sophiae (partem) collapsam,Byzantine,Christian,757,3
+ogc003732,michael-psellus.opuscula-psychologica-theologica-daemonologica,cgpg,CC-BY-4.0,cgpg,Michael Psellus,"Opuscula Psychologica, Theologica, Daemonologica",Byzantine,Christian,5284,15
+ogc003733,michael-psellus.poemata,cgpg,CC-BY-4.0,cgpg,Michael Psellus,Poemata,Byzantine,Christian,31179,82
+ogc003734,michael-psellus.quaenam-sunt-graecorum-opiniones-de-daemonibus-sp,cgpg,CC-BY-4.0,cgpg,Michael Psellus,Quaenam sunt Graecorum opiniones de daemonibus,Byzantine,Christian,1429,5
+ogc003735,michael-psellus.quaestionum-naturalium-solutiones-sp,cgpg,CC-BY-4.0,cgpg,Michael Psellus,"Quaestionum naturalium solutiones (anonymous compendium, Migne's title; akin to Symeon Seth)",Byzantine,Christian,5697,18
+ogc003736,michael-psellus.versus-in-sanctos-tres-hierarchas-sp,cgpg,CC-BY-4.0,cgpg,Michael Psellus,"Versus in sanctos tres hierarchas with epigrams (signed by a John, probably Mauropous; printed as Joannis Pselli)",Byzantine,Christian,479,2
+ogc003737,nicephorus-callistus-xanthopulus.historia-ecclesiastica-lib-8-14,cgpg,CC-BY-4.0,cgpg,Nicephorus Callistus Xanthopulus,"Historia ecclesiastica, libri VIII-XIV (PG 146; books 1-7 and 15-18 are in PG 145/147, not served)",Byzantine,Christian,238878,632
+ogc003918,nicetas-maroniensis.dialogi-de-processione-spiritus-sancti,cgpg,CC-BY-4.0,cgpg,nicetas-maroniensis,Dialogi de processione Spiritus Sancti,Byzantine,Christian,9879,33
+ogc003747,patria-constantinopoleos.de-sepulcris-imperatorum-quae-sunt-in-templo-sanctorum-apostolorum,cgpg,CC-BY-4.0,cgpg,Patria Constantinopoleos,De Sepulcris Imperatorum Quae Sunt In Templo Sanctorum Apostolorum,Byzantine,Christian,746,6
+ogc003748,patria-constantinopoleos.parasta-seis-su-ntomoi-xronikai,cgpg,CC-BY-4.0,cgpg,Patria Constantinopoleos,Παραστάσεις σύντομοι χρονικαί,Byzantine,Christian,7796,37
+ogc003912,philotheus-constantinopolitanus.antirrhetici-contra-gregoram,cgpg,CC-BY-4.0,cgpg,philotheus-constantinopolitanus,Antirrhetici contra Gregoram,Byzantine,Christian,160915,680
+ogc003913,philotheus-constantinopolitanus.encomium-gregorii-palamae,cgpg,CC-BY-4.0,cgpg,philotheus-constantinopolitanus,Encomium Gregorii Palamae,Byzantine,Christian,54411,229
+ogc003749,photius.amphilochia,cgpg,CC-BY-4.0,cgpg,Photius,"Amphilochia (Migne main series: prooemium + quaestiones I-CCCXXI+, truncated)",Byzantine,Christian,213820,585
+ogc003750,photius.amphilochia-supplementum,cgpg,CC-BY-4.0,cgpg,Photius,"Amphilochia, supplementum: fuller recensions of selected quaestiones",Byzantine,Christian,3879,13
+ogc003756,photius.fragmenta-in-marcum-in-catenis,cgpg,CC-BY-4.0,cgpg,Photius,Fragmenta in Marcum (in catenis),Byzantine,Christian,383,1
+ogc003760,pseudo-codinus.de-annis-ab-orbe-condito,cgpg,CC-BY-4.0,cgpg,Pseudo-Codinus,De Annis Ab Orbe Condito,Byzantine,Christian,2652,8
+ogc003761,pseudo-codinus.de-officiis-officia-palatii-constantinopoleos,cgpg,CC-BY-4.0,cgpg,Pseudo-Codinus,De Officiis (= Officia Palatii Constantinopoleos),Byzantine,Christian,18742,51
+ogc003762,pseudo-codinus.patria-constantinopoleos,cgpg,CC-BY-4.0,cgpg,Pseudo-Codinus,Patria Constantinopoleos,Byzantine,Christian,25157,99
+ogc003763,pseudo-justinus-martyr.cohortatio-ad-gentiles,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Cohortatio Ad Gentiles,Byzantine,Christian,10708,35
+ogc003767,pseudo-justinus-martyr.epistula-ad-zenam-et-serenum,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Epistula Ad Zenam Et Serenum,Byzantine,Christian,3477,11
+ogc003768,pseudo-justinus-martyr.expositio-rectae-fidei,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Expositio Rectae Fidei,Byzantine,Christian,5804,17
+ogc003769,pseudo-justinus-martyr.fragmenta,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Fragmenta,Byzantine,Christian,852,3
+ogc003770,pseudo-justinus-martyr.oratio-ad-gentiles,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Oratio Ad Gentiles,Byzantine,Christian,1045,6
+ogc003771,pseudo-justinus-martyr.quaestiones-christianorum-ad-gentiles,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Quaestiones Christianorum Ad Gentiles,Byzantine,Christian,13126,41
+ogc003773,pseudo-justinus-martyr.quaestiones-gentilium-ad-christianos,cgpg,CC-BY-4.0,cgpg,Pseudo-Justinus Martyr,Quaestiones Gentilium Ad Christianos,Byzantine,Christian,5288,14
+ogc003774,pseudo-symeon.chronographia-partim-edita-e-cod-paris-gr-1712,cgpg,CC-BY-4.0,cgpg,Pseudo-Symeon,Chronographia (Partim Edita E Cod. Paris. Gr. 1712),Byzantine,Christian,30917,80
+ogc003778,symeon-thessalonicensis.de-matrimonio,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De honesto et legitimo matrimonio (chs. 276-281 of the dialogue),Byzantine,Christian,2048,5
+ogc003779,symeon-thessalonicensis.de-ordine-sepulturae,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De fine et exsequiarum ordine (De ordine sepulturae; chs. ~359-373 of the dialogue),Byzantine,Christian,5642,17
+ogc003780,symeon-thessalonicensis.de-poenitentia,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De poenitentia (chs. 251-275 of the dialogue),Byzantine,Christian,6979,21
+ogc003781,symeon-thessalonicensis.de-sacerdotio,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacerdotio (epistle to a devout monk),Byzantine,Christian,4484,12
+ogc003782,symeon-thessalonicensis.de-sacra-liturgia,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacra liturgia (chs. ~78-100 of the dialogue),Byzantine,Christian,11481,36
+ogc003783,symeon-thessalonicensis.de-sacra-precatione,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacra precatione (on the divine office; chs. 296-ca.358 of the dialogue),Byzantine,Christian,30158,96
+ogc003784,symeon-thessalonicensis.de-sacramentis,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacramentis (chs. 33-70 of the dialogue),Byzantine,Christian,13493,41
+ogc003785,symeon-thessalonicensis.de-sacris-ordinationibus,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacris ordinationibus (chs. 156-250 of the dialogue),Byzantine,Christian,21994,54
+ogc003786,symeon-thessalonicensis.de-sacro-templo,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sacro templo et eius consecratione (chs. 101-155 of the dialogue),Byzantine,Christian,11835,30
+ogc003787,symeon-thessalonicensis.de-sancto-chrismate,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sancto chrismate (chs. 71-77 of the dialogue),Byzantine,Christian,3101,9
+ogc003788,symeon-thessalonicensis.de-sancto-euchelaeo,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,De sancto oleo / euchelaeo (chs. ~282-295 of the dialogue),Byzantine,Christian,4649,13
+ogc003789,symeon-thessalonicensis.dialogus-contra-haereses,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,Dialogus in Christo adversus omnes haereses (chs. 1-32 of the great dialogue),Byzantine,Christian,32099,110
+ogc003790,symeon-thessalonicensis.expositio-de-divino-templo,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,Expositio de divino templo (sent to the pious in Crete),Byzantine,Christian,10454,30
+ogc003792,symeon-thessalonicensis.expositio-de-sacro-symbolo,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,Expositio de sacro symbolo (exposition of the Creed),Byzantine,Christian,11418,38
+ogc003793,symeon-thessalonicensis.responsa-ad-gabrielem-pentapolitanum,cgpg,CC-BY-4.0,cgpg,Symeon Thessalonicensis,Responsa ad Gabrielem Pentapolitanum (questions and answers on liturgical and canonical matters),Byzantine,Christian,25586,69
+ogc003795,theodorus-agallianus.refutatio-contra-joannem-argyropulum,cgpg,CC-BY-4.0,cgpg,theodorus-agallianus,Refutatio (dialogus) contra Ioannem Argyropulum,Byzantine,Christian,16590,71
+ogc003796,theophanes-continuatus.chronographia-lib-1-6,cgpg,CC-BY-4.0,cgpg,Theophanes Continuatus,Chronographia (Lib. 1-6),Byzantine,Christian,95099,243
+ogc003797,theophylactus-achridensis.de-iis-quorum-latini-incusantur,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,De iis quorum Latini incusantur (Allocutio cuidam ex suis familiaribus),Byzantine,Christian,5340,15
+ogc003802,theophylactus-achridensis.epistulae,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,"Epistulae (collected letters, ca. 75 in the PG numbering)",Byzantine,Christian,45328,126
+ogc003804,theophylactus-achridensis.expositio-in-epistolam-ad-colossenses,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam ad Colossenses (with prefixed hypothesis),Byzantine,Christian,13825,37
+ogc003805,theophylactus-achridensis.expositio-in-epistolam-ad-ephesios,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,"Expositio in Epistolam ad Ephesios (with prefixed hypothesis, its opening words lost in the OCR)",Byzantine,Christian,20460,54
+ogc003806,theophylactus-achridensis.expositio-in-epistolam-ad-galatas,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam ad Galatas (with prefixed hypothesis),Byzantine,Christian,15157,40
+ogc003807,theophylactus-achridensis.expositio-in-epistolam-ad-hebraeos,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam ad Hebraeos,Byzantine,Christian,42933,122
+ogc003808,theophylactus-achridensis.expositio-in-epistolam-ad-philemonem,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam ad Philemonem,Byzantine,Christian,2298,7
+ogc003809,theophylactus-achridensis.expositio-in-epistolam-ad-philippenses,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam ad Philippenses (with prefixed hypothesis),Byzantine,Christian,12007,33
+ogc003811,theophylactus-achridensis.expositio-in-epistolam-ad-titum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam ad Titum,Byzantine,Christian,5113,15
+ogc003812,theophylactus-achridensis.expositio-in-epistolam-catholicam-jacobi,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam catholicam S. Jacobi,Byzantine,Christian,10163,29
+ogc003813,theophylactus-achridensis.expositio-in-epistolam-i-ad-corinthios,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam I ad Corinthios (with prefixed hypothesis),Byzantine,Christian,44261,118
+ogc003814,theophylactus-achridensis.expositio-in-epistolam-i-ad-thessalonicenses,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam I ad Thessalonicenses,Byzantine,Christian,8520,24
+ogc003815,theophylactus-achridensis.expositio-in-epistolam-i-ad-timotheum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam I ad Timotheum,Byzantine,Christian,13960,39
+ogc003817,theophylactus-achridensis.expositio-in-epistolam-i-petri,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam I S. Petri,Byzantine,Christian,12062,32
+ogc003818,theophylactus-achridensis.expositio-in-epistolam-ii-ad-corinthios,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam II ad Corinthios (with prefixed hypothesis),Byzantine,Christian,28883,78
+ogc003819,theophylactus-achridensis.expositio-in-epistolam-ii-ad-thessalonicenses,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in Epistolam II ad Thessalonicenses (with prefixed hypothesis),Byzantine,Christian,5920,16
+ogc003820,theophylactus-achridensis.expositio-in-epistolam-ii-ad-timotheum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam II ad Timotheum,Byzantine,Christian,9598,27
+ogc003821,theophylactus-achridensis.expositio-in-epistolam-ii-joannis,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam II Joannis,Byzantine,Christian,2162,6
+ogc003822,theophylactus-achridensis.expositio-in-epistolam-ii-petri,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam II S. Petri,Byzantine,Christian,6540,18
+ogc003823,theophylactus-achridensis.expositio-in-epistolam-iii-joannis,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam III Joannis,Byzantine,Christian,824,3
+ogc003824,theophylactus-achridensis.expositio-in-epistolam-judae,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in epistolam Judae,Byzantine,Christian,3481,10
+ogc003825,theophylactus-achridensis.expositio-in-prophetam-habacuc,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in prophetam Habacuc,Byzantine,Christian,15619,43
+ogc003826,theophylactus-achridensis.expositio-in-prophetam-jonam,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in prophetam Jonam,Byzantine,Christian,11921,32
+ogc003827,theophylactus-achridensis.expositio-in-prophetam-michaeam,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in prophetam Michaeam,Byzantine,Christian,25382,71
+ogc003828,theophylactus-achridensis.expositio-in-prophetam-nahum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in prophetam Nahum,Byzantine,Christian,14622,40
+ogc003829,theophylactus-achridensis.expositio-in-prophetam-oseam,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Expositio in prophetam Oseam (with dedicatory prologue and Prooemium in prophetas),Byzantine,Christian,46934,127
+ogc003830,theophylactus-achridensis.historia-martyrii-xv-martyrum-tiberiopolitanorum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Historia martyrii XV martyrum Tiberiopolitanorum (BHG 1199),Byzantine,Christian,12852,35
+ogc003833,theophylactus-achridensis.institutio-regia,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,"Institutio regia (Paideia basilike, ad Constantinum Ducam porphyrogenitum)",Byzantine,Christian,5009,17
+ogc003834,theophylactus-achridensis.oratio-in-imperatorem-alexium-i-comnenum,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Oratio in imperatorem Alexium I Comnenum,Byzantine,Christian,3631,10
+ogc003835,theophylactus-achridensis.oratio-in-praesentationem-deiparae,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Oratio in praesentationem Deiparae,Byzantine,Christian,2635,8
+ogc003836,theophylactus-achridensis.oratio-in-venerationem-crucis,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,Oratio in venerationem crucis (mid-Lent sermon; conventional title),Byzantine,Christian,4278,12
+ogc003838,theophylactus-achridensis.vita-clementis-ohridensis,cgpg,CC-BY-4.0,cgpg,Theophylactus Achridensis,"Vita Clementis Ohridensis (the long life, BHG 355)",Byzantine,Christian,10004,29
+ogc003923,tomus-synodalis-contra-prochorum-cydonem.tomus-synodalis-contra-prochorum-cydonem,cgpg,CC-BY-4.0,cgpg,tomus-synodalis-contra-prochorum-cydonem,Tomus synodalis contra Prochorum Cydonem,Byzantine,Christian,9924,42
+ogc003840,vita-basilii-iunioris.excerpta,cgpg,CC-BY-4.0,cgpg,vita-basilii-iunioris,Excerpta e Vita S. Basilii iunioris (BHG 263),Byzantine,Christian,1726,5
+ogc003757,procopius-rhetoric.commentarii-in-octateuchum,cgpg,CC-BY-4.0,cgpg,Procopius,"Commentarii in Octateuchum (catena-epitome, CPG 7430; as served: Genesis through Judges)",Byzantine,Oratory,121593,429
+ogc003758,procopius-rhetoric.in-libros-regum-et-paralipomenon-scholia,cgpg,CC-BY-4.0,cgpg,Procopius,In libros Regum et Paralipomenon scholia (CPG 7431),Byzantine,Oratory,24463,71
+ogc003759,procopius-rhetoric.in-proverbia,cgpg,CC-BY-4.0,cgpg,Procopius,"In Proverbia (catena-epitome, CPG 7432; Procopian authorship of the epitome doubted)",Byzantine,Oratory,61824,162
+ogc000137,agathias-scholasticus.historiae,first1k,CC-BY-SA-4.0,1st1K-grc1,Agathias Scholasticus,Historiae,Byzantine,,59339,205
+ogc000226,anna-comnena.alexias,first1k,CC-BY-SA-4.0,1st1K-grc1,Anna Comnena,Alexias,Byzantine,,146123,617
+ogc001662,gregorius.tlg9006-tlg016,first1k,CC-BY-SA-4.0,1st1K-grc1,Gregorius,Declamatio de Atheniensium defensio (ad Libanii declamationem antilogia),Byzantine,,6140,37
+ogc002131,joannes-zonaras.argumenta,first1k,CC-BY-SA-4.0,1st1K-grc1,Joannes Zonaras,Argumenta,Byzantine,,23843,213
+ogc002132,joannes-zonaras.chronologia,first1k,CC-BY-SA-4.0,1st1K-grc1,Joannes Zonaras,Chronologia,Byzantine,,989,4
+ogc002139,kekaumenos.consilia-et-narrationes,saws,CC-BY-4.0,saws-roueche-2013,kekaumenos,Consilia et Narrationes,Byzantine,,30114,348
+ogc002468,michael.in-libros-de-partibus-animalium-commentaria,first1k,CC-BY-SA-4.0,1st1K-grc1,Michael,In Libros De Partibus Animalium Commentaria,Byzantine,,40421,113
+ogc002469,michael.in-librum-de-animalium-incessu-commentarium,first1k,CC-BY-SA-4.0,1st1K-grc1,Michael,In Librum De Animalium Incessu Commentarium,Byzantine,,13655,37
+ogc000242,anonymus-author-of-vita-cononis.vita-sancti-cononis-bidanae,pta,CC-BY-SA-4.0,pta-grc1,anonymus-author-of-vita-cononis,Vita sancti Cononis Bidanae,Uncertain,Christian,6869,29
+ogc000249,anonymus-pseudo-john-chrysostom.homilia-de-dominica-die,pta,CC-BY-4.0,pta-grc2,anonymus-pseudo-john-chrysostom,Homilia de dominica die,Uncertain,Christian,898,5
+ogc000250,anonymus-pseudo-john-chrysostom.in-paralyticum,pta,CC-BY-SA-4.0,pta-grcBibex,anonymus-pseudo-john-chrysostom,In paralyticum,Uncertain,Christian,738,6
+ogc000248,anonymus-pseudo-john-chrysostom-pseudo-basil-of-caesarea.homilia-de-sancta-dominica,pta,CC-BY-4.0,pta-grc1,anonymus-pseudo-john-chrysostom-pseudo-basil-of-caesarea,Homilia de sancta dominica,Uncertain,Christian,929,5
+ogc000720,catenae-novum-testamentum.catena-in-acta-catena-andreae-e-cod-oxon-coll-nov-58,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Acta (Catena Andreae) (E Cod. Oxon. Coll. Nov. 58),Uncertain,Christian,118041,443
+ogc000721,catenae-novum-testamentum.catena-in-epistulam-ad-colossenses-typus-parisinus-e-cod,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Colossenses (Typus Parisinus) (E Cod. Coislin. 204),Uncertain,Christian,13681,55
+ogc000722,catenae-novum-testamentum.catena-in-epistulam-ad-ephesios-typus-parisinus-e-cod-coislin,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Ephesios (Typus Parisinus) (E Cod. Coislin. 204),Uncertain,Christian,38505,135
+ogc000723,catenae-novum-testamentum.catena-in-epistulam-ad-galatas-typus-parisinus-e-cod-coislin,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Galatas (Typus Parisinus) (E Cod. Coislin. 204),Uncertain,Christian,27077,102
+ogc000724,catenae-novum-testamentum.catena-in-epistulam-ad-hebraeos-e-cod-paris-coislin-204,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Hebraeos (E Cod. Paris. Coislin. 204),Uncertain,Christian,152820,497
+ogc000725,catenae-novum-testamentum.catena-in-epistulam-ad-philemonem-e-cod-paris-coislin-204,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Philemonem (E Cod. Paris. Coislin. 204),Uncertain,Christian,2157,9
+ogc000726,catenae-novum-testamentum.catena-in-epistulam-ad-philippenses-typus-parisinus-e-cod,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Philippenses (Typus Parisinus) (E Cod. Coislin. 204),Uncertain,Christian,18494,69
+ogc000727,catenae-novum-testamentum.catena-in-epistulam-ad-romanos-typus-monacensis-e-cod-monac-gr,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Romanos (Typus Monacensis) (E Cod. Monac. Gr. 412),Uncertain,Christian,114199,605
+ogc000729,catenae-novum-testamentum.catena-in-epistulam-ad-titum-e-cod-paris-coislin-204,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ad Titum (E Cod. Paris. Coislin. 204),Uncertain,Christian,4493,18
+ogc000730,catenae-novum-testamentum.catena-in-epistulam-i-ad-corinthios-typus-vaticanus-e-cod-paris,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam I Ad Corinthios (Typus Vaticanus) (E Cod. Paris. Gr. 227),Uncertain,Christian,104831,349
+ogc000732,catenae-novum-testamentum.catena-in-epistulam-i-ad-timotheum-e-cod-paris-coislin-204,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam I Ad Timotheum (E Cod. Paris. Coislin. 204),Uncertain,Christian,13849,55
+ogc000733,catenae-novum-testamentum.catena-in-epistulam-ii-ad-corinthios-catena-pseudooecumenii-e,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ii Ad Corinthios (Catena Pseudo-Oecumenii) (E Cod. Paris. Gr. 223),Uncertain,Christian,33299,137
+ogc000734,catenae-novum-testamentum.catena-in-epistulam-ii-ad-thessalonicenses-typus-parisinus-e-cod,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ii Ad Thessalonicenses (Typus Parisinus) (E Cod. Coislin. 204),Uncertain,Christian,8877,39
+ogc000735,catenae-novum-testamentum.catena-in-epistulam-ii-ad-timotheum-e-cod-paris-coislin-204,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Ii Ad Timotheum (E Cod. Paris. Coislin. 204),Uncertain,Christian,7841,33
+ogc000740,catenae-novum-testamentum.catena-in-epistulam-juda-catena-andreae-e-cod-oxon-coll-nov,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Epistulam Juda (Catena Andreae) (E Cod. Oxon. Coll. Nov. 58),Uncertain,Christian,4417,23
+ogc000743,catenae-novum-testamentum.catena-in-joannem-catena-integra-e-codd-paris-coislin-23,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Joannem (Catena Integra) (E Codd. Paris. Coislin. 23 + Oxon. Bodl. Auct. T.1.4),Uncertain,Christian,74097,249
+ogc000744,catenae-novum-testamentum.catena-in-lucam-typus-b-e-codd-paris-coislin-23-oxon-bodl,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Lucam (Typus B) (E Codd. Paris. Coislin. 23 + Oxon. Bodl. Misc. 182),Uncertain,Christian,50030,200
+ogc000746,catenae-novum-testamentum.catena-in-matthaeum-catena-integra-e-cod-paris-coislin-gr-23,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Catena In Matthaeum (Catena Integra) (E Cod. Paris. Coislin. Gr. 23),Uncertain,Christian,77032,295
+ogc000747,catenae-novum-testamentum.supplementum-et-varietas-lectionis-ad-catenam-in-evangelium-sancti,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Supplementum Et Varietas Lectionis Ad Catenam In Evangelium Sancti Lucae (E Cod. Oxon. Bodl. Laud. 33),Uncertain,Christian,3331,27
+ogc000748,catenae-novum-testamentum.supplementum-et-varietas-lectionis-ad-catenam-in-evangelium-sancti-2,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Supplementum Et Varietas Lectionis Ad Catenam In Evangelium Sancti Joannis (E Cod. Bodl. B.),Uncertain,Christian,3531,35
+ogc000749,catenae-novum-testamentum.supplementum-et-varietas-lectionis-ad-commentarium-chrysostomi-in,first1k,CC-BY-SA-4.0,1st1K-grc1,Catenae (Novum Testamentum),Supplementum Et Varietas Lectionis Ad Commentarium Chrysostomi In Evangelium Sancti Matthaei (E Cod. Oxon. Bodl. Auct. T.1.4),Uncertain,Christian,12717,90
+ogc001173,dokumente-zur-geschichte-des-arianischen-streites-athanasius-werke-iii.dok-1-theologische-erklarung-alexandrinischer-kleriker-an-alexander-von-alexandrien,pta,CC-BY-4.0,pta-grc1,dokumente-zur-geschichte-des-arianischen-streites-athanasius-werke-iii,Dok. 1: Theologische Erklärung alexandrinischer Kleriker an Alexander von Alexandrien,Uncertain,Christian,438,4
+ogc001179,dokumente-zur-geschichte-des-arianischen-streites-athanasius-werke-iii.dok-6-fragment-eines-briefes-des-presbyters-georgius-an-alexander-von-alexandrien,pta,CC-BY-4.0,pta-grc1,dokumente-zur-geschichte-des-arianischen-streites-athanasius-werke-iii,Dok. 6: Fragment eines Briefes des Presbyters Georgius an Alexander von Alexandrien,Uncertain,Christian,65,1
+ogc001300,eusebius-alexandrinus.de-die-dominica,pta,CC-BY-4.0,pta-grc5,eusebius-alexandrinus,De die dominica,Uncertain,Christian,1707,7
+ogc001741,hesychius-of-jerusalem.commentarius-magnus-in-psalmos,pta,CC-BY-SA-4.0,pta-grc1,hesychius-of-jerusalem,Commentarius magnus in Psalmos,Uncertain,Christian,61759,276
+ogc002619,origen.catholica-in-psalmos,pta,CC-BY-SA-4.0,pta-grcBibex,origen,Catholica in Psalmos,Uncertain,Christian,1351,8
+ogc003246,severian-of-gabala.contra-iudaeos-in-serpentem-aeneum,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Contra Iudaeos in serpentem aeneum,Uncertain,Christian,5395,22
+ogc003249,severian-of-gabala.de-cruce-et-latrone,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De cruce et latrone,Uncertain,Christian,1565,12
+ogc003252,severian-of-gabala.de-paenitentia-et-compunctione,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De paenitentia et compunctione,Uncertain,Christian,5856,25
+ogc003253,severian-of-gabala.de-sacrificiis-caini,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,De sacrificiis Caini,Uncertain,Christian,4377,15
+ogc003255,severian-of-gabala.de-sigillis-sermo,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,De sigillis sermo,Uncertain,Christian,5293,22
+ogc003257,severian-of-gabala.encomium-in-sanctos-martyres,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,Encomium in sanctos martyres,Uncertain,Christian,3363,23
+ogc003260,severian-of-gabala.homilia-de-lotione-pedum,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,Homilia de lotione pedum,Uncertain,Christian,1584,13
+ogc003261,severian-of-gabala.homilia-de-noe-et-de-arca,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,Homilia de Noe et de arca,Uncertain,Christian,2174,14
+ogc003263,severian-of-gabala.homilia-de-quinque-aetatibus-mundi,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Homilia de quinque aetatibus mundi,Uncertain,Christian,515,2
+ogc003264,severian-of-gabala.homilia-in-caecum-natum,pta,CC-BY-4.0,pta-grcBibex,severian-of-gabala,Homilia in caecum natum,Uncertain,Christian,1153,4
+ogc003265,severian-of-gabala.in-ascensionem-domini,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,In ascensionem domini,Uncertain,Christian,3242,12
+ogc003270,severian-of-gabala.in-cosmogoniam-homilia-3,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In cosmogoniam homilia 3,Uncertain,Christian,4449,19
+ogc003271,severian-of-gabala.in-cosmogoniam-homilia-4,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In cosmogoniam homilia 4,Uncertain,Christian,6281,28
+ogc003272,severian-of-gabala.in-cosmogoniam-homilia-5,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In cosmogoniam homilia 5,Uncertain,Christian,5754,24
+ogc003273,severian-of-gabala.in-cosmogoniam-homilia-6,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In cosmogoniam homilia 6,Uncertain,Christian,7246,33
+ogc003279,severian-of-gabala.in-illud-in-qua-potestate-haec-facis,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In illud: In qua potestate haec facis,Uncertain,Christian,6980,30
+ogc003280,severian-of-gabala.in-illud-pater-transeat-a-me-calix-iste,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,"In illud: Pater, transeat a me calix iste",Uncertain,Christian,6508,30
+ogc003281,severian-of-gabala.in-illud-pone-manum-tuam,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,In illud: Pone manum tuam,Uncertain,Christian,6135,25
+ogc003283,severian-of-gabala.in-illud-secundum-imaginem-et-similitudinem,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,In illud: Secundum imaginem et similitudinem,Uncertain,Christian,3643,31
+ogc003285,severian-of-gabala.in-iob-sermo-1,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Iob sermo 1,Uncertain,Christian,2258,10
+ogc003286,severian-of-gabala.in-iob-sermo-2,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Iob sermo 2,Uncertain,Christian,1790,8
+ogc003287,severian-of-gabala.in-iob-sermo-3,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Iob sermo 3,Uncertain,Christian,3668,16
+ogc003288,severian-of-gabala.in-iob-sermo-4,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In Iob sermo 4,Uncertain,Christian,3902,16
+ogc003289,severian-of-gabala.in-iudaeos-et-graecos,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,In Iudaeos et Graecos,Uncertain,Christian,5141,36
+ogc003290,severian-of-gabala.in-meretricem-et-pharisaeum,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In meretricem et pharisaeum,Uncertain,Christian,2012,8
+ogc003291,severian-of-gabala.in-noe-et-filios-eius-de-cherubim-et-in-propthetam-oseam,pta,CC-BY-4.0,pta-grc1,severian-of-gabala,"In Noe et filios eius, de cherubim et in propthetam Oseam",Uncertain,Christian,3730,25
+ogc003293,severian-of-gabala.in-pretiosam-et-vivificam-crucem,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,In pretiosam et vivificam crucem,Uncertain,Christian,4881,20
+ogc003300,severian-of-gabala.oratio-de-exaltatione-crucis,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Oratio de exaltatione Crucis,Uncertain,Christian,2606,10
+ogc003301,severian-of-gabala.oratio-in-dedicationem-pretiosae-et-uiuificae-crucis,pta,CC-BY-SA-4.0,pta-grc1,severian-of-gabala,Oratio in dedicationem pretiosae et uiuificae crucis,Uncertain,Christian,3041,17
+ogc003146,scholia-in-dionysium-periegetam.scholia-in-dionysii-periegetae-orbis-descriptionem-scholia-vetera,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Dionysium Periegetam,Scholia In Dionysii Periegetae Orbis Descriptionem (Scholia Vetera) (Olim Sub Auctore Demetrio Lampsaceno),Uncertain,Scholia,16554,126
+ogc003165,scholia-in-isocratem.scholia-in-isocratem-scholia-vetera,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Isocratem,Scholia In Isocratem (Scholia Vetera),Uncertain,Scholia,5228,24
+ogc003166,scholia-in-lucianum.scholia-in-lucianum-scholia-vetera-et-recentiora-arethae,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Lucianum,Scholia In Lucianum (Scholia Vetera Et Recentiora Arethae),Uncertain,Scholia,51741,408
+ogc003168,scholia-in-nicandrum.scholia-et-glossae-in-nicandri-alexipharmaca-scholia-vetera-et,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Nicandrum,Scholia Et Glossae In Nicandri Alexipharmaca (Scholia Vetera Et Recentiora),Uncertain,Scholia,12975,116
+ogc003169,scholia-in-nicandrum.scholia-et-glossae-in-nicandri-theriaca-scholia-vetera-et,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Nicandrum,Scholia Et Glossae In Nicandri Theriaca (Scholia Vetera Et Recentiora),Uncertain,Scholia,20834,192
+ogc003172,scholia-in-sophoclem.scholia-in-sophoclem-scholia-vetera,first1k,CC-BY-SA-4.0,1st1K-grc1,Scholia In Sophoclem,Scholia In Sophoclem (Scholia Vetera),Uncertain,Scholia,70582,707
+ogc000001,abas.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,abas,Fragmenta,Uncertain,,83,1
+ogc000008,acta-barnabae.acta-barnabae,first1k,CC-BY-SA-4.0,1st1K-grc1,Acta Barnabae,Acta Barnabae,Uncertain,,2152,18
+ogc000009,acta-joannis.acta-joannis,first1k,CC-BY-SA-4.0,1st1K-grc1,Acta Joannis,Acta Joannis,Uncertain,,12390,87
+ogc000010,acta-joannis.acta-joannis-recensio,first1k,CC-BY-SA-4.0,1st1K-grc1,Acta Joannis,Acta Joannis (Recensio),Uncertain,,2483,20
+ogc000011,acta-philippi.acta-philippi,first1k,CC-BY-SA-4.0,1st1K-grc1,Acta Philippi,Acta Philippi,Uncertain,,16061,110
+ogc000229,anonymi-exegesis-in-hesiodi-theogoniam.exegesis-in-hesiodi-theogoniam,first1k,CC-BY-SA-4.0,1st1K-grc1,Anonymi Exegesis In Hesiodi Theogoniam,Exegesis In Hesiodi Theogoniam,Uncertain,,10999,71
+ogc000230,anonymi-geographia-in-sphaera-intelligenda.anonymi-summaria-ratio-geographiae-in-sphaera-intelligendae,first1k,CC-BY-SA-4.0,1st1K-grc1,Anonymi Geographia In Sphaera Intelligenda,Anonymi Summaria Ratio Geographiae In Sphaera Intelligendae,Uncertain,,1909,11
+ogc000232,anonymi-in-aristotelis-artem-rhetoricam.fragmentum-commentarii-in-aristotelis-rhetorica,first1k,CC-BY-SA-4.0,1st1K-grc1,Anonymi In Aristotelis Artem Rhetoricam,Fragmentum Commentarii In Aristotelis Rhetorica,Uncertain,,2056,9
+ogc000233,anonymi-in-aristotelis-artem-rhetoricam.fragmentum-paraphrasis-in-aristotelis-rhetorica,first1k,CC-BY-SA-4.0,1st1K-grc1,Anonymi In Aristotelis Artem Rhetoricam,Fragmentum Paraphrasis In Aristotelis Rhetorica,Uncertain,,933,3
+ogc000234,anonymi-in-aristotelis-artem-rhetoricam.in-aristotelis-artem-rhetoricam-commentarium,first1k,CC-BY-SA-4.0,1st1K-grc1,Anonymi In Aristotelis Artem Rhetoricam,In Aristotelis Artem Rhetoricam Commentarium,Uncertain,,95709,385
+ogc000583,athenodorus-eretriensis.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,athenodorus-eretriensis,Fragmenta,Uncertain,,61,1
+ogc000595,bacchius-geron.isagoge,first1k,CC-BY-SA-4.0,1st1K-grc1,Bacchius Geron,Isagoge artis musicae,Uncertain,,2947,27
+ogc000675,botryas-myndius.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,botryas-myndius,Fragmenta,Uncertain,,11,1
+ogc000706,candidus-isaurus.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,candidus-isaurus,Fragmenta,Uncertain,,997,5
+ogc000712,carmina-delphis-inventa.carmina-delphis-inventa,first1k,CC-BY-SA-4.0,1st1K-grc1,carmina-delphis-inventa,Carmina Delphis Inventa,Uncertain,,837,4
+ogc000819,cleophorus.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,cleophorus,Fragmenta,Uncertain,,15,1
+ogc000917,critobulus.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,critobulus,Fragmenta,Uncertain,,55030,226
+ogc000976,damigeron-magus.de-lapidibus-e-codd-vat-gr-578-ambros-95-sup,first1k,CC-BY-SA-4.0,1st1K-grc1,Damigeron Magus,De Lapidibus (E Codd. Vat. Gr. 578 + Ambros. 95 Sup.),Uncertain,,2292,23
+ogc001010,demognetus.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,demognetus,Fragmenta,Uncertain,,27,1
+ogc001158,diophantus-lacedaemonius.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,diophantus-lacedaemonius,Fragmenta,Uncertain,,1,1
+ogc001230,epitaphium-sicili.sicili-epitaphium,first1k,CC-BY-SA-4.0,1st1K-grc1,epitaphium-sicili,Sicili Epitaphium,Uncertain,,66,1
+ogc001328,eusebius.fragmenta-fhg5,dfhg,CC-BY-SA-4.0,dfhg,eusebius,Fragmenta,Uncertain,,541,3
+ogc001547,gnomologium-vaticanum.gnomologium-vaticanum,saws,CC-BY-4.0,saws-vatgr743,Gnomologium Vaticanum,Gnomologium Vaticanum,Uncertain,,12254,134
+ogc001672,hegesander-salaminius.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,hegesander-salaminius,Fragmenta,Uncertain,,11,1
+ogc001836,hymni-homerici.in-cererem-2,perseus,CC-BY-SA-4.0,perseus-grc2,Hymni Homerici,In Cererem,Uncertain,,20,1
+ogc001943,joannes-antiochenus.fragmenta-fhg5,dfhg,CC-BY-SA-4.0,dfhg,Joannes Antiochenus,Fragmenta,Uncertain,,3875,17
+ogc002118,joannes-malala.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,joannes-malala,Fragmenta,Uncertain,,309,2
+ogc002151,leonides.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,leonides,Fragmenta,Uncertain,,27,1
+ogc002409,marmor-parium.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,marmor-parium,Fragmenta,Uncertain,,1673,19
+ogc002410,marmor-rosettanum.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,marmor-rosettanum,Fragmenta,Uncertain,,1509,17
+ogc002483,moschion-gnomologus.hypothecae,first1k,CC-BY-SA-4.0,1st1K-grc1,moschion-gnomologus,Hypothecae,Uncertain,,280,3
+ogc002484,moschion-gnomologus.sententiae,first1k,CC-BY-SA-4.0,1st1K-grc1,moschion-gnomologus,Sententiae,Uncertain,,178,2
+ogc002605,olympiodorus-thebaeus.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,olympiodorus-thebaeus,Fragmenta,Uncertain,,4440,18
+ogc002614,oracula-sibyllina.oracula,first1k,CC-BY-SA-4.0,1st1K-grc1,Oracula Sibyllina,Oracula,Uncertain,,28077,191
+ogc002678,paraphrases-in-dionysium-periegetam.in-dionysii-periegetae-orbis-descriptionem,first1k,CC-BY-SA-4.0,1st1K-grc1,Paraphrases In Dionysium Periegetam,In Dionysii Periegetae Orbis Descriptionem,Uncertain,,13138,94
+ogc002778,philonides-philogenes.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,philonides-philogenes,Fragmenta,Uncertain,,7,1
+ogc002811,photius.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,Photius,Fragmenta,Uncertain,,6838,27
+ogc003425,themistoclis-epistulae.epistulae,first1k,CC-BY-SA-4.0,1st1K-grc1,Themistoclis Epistulae,Epistulae,Uncertain,,8530,36
+ogc003454,theodorus-samothrax.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,theodorus-samothrax,Fragmenta,Uncertain,,20,1
+ogc003467,theophanes-byzantius.fragmenta,dfhg,CC-BY-SA-4.0,dfhg,theophanes-byzantius,Fragmenta,Uncertain,,631,3
+ogc003673,vitae-pindari-et-varia-de-pindaro.pentathlon-et-de-novem-lyricis,first1k,CC-BY-SA-4.0,1st1K-grc1,Vitae Pindari Et Varia De Pindaro,Pentathlon et de novem lyricis,Uncertain,,183,1
+ogc003674,vitae-pindari-et-varia-de-pindaro.vita-ambrosiana,first1k,CC-BY-SA-4.0,1st1K-grc1,Vitae Pindari Et Varia De Pindaro,Vita Ambrosiana,Uncertain,,526,2
+ogc003675,vitae-pindari-et-varia-de-pindaro.vita-metrica,first1k,CC-BY-SA-4.0,1st1K-grc1,Vitae Pindari Et Varia De Pindaro,Vita metrica,Uncertain,,201,1
+ogc003676,vitae-pindari-et-varia-de-pindaro.vita-thomana-et-hypothesis-olympiorum,first1k,CC-BY-SA-4.0,1st1K-grc1,Vitae Pindari Et Varia De Pindaro,Vita Thomana et hypothesis Olympiorum,Uncertain,,535,3
+ogc000374,aristarchus.fragmenta,ocr,PD,qwen36-nauck_tgf_1889-ocr,aristarchus,Fragmenta,Archaic,,246,3
+ogc001121,diogenes.fragmentum,ocr,PD,qwen36-nauck_tgf_1889-ocr,diogenes,Fragmentum,Archaic,,243,3
+ogc000114,aeschines-socraticus.fragmenta,ocr,PD,qwen36-aeschines_socr_dialogi_clericus,Aeschines Socraticus,Fragmenta,Classical,,14056,133
+ogc000772,choerilus.fragmenta-epica,ocr,PD,qwen36-panyassis_kinkel_egf-ocr,choerilus,Fragmenta epica,Classical,,826,10
+ogc001704,hermesianax.fragmenta,ocr,PD,qwen36-philetas_bach_1829-ocr,hermesianax,Fragmenta,Classical,,6528,78
+ogc003517,timotheus-lyric.fragmenta,ocr,PD,qwen36-timotheus_perser_wilamowitz,Timotheus,Fragmenta,Classical,,5054,51
+ogc000373,aristarchus-ludwich,ocr,PD,qwen36-aristarchus_ludwich,aristarchus-ludwich,aristarchus_ludwich,Hellenistic,,52281,457
+ogc001185,dosiadas.fragmenta,ocr,PD,qwen36-socrates_hist_fhg4-ocr,dosiadas,Fragmenta,Hellenistic,,1,1
+ogc001938,isyllus.fragmenta-ig-4-950,ocr,PD,ig-iv-950-fraenkel-1902-diplomatic,Isyllus,Fragmenta (Ig 4.950),Hellenistic,,72,1
+ogc002424,melanthius.fragmentum,ocr,PD,qwen36-nauck_tgf_1889-ocr,melanthius,Fragmentum,Hellenistic,,277,4
+ogc002714,phanocles.fragmenta,ocr,PD,qwen36-philetas_bach_1829-ocr,Phanocles,Fragmenta,Hellenistic,,2447,30
+ogc003646,philodemus.tlg1595-tlg241,ocr,PD,qwen36-philodemiperioik00phil,Philodemus,De oeconomia,Hellenistic,,15369,162
+ogc003647,philodemus.tlg1595-tlg267,ocr,PD,qwen36-philodemiepicur00philgoog,Philodemus,De ira,Hellenistic,,7657,94
+ogc003648,philodemus.tlg1595-tlg271,ocr,PD,qwen36-philodemiperipar00philuoft,Philodemus,De libertate dicendi (Peri parrhesias),Hellenistic,,7169,85
+ogc003649,philodemus.tlg1595-tlg289,ocr,PD,qwen36-philodemiperipoi00haus,Philodemus,De poematis (Peri poiematon),Hellenistic,,1661,18
+ogc003650,philodemus.tlg1595-tlg472,ocr,PD,qwen36-philodemberindu00gompgoog,Philodemus,De signis (Peri semeion kai semeioseon),Hellenistic,,3349,31
+ogc003651,philodemus.tlg1595-tlg492,ocr,PD,qwen36-philodemiperitou00philuoft,Philodemus,De bono rege secundum Homerum,Hellenistic,,6931,80
+ogc002774,philodemus.volumina-rhetorica,ocr,PD,sudhaus-volrhet1-1892,Philodemus,Volumina Rhetorica,Hellenistic,,72950,793
+ogc003126,rhianus.fragmenta,ocr,PD,qwen36-alexander_aetolus_meineke-ocr,Rhianus,Fragmenta,Hellenistic,,2073,23
+ogc003357,sosiphanes.fragmenta,ocr,PD,qwen36-nauck_tgf_1889-ocr,Sosiphanes,Fragmenta,Hellenistic,,366,5
+ogc000307,apollonius-soph.lexicon-homericum,ocr,PD,qwen36-apollonius_sophista_bekker-masked,Apollonius,Lexicon Homericum,Roman,Lexicography,47144,528
+ogc000577,athenaeus-mechanics.de-machinis,ocr,PD,qwen36-athenaeus_mech_wescher,Athenaeus,De Machinis,Roman,,46412,382
+ogc003019,pompeius-macer.fragmentum,ocr,PD,qwen36-nauck_tgf_1889-ocr,Pompeius Macer,Fragmentum,Roman,,213,3
+ogc000507,athanasius-theology.de-incarnatione-contra-apollinarium-libri-ii-sp,ocr,PD,migne-ocr-qwen36,Athanasius,De Incarnatione Contra Apollinarium Libri Ii [Sp.],Late Antique,Christian,14331,86
+ogc000510,athanasius-theology.de-sancta-trinitate-dialogi-1-3-5-sp,ocr,PD,migne-ocr-qwen36,Athanasius,"De Sancta Trinitate (Dialogi 1, 3, 5) [Sp.]",Late Antique,Christian,23989,142
+ogc000511,athanasius-theology.de-sancta-trinitate-dialogi-2-and-4-sp,ocr,PD,migne-ocr-qwen36,Athanasius,De Sancta Trinitate (Dialogi 2 And 4) [Sp.],Late Antique,Christian,7549,41
+ogc000514,athanasius-theology.de-virginitate-sp,ocr,PD,migne-ocr-qwen36,Athanasius,De Virginitate [Sp.],Late Antique,Christian,6077,38
+ogc000515,athanasius-theology.dialogi-duo-contra-macedonianos-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Dialogi Duo Contra Macedonianos [Sp.],Late Antique,Christian,19792,114
+ogc000516,athanasius-theology.disputatio-contra-arium-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Disputatio Contra Arium [Sp.],Late Antique,Christian,12630,71
+ogc000519,athanasius-theology.epistula-ad-adelphium,ocr,PD,migne-ocr-qwen36,Athanasius,Epistula Ad Adelphium,Late Antique,Christian,2100,13
+ogc000523,athanasius-theology.epistula-ad-marcellinum-de-interpretatione-psalmorum,ocr,PD,migne-ocr-qwen36,Athanasius,Epistula Ad Marcellinum De Interpretatione Psalmorum,Late Antique,Christian,7779,45
+ogc000526,athanasius-theology.epistula-ad-rufinianum,ocr,PD,migne-ocr-qwen36,Athanasius,Epistula Ad Rufinianum,Late Antique,Christian,316,2
+ogc000527,athanasius-theology.epistula-catholica-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Epistula Catholica [Sp.],Late Antique,Christian,438,4
+ogc000529,athanasius-theology.epistulae-ad-castorem-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Epistulae Ad Castorem [Sp.],Late Antique,Christian,9831,59
+ogc000536,athanasius-theology.homilia-de-semente-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia De Semente [Sp.],Late Antique,Christian,5034,27
+ogc000537,athanasius-theology.homilia-in-occursum-domini-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia In Occursum Domini [Sp.],Late Antique,Christian,4941,31
+ogc000538,athanasius-theology.homilia-in-passionem-domini-et-in-parasceve-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia In Passionem Domini Et In Parasceve [Sp.],Late Antique,Christian,1365,7
+ogc000539,athanasius-theology.homilia-in-sanctum-andream-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia In Sanctum Andream [Sp.],Late Antique,Christian,1038,8
+ogc000540,athanasius-theology.homilia-in-sanctum-pascha-et-in-recens-illuminatos-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia In Sanctum Pascha Et In Recens Illuminatos [Sp.],Late Antique,Christian,2959,21
+ogc000541,athanasius-theology.homilia-in-sanctum-pascha-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Homilia In Sanctum Pascha [Sp.],Late Antique,Christian,945,6
+ogc000542,athanasius-theology.in-caecum-nativitate-sp,ocr,PD,migne-ocr-qwen36,Athanasius,In Caecum A Nativitate [Sp.],Late Antique,Christian,9496,53
+ogc000543,athanasius-theology.in-illud-profecti-in-pagum-invenietis-pullum-alligatum-sp,ocr,PD,migne-ocr-qwen36,Athanasius,In Illud: Profecti In Pagum Invenietis Pullum Alligatum [Sp.],Late Antique,Christian,2692,14
+ogc000544,athanasius-theology.in-nativitatem-praecursoris-sp,ocr,PD,migne-ocr-qwen36,Athanasius,In Nativitatem Praecursoris [Sp.],Late Antique,Christian,1459,7
+ogc000551,athanasius-theology.oratio-in-resurrectionem-et-in-recens-baptizatos-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Oratio In Resurrectionem Et In Recens Baptizatos [Sp.],Late Antique,Christian,1879,12
+ogc000554,athanasius-theology.quaestiones-ad-antiochum-ducem-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Quaestiones Ad Antiochum Ducem [Sp.],Late Antique,Christian,20394,157
+ogc000555,athanasius-theology.quaestiones-aliae-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Quaestiones Aliae [Sp.],Late Antique,Christian,4322,28
+ogc000556,athanasius-theology.quaestiones-in-evangelia-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Quaestiones In Evangelia [Sp.],Late Antique,Christian,3491,35
+ogc000558,athanasius-theology.refutatio-hypocriseos-meletii-et-eusebii-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Refutatio Hypocriseos Meletii Et Eusebii [Sp.],Late Antique,Christian,604,2
+ogc000560,athanasius-theology.sermo-ad-antiochum-ducem-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo Ad Antiochum Ducem [Sp.],Late Antique,Christian,1662,9
+ogc000561,athanasius-theology.sermo-contra-latinos-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo Contra Latinos [Sp.],Late Antique,Christian,2851,18
+ogc000563,athanasius-theology.sermo-de-descriptione-deiparae-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo De Descriptione Deiparae [Sp.],Late Antique,Christian,2640,16
+ogc000564,athanasius-theology.sermo-de-patientia-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo De Patientia [Sp.],Late Antique,Christian,3076,14
+ogc000565,athanasius-theology.sermo-exhortatorius-sp-e-cod-paris-gr-769,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo Exhortatorius [Sp.] (E Cod. Paris. Gr. 769),Late Antique,Christian,1289,7
+ogc000568,athanasius-theology.sermo-pro-iis-qui-saeculo-renuntiarunt-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Sermo Pro Iis Qui Saeculo Renuntiarunt [Sp.],Late Antique,Christian,1820,12
+ogc000571,athanasius-theology.syntagma-ad-monachos-e-cod-vossiano-gr-fol-46-sp,ocr,PD,migne-ocr-qwen36,Athanasius,"Syntagma Ad Monachos (E Cod. Vossiano Gr., Fol. 46) [Sp.]",Late Antique,Christian,1603,11
+ogc000572,athanasius-theology.syntagma-ad-quendam-politicum-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Syntagma Ad Quendam Politicum [Sp.],Late Antique,Christian,2901,15
+ogc000574,athanasius-theology.vita-antonii,ocr,PD,migne-ocr-qwen36,Athanasius,Vita Antonii,Late Antique,Christian,17326,117
+ogc000575,athanasius-theology.vita-sanctae-syncleticae-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Vita Sanctae Syncleticae [Sp.],Late Antique,Christian,12685,97
+ogc000576,athanasius-theology.vitae-monasticae-institutio-sp,ocr,PD,migne-ocr-qwen36,Athanasius,Vitae Monasticae Institutio [Sp.],Late Antique,Christian,726,5
+ogc000603,basilius-scr-eccl.de-vita-et-miraculis-sanctae-theclae-libri-ii-sp,ocr,PD,migne-ocr-qwen36,Basilius,De Vita Et Miraculis Sanctae Theclae Libri Ii [Sp.],Late Antique,Christian,28355,149
+ogc000604,basilius-scr-eccl.sermones-xli,ocr,PD,migne-ocr-qwen36,Basilius,Sermones Xli,Late Antique,Christian,67284,409
+ogc000607,basilius-theology.asceticon-magnum-sive-quaestiones-regulae-fusius,ocr,PD,migne-ocr-qwen36,Basilius,Asceticon Magnum Sive Quaestiones (Regulae Fusius Tractatae),Late Antique,Christian,27063,194
+ogc000608,basilius-theology.consolatoria-ad-aegrotum-sp-sub-auctore-proclo,ocr,PD,migne-ocr-qwen36,Basilius,Consolatoria Ad Aegrotum [Sp.] (Sub Auctore Proclo),Late Antique,Christian,4791,44
+ogc000609,basilius-theology.constitutiones-asceticae-sp,ocr,PD,migne-ocr-qwen36,Basilius,Constitutiones Asceticae [Sp.],Late Antique,Christian,17756,119
+ogc000610,basilius-theology.contra-sabellianos-et-arium-et-anomoeos,ocr,PD,migne-ocr-qwen36,Basilius,Contra Sabellianos Et Arium Et Anomoeos,Late Antique,Christian,2681,13
+ogc000612,basilius-theology.de-fide,ocr,PD,migne-ocr-qwen36,Basilius,De Fide,Late Antique,Christian,1017,5
+ogc000613,basilius-theology.de-humilitate,ocr,PD,migne-ocr-qwen36,Basilius,De Humilitate,Late Antique,Christian,2097,12
+ogc000614,basilius-theology.de-jejunio-homilia-1,ocr,PD,migne-ocr-qwen36,Basilius,De Jejunio (Homilia 1),Late Antique,Christian,2865,20
+ogc000615,basilius-theology.de-jejunio-homilia-2,ocr,PD,migne-ocr-qwen36,Basilius,De Jejunio (Homilia 2),Late Antique,Christian,12455,72
+ogc000616,basilius-theology.de-jejunio-homilia-3-sp,ocr,PD,migne-ocr-qwen36,Basilius,De Jejunio (Homilia 3) [Sp.],Late Antique,Christian,1047,8
+ogc000619,basilius-theology.enarratio-in-prophetam-isaiam-dub,ocr,PD,migne-ocr-qwen36,Basilius,Enarratio In Prophetam Isaiam [Dub.],Late Antique,Christian,91253,541
+ogc000621,basilius-theology.epitimia-in-canonicas-epitimia-25-dub,ocr,PD,migne-ocr-qwen36,Basilius,Epitimia In Canonicas (Epitimia 25) [Dub.],Late Antique,Christian,814,7
+ogc000622,basilius-theology.homilia-adversus-eos-qui-irascuntur,ocr,PD,migne-ocr-qwen36,Basilius,Homilia Adversus Eos Qui Irascuntur,Late Antique,Christian,3221,28
+ogc000623,basilius-theology.homilia-de-invidia,ocr,PD,migne-ocr-qwen36,Basilius,Homilia De Invidia,Late Antique,Christian,2580,19
+ogc000624,basilius-theology.homilia-de-misericordia-et-judicio-sp,ocr,PD,migne-ocr-qwen36,Basilius,Homilia De Misericordia Et Judicio [Sp.],Late Antique,Christian,1041,4
+ogc000626,basilius-theology.homilia-dicta-in-lacisis,ocr,PD,migne-ocr-qwen36,Basilius,Homilia Dicta In Lacisis,Late Antique,Christian,3184,17
+ogc000627,basilius-theology.homilia-dicta-tempore-famis-et-siccitatis,ocr,PD,migne-ocr-qwen36,Basilius,Homilia Dicta Tempore Famis Et Siccitatis,Late Antique,Christian,4148,26
+ogc000628,basilius-theology.homilia-exhortatoria-ad-sanctum-baptisma,ocr,PD,migne-ocr-qwen36,Basilius,Homilia Exhortatoria Ad Sanctum Baptisma,Late Antique,Christian,2399,14
+ogc000629,basilius-theology.homilia-in-divites,ocr,PD,migne-ocr-qwen36,Basilius,Homilia In Divites,Late Antique,Christian,4377,25
+ogc000630,basilius-theology.homilia-in-illud-destruam-horrea-mea,ocr,PD,migne-ocr-qwen36,Basilius,Homilia In Illud: Destruam Horrea Mea,Late Antique,Christian,2594,17
+ogc000631,basilius-theology.homilia-in-illud-ne-dederis-somnum-oculis-tuis-sp,ocr,PD,migne-ocr-qwen36,Basilius,Homilia In Illud: Ne Dederis Somnum Oculis Tuis [Sp.],Late Antique,Christian,1560,8
+ogc000632,basilius-theology.homilia-in-principium-proverbiorum,ocr,PD,migne-ocr-qwen36,Basilius,Homilia In Principium Proverbiorum,Late Antique,Christian,6969,38
+ogc000634,basilius-theology.homiliae-in-hexaemeron,ocr,PD,migne-ocr-qwen36,Basilius,Homiliae In Hexaemeron,Late Antique,Christian,33587,195
+ogc000635,basilius-theology.homiliae-super-psalmos,ocr,PD,migne-ocr-qwen36,Basilius,Homiliae Super Psalmos,Late Antique,Christian,49735,290
+ogc000636,basilius-theology.in-barlaam-martyrem-sp,ocr,PD,migne-ocr-qwen36,Basilius,In Barlaam Martyrem [Sp.],Late Antique,Christian,663,5
+ogc000638,basilius-theology.in-gordium-martyrem,ocr,PD,migne-ocr-qwen36,Basilius,In Gordium Martyrem,Late Antique,Christian,3480,24
+ogc000639,basilius-theology.in-illud-in-principio-erat-verbum,ocr,PD,migne-ocr-qwen36,Basilius,In Illud: In Principio Erat Verbum,Late Antique,Christian,2277,14
+ogc000640,basilius-theology.in-mamantem-martyrem,ocr,PD,migne-ocr-qwen36,Basilius,In Mamantem Martyrem,Late Antique,Christian,1697,10
+ogc000641,basilius-theology.in-quadraginta-martyres-sebastenses,ocr,PD,migne-ocr-qwen36,Basilius,In Quadraginta Martyres Sebastenses,Late Antique,Christian,2137,14
+ogc000642,basilius-theology.in-sanctam-christi-generationem,ocr,PD,migne-ocr-qwen36,Basilius,In Sanctam Christi Generationem,Late Antique,Christian,5803,33
+ogc000644,basilius-theology.orationes-sive-exorcismi-sp,ocr,PD,migne-ocr-qwen36,Basilius,Orationes Sive Exorcismi [Sp.],Late Antique,Christian,1317,9
+ogc000645,basilius-theology.poenae-in-monachos-delinquentes-epitimia-24-dub,ocr,PD,migne-ocr-qwen36,Basilius,Poenae In Monachos Delinquentes (Epitimia 24) [Dub.],Late Antique,Christian,268,3
+ogc000648,basilius-theology.prologus-5-sermo-asceticus-dub,ocr,PD,migne-ocr-qwen36,Basilius,Prologus 5 (Sermo Asceticus) [Dub.],Late Antique,Christian,2259,10
+ogc000651,basilius-theology.quod-deus-non-est-auctor-malorum,ocr,PD,migne-ocr-qwen36,Basilius,Quod Deus Non Est Auctor Malorum,Late Antique,Christian,3800,20
+ogc000652,basilius-theology.quod-rebus-mundanis-adhaerendum-non-sit,ocr,PD,migne-ocr-qwen36,Basilius,Quod Rebus Mundanis Adhaerendum Non Sit,Late Antique,Christian,3945,24
+ogc000654,basilius-theology.sermo-10-praevia-institutio-ascetica-dub,ocr,PD,migne-ocr-qwen36,Basilius,Sermo 10 (Praevia Institutio Ascetica) [Dub.],Late Antique,Christian,847,7
+ogc000655,basilius-theology.sermo-11-sermo-asceticus-et-exhortatio-de-renuntiatione-mundi,ocr,PD,migne-ocr-qwen36,Basilius,Sermo 11 (Sermo Asceticus Et Exhortatio De Renuntiatione Mundi) [Dub.],Late Antique,Christian,9675,61
+ogc000656,basilius-theology.sermo-ob-sacerdotum-instructionem-recensio-brevior-sp,ocr,PD,migne-ocr-qwen36,Basilius,Sermo Ob Sacerdotum Instructionem (Recensio Brevior) [Sp.],Late Antique,Christian,598,6
+ogc000929,cyrillus-scr-eccl.catecheses-ad-illuminandos-1-18,ocr,PD,migne-ocr-qwen36,Cyrillus,Catecheses Ad Illuminandos 1-18,Late Antique,Christian,72119,521
+ogc000930,cyrillus-scr-eccl.epistula-ad-constantium-imperatorem,ocr,PD,migne-ocr-qwen36,Cyrillus,Epistula Ad Constantium Imperatorem,Late Antique,Christian,1737,15
+ogc000932,cyrillus-scr-eccl.mystagogiae-1-5-sp,ocr,PD,migne-ocr-qwen36,Cyrillus,Mystagogiae 1-5 [Sp.],Late Antique,Christian,7705,66
+ogc000933,cyrillus-scr-eccl.procatechesis,ocr,PD,migne-ocr-qwen36,Cyrillus,Procatechesis,Late Antique,Christian,2570,21
+ogc000934,cyrillus-theology.ad-calosyrium-epist-83,ocr,PD,migne-ocr-qwen36,Cyrillus,Ad Calosyrium (Epist. 83),Late Antique,Christian,70,1
+ogc000935,cyrillus-theology.ad-euoptium-episcopum-ptolemaidis-epist-84,ocr,PD,migne-ocr-qwen36,Cyrillus,Ad Euoptium Episcopum Ptolemaidis (Epist. 84),Late Antique,Christian,822,6
+ogc000936,cyrillus-theology.apologeticus-ad-theodosium-imperatorem,ocr,PD,migne-ocr-qwen36,Cyrillus,Apologeticus Ad Theodosium Imperatorem,Late Antique,Christian,4301,23
+ogc000939,cyrillus-theology.collectio-dictorum-veteris-testamenti-sp,ocr,PD,migne-ocr-qwen36,Cyrillus,Collectio Dictorum Veteris Testamenti [Sp.],Late Antique,Christian,2503,16
+ogc000942,cyrillus-theology.commentarius-in-isaiam-prophetam,ocr,PD,migne-ocr-qwen36,Cyrillus,Commentarius In Isaiam Prophetam,Late Antique,Christian,293175,1554
+ogc000946,cyrillus-theology.de-incarnatione-dei-verbi-homilia-diversa-15,ocr,PD,migne-ocr-qwen36,Cyrillus,De Incarnatione Dei Verbi (Homilia Diversa 15),Late Antique,Christian,1121,6
+ogc000949,cyrillus-theology.de-sancta-trinitate-sp,ocr,PD,migne-ocr-qwen36,Cyrillus,De Sancta Trinitate [Sp.],Late Antique,Christian,16935,116
+ogc000951,cyrillus-theology.epistulae-paschales-sive-homiliae-paschales-epist-1-30,ocr,PD,migne-ocr-qwen36,Cyrillus,Epistulae Paschales Sive Homiliae Paschales (Epist. 1-30),Late Antique,Christian,117882,561
+ogc000953,cyrillus-theology.expositio-in-psalmos,ocr,PD,migne-ocr-qwen36,Cyrillus,Expositio In Psalmos,Late Antique,Christian,95055,792
+ogc000954,cyrillus-theology.expositio-in-psalmos-prooemium,ocr,PD,migne-ocr-qwen36,Cyrillus,Expositio In Psalmos (Prooemium),Late Antique,Christian,367,3
+ogc000955,cyrillus-theology.fragmenta-in-canticum-canticorum,ocr,PD,migne-ocr-qwen36,Cyrillus,Fragmenta In Canticum Canticorum,Late Antique,Christian,5266,51
+ogc000957,cyrillus-theology.fragmenta-in-sancti-pauli-epistulam-ad-hebraeos,ocr,PD,migne-ocr-qwen36,Cyrillus,Fragmenta In Sancti Pauli Epistulam Ad Hebraeos,Late Antique,Christian,1244,14
+ogc000968,cyrillus-theology.sermo-de-obitu-sanctorum-trium-puerorum-fragmenta-sp,ocr,PD,migne-ocr-qwen36,Cyrillus,Sermo De Obitu Sanctorum Trium Puerorum (Fragmenta) [Sp.],Late Antique,Christian,1178,10
+ogc001312,eusebius-scr-eccl.de-solemnitate-paschali,ocr,PD,migne-ocr-qwen36,Eusebius,De Solemnitate Paschali,Late Antique,Christian,1628,9
+ogc001314,eusebius-scr-eccl.de-vitis-prophetarum-fragmenta,ocr,PD,migne-ocr-qwen36,Eusebius,De Vitis Prophetarum (Fragmenta),Late Antique,Christian,1495,13
+ogc001316,eusebius-scr-eccl.epistula-ad-carpianum-ad-canones-evangeliorum-praemissa,ocr,PD,migne-ocr-qwen36,Eusebius,Epistula Ad Carpianum Ad Canones Evangeliorum Praemissa,Late Antique,Christian,1083,13
+ogc001318,eusebius-scr-eccl.fragmenta-in-lucam,ocr,PD,migne-ocr-qwen36,Eusebius,Fragmenta In Lucam,Late Antique,Christian,15427,90
+ogc001552,gregorius-nazianzenus.ad-eos-qui-ipsum-acciverant-nec-occurrerant-orat-3,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Ad Eos Qui Ipsum Acciverant Nec Occurrerant (Orat. 3),Late Antique,Christian,784,6
+ogc001553,gregorius-nazianzenus.ad-gregorium-nyssenum-orat-11,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Ad Gregorium Nyssenum (Orat. 11),Late Antique,Christian,1530,9
+ogc001554,gregorius-nazianzenus.ad-julianum-tributorum-exaequatorem-orat-19,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Ad Julianum Tributorum Exaequatorem (Orat. 19),Late Antique,Christian,2982,18
+ogc001555,gregorius-nazianzenus.ad-patrem-orat-12,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Ad Patrem (Orat. 12),Late Antique,Christian,1198,9
+ogc001557,gregorius-nazianzenus.apologetica-orat-2,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Apologetica (Orat. 2),Late Antique,Christian,13618,109
+ogc001558,gregorius-nazianzenus.apologeticus-ad-patrem-orat-9,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Apologeticus Ad Patrem (Orat. 9),Late Antique,Christian,1204,11
+ogc001564,gregorius-nazianzenus.contra-arianos-et-de-seipso-orat-33,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Contra Arianos Et De Seipso (Orat. 33),Late Antique,Christian,3172,24
+ogc001565,gregorius-nazianzenus.contra-julianum-imperatorem-1-orat-4,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Contra Julianum Imperatorem 1 (Orat. 4),Late Antique,Christian,25352,185
+ogc001569,gregorius-nazianzenus.de-martyribus-et-adversus-arianos-orat-35-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,De Martyribus Et Adversus Arianos (Orat. 35) [Sp.],Late Antique,Christian,1042,6
+ogc001570,gregorius-nazianzenus.de-moderatione-in-disputando-orat-32,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,De Moderatione In Disputando (Orat. 32),Late Antique,Christian,5869,37
+ogc001571,gregorius-nazianzenus.de-pace-1-orat-6,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,De Pace 1 (Orat. 6),Late Antique,Christian,4460,25
+ogc001572,gregorius-nazianzenus.de-pauperum-amore-orat-14,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,De Pauperum Amore (Orat. 14),Late Antique,Christian,8158,50
+ogc001573,gregorius-nazianzenus.de-seipso-et-ad-eos-qui-ipsum-cathedram-constantinopolitanam-affectare,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,De Seipso Et Ad Eos Qui Ipsum Cathedram Constantinopolitanam Affectare Dicebant (Orat. 36),Late Antique,Christian,2401,16
+ogc001578,gregorius-nazianzenus.fragmentum-ex-oratione-contra-astronomos-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Fragmentum Ex Oratione Contra Astronomos [Sp.],Late Antique,Christian,883,4
+ogc001579,gregorius-nazianzenus.funebris-in-laudem-caesarii-fratris-oratio-orat-7,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Funebris In Laudem Caesarii Fratris Oratio (Orat. 7),Late Antique,Christian,4585,33
+ogc001580,gregorius-nazianzenus.funebris-oratio-in-laudem-basilii-magni-caesareae-in-cappadocia,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Funebris Oratio In Laudem Basilii Magni Caesareae In Cappadocia Episcopi (Orat. 43),Late Antique,Christian,17152,116
+ogc001581,gregorius-nazianzenus.funebris-oratio-in-patrem-orat-18,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Funebris Oratio In Patrem (Orat. 18),Late Antique,Christian,8277,53
+ogc001582,gregorius-nazianzenus.in-aegyptiorum-adventum-orat-34,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Aegyptiorum Adventum (Orat. 34),Late Antique,Christian,1709,13
+ogc001583,gregorius-nazianzenus.in-consecratione-eulalii-doarensium-episcopi-orat-13,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Consecratione Eulalii Doarensium Episcopi (Orat. 13),Late Antique,Christian,331,3
+ogc001584,gregorius-nazianzenus.in-dictum-evangelii-cum-consummasset-jesus-hos-sermones-orat-37,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Dictum Evangelii: Cum Consummasset Jesus Hos Sermones (Orat. 37),Late Antique,Christian,4110,28
+ogc001585,gregorius-nazianzenus.in-laudem-athanasii-orat-21,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Laudem Athanasii (Orat. 21),Late Antique,Christian,15310,103
+ogc001586,gregorius-nazianzenus.in-laudem-heronis-philosophi-orat-25,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Laudem Heronis Philosophi (Orat. 25),Late Antique,Christian,4072,29
+ogc001587,gregorius-nazianzenus.in-laudem-sororis-gorgoniae-orat-8,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Laudem Sororis Gorgoniae (Orat. 8),Late Antique,Christian,4364,28
+ogc001588,gregorius-nazianzenus.in-machabaeorum-laudem-orat-15,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Machabaeorum Laudem (Orat. 15),Late Antique,Christian,2833,19
+ogc001589,gregorius-nazianzenus.in-novam-dominicam-orat-44,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Novam Dominicam (Orat. 44),Late Antique,Christian,2177,21
+ogc001590,gregorius-nazianzenus.in-patrem-tacentem-orat-16,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Patrem Tacentem (Orat. 16),Late Antique,Christian,7325,48
+ogc001591,gregorius-nazianzenus.in-sancta-lumina-orat-39,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Sancta Lumina (Orat. 39),Late Antique,Christian,4100,30
+ogc001592,gregorius-nazianzenus.in-sanctum-baptisma-orat-40,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Sanctum Baptisma (Orat. 40),Late Antique,Christian,13418,79
+ogc001593,gregorius-nazianzenus.in-sanctum-pascha-et-in-tarditatem-orat-1,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Sanctum Pascha Et In Tarditatem (Orat. 1),Late Antique,Christian,879,8
+ogc001594,gregorius-nazianzenus.in-sanctum-pascha-orat-45,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Sanctum Pascha (Orat. 45),Late Antique,Christian,4556,29
+ogc001595,gregorius-nazianzenus.in-seipsum-ad-patrem-et-basilium-magnum-orat-10,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,In Seipsum Ad Patrem Et Basilium Magnum (Orat. 10),Late Antique,Christian,662,5
+ogc001596,gregorius-nazianzenus.in-seipsum-cum-rure-rediisset-post-ea-quae-maximo-perpetrata,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,"In Seipsum, Cum Rure Rediisset, Post Ea Quae A Maximo Perpetrata Fuerant (Orat. 26)",Late Antique,Christian,3895,23
+ogc001598,gregorius-nazianzenus.liturgia-sancti-gregorii-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Liturgia Sancti Gregorii [Sp.],Late Antique,Christian,6648,51
+ogc001599,gregorius-nazianzenus.significatio-in-ezechielem-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Significatio In Ezechielem [Sp.],Late Antique,Christian,521,3
+ogc001600,gregorius-nazianzenus.supremum-vale-orat-42,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Supremum Vale (Orat. 42),Late Antique,Christian,4825,34
+ogc001601,gregorius-nazianzenus.testamentum,ocr,PD,migne-ocr-qwen36,Gregorius Nazianzenus,Testamentum,Late Antique,Christian,1006,7
+ogc001602,gregorius-nyssenus.ad-ablabium-quod-non-sint-tres-dei,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Ad Ablabium Quod Non Sint Tres Dei,Late Antique,Christian,5130,28
+ogc001603,gregorius-nyssenus.ad-graecos-ex-communibus-notionibus,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Ad Graecos Ex Communibus Notionibus,Late Antique,Christian,2122,12
+ogc001604,gregorius-nyssenus.ad-imaginem-dei-et-ad-similitudinem-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Ad Imaginem Dei Et Ad Similitudinem [Sp.],Late Antique,Christian,8231,69
+ogc001605,gregorius-nyssenus.ad-theophilum-adversus-apollinaristas,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Ad Theophilum Adversus Apollinaristas,Late Antique,Christian,1687,8
+ogc001606,gregorius-nyssenus.adversus-arium-et-sabellium-de-patre-et-filio,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Adversus Arium Et Sabellium De Patre Et Filio,Late Antique,Christian,3428,20
+ogc001607,gregorius-nyssenus.adversus-eos-qui-castigationes-aegre-ferunt,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Adversus Eos Qui Castigationes Aegre Ferunt,Late Antique,Christian,1135,6
+ogc001608,gregorius-nyssenus.adversus-macedonianos-de-spiritu-sancto,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Adversus Macedonianos De Spiritu Sancto,Late Antique,Christian,7988,56
+ogc001609,gregorius-nyssenus.antirrheticus-adversus-apollinarium,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Antirrheticus Adversus Apollinarium,Late Antique,Christian,24938,133
+ogc001610,gregorius-nyssenus.apologia-in-hexaemeron,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Apologia In Hexaemeron,Late Antique,Christian,14149,77
+ogc001611,gregorius-nyssenus.contra-eunomium,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Contra Eunomium,Late Antique,Christian,178298,950
+ogc001612,gregorius-nyssenus.contra-fatum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Contra Fatum,Late Antique,Christian,6669,30
+ogc001613,gregorius-nyssenus.contra-fornicarios,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Contra Fornicarios,Late Antique,Christian,917,6
+ogc001614,gregorius-nyssenus.contra-usurarios,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Contra Usurarios,Late Antique,Christian,2705,16
+ogc001616,gregorius-nyssenus.de-beneficentia-vulgo-de-pauperibus-amandis-i,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Beneficentia (Vulgo De Pauperibus Amandis I),Late Antique,Christian,2715,19
+ogc001617,gregorius-nyssenus.de-creatione-hominis-sermo-alter-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Creatione Hominis Sermo Alter [Sp.],Late Antique,Christian,4290,23
+ogc001618,gregorius-nyssenus.de-creatione-hominis-sermo-primus-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Creatione Hominis Sermo Primus [Sp.],Late Antique,Christian,3694,16
+ogc001619,gregorius-nyssenus.de-deitate-adversus-evagrium-vulgo-in-suam,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Deitate Adversus Evagrium (Vulgo In Suam Ordinationem),Late Antique,Christian,1863,9
+ogc001620,gregorius-nyssenus.de-deitate-filii-et-spiritus-sancti,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Deitate Filii Et Spiritus Sancti,Late Antique,Christian,14716,69
+ogc001621,gregorius-nyssenus.de-infantibus-praemature-abreptis,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Infantibus Praemature Abreptis,Late Antique,Christian,5726,33
+ogc001622,gregorius-nyssenus.de-instituto-christiano,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Instituto Christiano,Late Antique,Christian,3673,21
+ogc001623,gregorius-nyssenus.de-mortuis-non-esse-dolendum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Mortuis Non Esse Dolendum,Late Antique,Christian,8988,47
+ogc001624,gregorius-nyssenus.de-occursu-domini-sp,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Occursu Domini [Sp.],Late Antique,Christian,8420,63
+ogc001625,gregorius-nyssenus.de-opificio-hominis,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Opificio Hominis,Late Antique,Christian,23753,143
+ogc001626,gregorius-nyssenus.de-oratione-dominica-orationes-v,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Oratione Dominica Orationes V,Late Antique,Christian,14075,67
+ogc001627,gregorius-nyssenus.de-perfectione-christiana-ad-olympium-monachum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Perfectione Christiana Ad Olympium Monachum,Late Antique,Christian,7061,33
+ogc001628,gregorius-nyssenus.de-professione-christiana-ad-harmonium,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Professione Christiana Ad Harmonium,Late Antique,Christian,2120,9
+ogc001629,gregorius-nyssenus.de-pythonissa-ad-theodosium-episcopum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Pythonissa Ad Theodosium Episcopum,Late Antique,Christian,672,3
+ogc001630,gregorius-nyssenus.de-sancto-theodoro,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Sancto Theodoro,Late Antique,Christian,2210,13
+ogc001632,gregorius-nyssenus.de-virginitate,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Virginitate,Late Antique,Christian,22263,129
+ogc001633,gregorius-nyssenus.de-vita-gregorii-thaumaturgi,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Vita Gregorii Thaumaturgi,Late Antique,Christian,12998,63
+ogc001634,gregorius-nyssenus.de-vita-mosis,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,De Vita Mosis,Late Antique,Christian,27987,142
+ogc001636,gregorius-nyssenus.dialogus-de-anima-et-resurrectione,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Dialogus De Anima Et Resurrectione,Late Antique,Christian,24779,162
+ogc001637,gregorius-nyssenus.encomium-in-sanctum-stephanum-protomartyrem-i,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Encomium In Sanctum Stephanum Protomartyrem I,Late Antique,Christian,6012,29
+ogc001638,gregorius-nyssenus.encomium-in-xl-martyres-i,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Encomium In Xl Martyres I,Late Antique,Christian,4607,20
+ogc001639,gregorius-nyssenus.encomium-in-xl-martyres-ii,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Encomium In Xl Martyres Ii,Late Antique,Christian,2676,17
+ogc001640,gregorius-nyssenus.epistula-canonica-ad-letoium,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Epistula Canonica Ad Letoium,Late Antique,Christian,3060,20
+ogc001641,gregorius-nyssenus.epistulae,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Epistulae,Late Antique,Christian,11144,76
+ogc001642,gregorius-nyssenus.in-ascensionem-christi,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Ascensionem Christi,Late Antique,Christian,1027,5
+ogc001643,gregorius-nyssenus.in-basilium-fratrem,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Basilium Fratrem,Late Antique,Christian,6106,32
+ogc001644,gregorius-nyssenus.in-canticum-canticorum-homiliae-15,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Canticum Canticorum (Homiliae 15),Late Antique,Christian,74945,376
+ogc001645,gregorius-nyssenus.in-ecclesiasten-homiliae-8,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Ecclesiasten (Homiliae 8),Late Antique,Christian,29355,160
+ogc001646,gregorius-nyssenus.in-illud-quatenus-uni-ex-his-fecistis-mihi-fecistis,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Illud: Quatenus Uni Ex His Fecistis Mihi Fecistis (Vulgo De Pauperibus Amandis Ii),Late Antique,Christian,3550,21
+ogc001647,gregorius-nyssenus.in-illud-tunc-et-ipse-filius,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Illud: Tunc Et Ipse Filius,Late Antique,Christian,4786,17
+ogc001648,gregorius-nyssenus.in-inscriptiones-psalmorum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Inscriptiones Psalmorum,Late Antique,Christian,35987,194
+ogc001649,gregorius-nyssenus.in-luciferam-sanctam-domini-resurrectionem-vulgo-in,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Luciferam Sanctam Domini Resurrectionem (Vulgo In Christi Resurrectionem Oratio V) [Sp.],Late Antique,Christian,1218,5
+ogc001650,gregorius-nyssenus.in-sanctum-ephraim,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Sanctum Ephraim,Late Antique,Christian,5454,35
+ogc001651,gregorius-nyssenus.in-sanctum-et-salutare-pascha-vulgo-in-christi,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,In Sanctum Et Salutare Pascha (Vulgo In Christi Resurrectionem Oratio Iv),Late Antique,Christian,389,5
+ogc001653,gregorius-nyssenus.oratio-catechetica-magna,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Oratio Catechetica Magna,Late Antique,Christian,20565,117
+ogc001654,gregorius-nyssenus.oratio-consolatoria-in-pulcheriam,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Oratio Consolatoria In Pulcheriam,Late Antique,Christian,2797,13
+ogc001655,gregorius-nyssenus.oratio-funebris-in-flacillam-imperatricem,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Oratio Funebris In Flacillam Imperatricem,Late Antique,Christian,2865,13
+ogc001656,gregorius-nyssenus.oratio-funebris-in-meletium-episcopum,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Oratio Funebris In Meletium Episcopum,Late Antique,Christian,2342,7
+ogc001657,gregorius-nyssenus.oratio-in-diem-natalem-christi,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Oratio In Diem Natalem Christi,Late Antique,Christian,4807,22
+ogc001658,gregorius-nyssenus.orationes-viii-de-beatitudinibus,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Orationes Viii De Beatitudinibus,Late Antique,Christian,21559,105
+ogc001660,gregorius-nyssenus.vita-sanctae-macrinae,ocr,PD,migne-ocr-qwen36,Gregorius Nyssenus,Vita Sanctae Macrinae,Late Antique,Christian,14567,76
+ogc001945,joannes-chrysostomus.ad-demetrium-de-compunctione-lib-1,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Demetrium De Compunctione (Lib. 1),Late Antique,Christian,7510,32
+ogc001946,joannes-chrysostomus.ad-eos-qui-scandalizati-sunt,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Eos Qui Scandalizati Sunt,Late Antique,Christian,23030,101
+ogc001947,joannes-chrysostomus.ad-illuminandos-catecheses-1-2-series-prima-et-secunda,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Illuminandos Catecheses 1-2 (Series Prima Et Secunda),Late Antique,Christian,20892,107
+ogc001948,joannes-chrysostomus.ad-populum-antiochenum-homiliae-1-21,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Populum Antiochenum (Homiliae 1-21),Late Antique,Christian,90786,427
+ogc001949,joannes-chrysostomus.ad-stagirium-daemone-vexatum-lib-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Stagirium A Daemone Vexatum (Lib. 1-3),Late Antique,Christian,31939,154
+ogc001950,joannes-chrysostomus.ad-stelechium-de-compunctione-lib-2,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Stelechium De Compunctione (Lib. 2),Late Antique,Christian,6593,28
+ogc001951,joannes-chrysostomus.ad-theodorum-lapsum-lib-1,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Theodorum Lapsum (Lib. 1),Late Antique,Christian,13811,55
+ogc001952,joannes-chrysostomus.ad-theodorum-lapsum-lib-2-epistula-ad-theodorum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Theodorum Lapsum (Lib. 2) (= Epistula Ad Theodorum Monachum),Late Antique,Christian,3021,20
+ogc001953,joannes-chrysostomus.ad-viduam-juniorem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ad Viduam Juniorem,Late Antique,Christian,4184,19
+ogc001954,joannes-chrysostomus.adversus-ebriosos-et-de-resurrectione-domini-nostri-jesu-christi,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Adversus Ebriosos Et De Resurrectione Domini Nostri Jesu Christi,Late Antique,Christian,11964,56
+ogc001955,joannes-chrysostomus.adversus-judaeos-orationes-1-8,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Adversus Judaeos (Orationes 1-8),Late Antique,Christian,42998,210
+ogc001956,joannes-chrysostomus.adversus-oppugnatores-vitae-monasticae-lib-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Adversus Oppugnatores Vitae Monasticae (Lib. 1-3),Late Antique,Christian,30063,127
+ogc001957,joannes-chrysostomus.ascetam-facetiis-uti-non-debere-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Ascetam Facetiis Uti Non Debere [Sp.],Late Antique,Christian,6103,26
+ogc001958,joannes-chrysostomus.commentarius-in-job,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Commentarius In Job,Late Antique,Christian,26758,200
+ogc001959,joannes-chrysostomus.comparatio-regis-et-monachi-dub,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Comparatio Regis Et Monachi [Dub.],Late Antique,Christian,2195,19
+ogc001960,joannes-chrysostomus.contra-anomoeos-homilia-11,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Contra Anomoeos (Homilia 11),Late Antique,Christian,2096,10
+ogc001961,joannes-chrysostomus.contra-eos-qui-subintroductas-habent-virgines,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Contra Eos Qui Subintroductas Habent Virgines,Late Antique,Christian,8364,38
+ogc001963,joannes-chrysostomus.contra-ludos-et-theatra,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Contra Ludos Et Theatra,Late Antique,Christian,2100,11
+ogc001964,joannes-chrysostomus.de-anna-sermones-1-5,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Anna (Sermones 1-5),Late Antique,Christian,24310,120
+ogc001965,joannes-chrysostomus.de-babyla-contra-julianum-et-gentiles,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Babyla Contra Julianum Et Gentiles,Late Antique,Christian,20493,102
+ogc001966,joannes-chrysostomus.de-beato-abraham-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Beato Abraham [Sp.],Late Antique,Christian,3541,14
+ogc001967,joannes-chrysostomus.de-chananaea-dub,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Chananaea [Dub.],Late Antique,Christian,13294,63
+ogc001968,joannes-chrysostomus.de-christi-divinitate-contra-anomoeos-homilia-12,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,"De Christi Divinitate (= Contra Anomoeos, Homilia 12)",Late Antique,Christian,4647,24
+ogc001969,joannes-chrysostomus.de-christi-precibus-contra-anomoeos-homilia-10,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,"De Christi Precibus (= Contra Anomoeos, Homilia 10)",Late Antique,Christian,5308,27
+ogc001970,joannes-chrysostomus.de-coemeterio-et-de-cruce,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Coemeterio Et De Cruce,Late Antique,Christian,9936,50
+ogc001972,joannes-chrysostomus.de-davide-et-saule-homiliae-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Davide Et Saule (Homiliae 1-3),Late Antique,Christian,9760,50
+ogc001973,joannes-chrysostomus.de-decem-millium-talentorum-debitore,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Decem Millium Talentorum Debitore,Late Antique,Christian,5702,27
+ogc001974,joannes-chrysostomus.de-eleemosyna,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Eleemosyna,Late Antique,Christian,4192,32
+ogc001975,joannes-chrysostomus.de-fato-et-providentia-orationes-1-6,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Fato Et Providentia (Orationes 1-6),Late Antique,Christian,11075,56
+ogc001976,joannes-chrysostomus.de-fugienda-simulata-specie-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Fugienda Simulata Specie [Sp.],Late Antique,Christian,805,3
+ogc001977,joannes-chrysostomus.de-laudibus-sancti-pauli-apostoli-homiliae-1-7,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Laudibus Sancti Pauli Apostoli (Homiliae 1-7),Late Antique,Christian,15862,64
+ogc001978,joannes-chrysostomus.de-lazaro-homiliae-1-7,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Lazaro (Homiliae 1-7),Late Antique,Christian,29497,168
+ogc001979,joannes-chrysostomus.de-libello-repudii,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Libello Repudii,Late Antique,Christian,3685,17
+ogc001980,joannes-chrysostomus.de-maccabeis-homiliae-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Maccabeis (Homiliae 1-3),Late Antique,Christian,4579,23
+ogc001982,joannes-chrysostomus.de-non-iterando-conjugio,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Non Iterando Conjugio,Late Antique,Christian,4815,25
+ogc001986,joannes-chrysostomus.de-precatione-orat-1-2-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Precatione (Orat. 1-2) [Sp.],Late Antique,Christian,6897,37
+ogc001987,joannes-chrysostomus.de-proditione-judae-homiliae-1-2,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Proditione Judae (Homiliae 1-2),Late Antique,Christian,3710,25
+ogc001988,joannes-chrysostomus.de-profectu-evangelii,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Profectu Evangelii,Late Antique,Christian,4335,21
+ogc001989,joannes-chrysostomus.de-resurrectione-mortuorum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Resurrectione Mortuorum,Late Antique,Christian,6376,36
+ogc001990,joannes-chrysostomus.de-sacerdotio-lib-1-6,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sacerdotio (Lib. 1-6),Late Antique,Christian,31565,155
+ogc001991,joannes-chrysostomus.de-sacerdotio-lib-7-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sacerdotio (Lib. 7) [Sp.],Late Antique,Christian,2695,12
+ogc001992,joannes-chrysostomus.de-sancta-droside-martyre,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancta Droside Martyre,Late Antique,Christian,4844,21
+ogc001993,joannes-chrysostomus.de-sancta-pelagia-virgine-et-martyre,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancta Pelagia Virgine Et Martyre,Late Antique,Christian,2434,12
+ogc001994,joannes-chrysostomus.de-sancta-pentecoste-homiliae-1-2,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancta Pentecoste (Homiliae 1-2),Late Antique,Christian,2818,12
+ogc001995,joannes-chrysostomus.de-sancta-thecla-martyre-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancta Thecla Martyre [Sp.],Late Antique,Christian,1010,6
+ogc001997,joannes-chrysostomus.de-sanctis-bernice-et-prosdoce,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sanctis Bernice Et Prosdoce,Late Antique,Christian,5142,22
+ogc001998,joannes-chrysostomus.de-sancto-hieromartyre-babyla,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancto Hieromartyre Babyla,Late Antique,Christian,1781,9
+ogc001999,joannes-chrysostomus.de-sancto-hieromartyre-phoca,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancto Hieromartyre Phoca,Late Antique,Christian,5300,24
+ogc002000,joannes-chrysostomus.de-sancto-meletio-antiocheno,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Sancto Meletio Antiocheno,Late Antique,Christian,1713,8
+ogc002001,joannes-chrysostomus.de-terrae-motu,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Terrae Motu,Late Antique,Christian,856,2
+ogc002002,joannes-chrysostomus.de-virginitate,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,De Virginitate,Late Antique,Christian,29564,149
+ogc002003,joannes-chrysostomus.eclogae-ixlviii-ex-diversis-homiliis-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Eclogae I-Xlviii Ex Diversis Homiliis [Sp.],Late Antique,Christian,151709,667
+ogc002004,joannes-chrysostomus.epistula-ad-caesarium-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Epistula Ad Caesarium [Sp.],Late Antique,Christian,515,6
+ogc002005,joannes-chrysostomus.epistula-ad-cyriacum-epist-125-recensiones,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Epistula Ad Cyriacum (Epist. 125 + Recensiones),Late Antique,Christian,10863,70
+ogc002007,joannes-chrysostomus.epistulae-18-242,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Epistulae 18-242,Late Antique,Christian,11023,69
+ogc002008,joannes-chrysostomus.epistulae-ad-olympiadem-epist-1-17,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Epistulae Ad Olympiadem (Epist. 1-17),Late Antique,Christian,48801,252
+ogc002009,joannes-chrysostomus.expositiones-in-psalmos,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Expositiones In Psalmos,Late Antique,Christian,197695,953
+ogc002011,joannes-chrysostomus.fragmenta-in-jeremiam-in-catenis,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Fragmenta In Jeremiam (In Catenis),Late Antique,Christian,50681,496
+ogc002012,joannes-chrysostomus.fragmenta-in-proverbia-in-catenis,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Fragmenta In Proverbia (In Catenis),Late Antique,Christian,13454,115
+ogc002013,joannes-chrysostomus.homilia-dicta-in-templo-sanctae-anastasiae,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Homilia Dicta In Templo Sanctae Anastasiae,Late Antique,Christian,9940,50
+ogc002014,joannes-chrysostomus.homilia-dicta-postquam-reliquiae-martyrum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Homilia Dicta Postquam Reliquiae Martyrum,Late Antique,Christian,7885,36
+ogc002015,joannes-chrysostomus.homilia-habita-postquam-presbyter-gothus-concionatus-fuerat,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Homilia Habita Postquam Presbyter Gothus Concionatus Fuerat,Late Antique,Christian,5408,24
+ogc002016,joannes-chrysostomus.homilia-in-martyres,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Homilia In Martyres,Late Antique,Christian,1500,13
+ogc002017,joannes-chrysostomus.in-acta-apostolorum-homiliae-1-55,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Acta Apostolorum (Homiliae 1-55),Late Antique,Christian,168939,753
+ogc002018,joannes-chrysostomus.in-annuntiationem-beatae-virginis-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Annuntiationem Beatae Virginis [Sp.],Late Antique,Christian,8078,34
+ogc002020,joannes-chrysostomus.in-ascensionem-sermo-1-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Ascensionem (Sermo 1) [Sp.],Late Antique,Christian,320,2
+ogc002021,joannes-chrysostomus.in-ascensionem-sermo-2-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Ascensionem (Sermo 2) [Sp.],Late Antique,Christian,2099,9
+ogc002022,joannes-chrysostomus.in-ascensionem-sermo-3-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Ascensionem (Sermo 3) [Sp.],Late Antique,Christian,1024,4
+ogc002023,joannes-chrysostomus.in-dictum-pauli-nolo-vos-ignorare,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Dictum Pauli: Nolo Vos Ignorare,Late Antique,Christian,4445,24
+ogc002024,joannes-chrysostomus.in-dictum-pauli-oportet-haereses-esse,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Dictum Pauli: Oportet Haereses Esse,Late Antique,Christian,4691,19
+ogc002027,joannes-chrysostomus.in-epistulam-ad-galatas-commentarius,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam Ad Galatas Commentarius,Late Antique,Christian,100005,511
+ogc002029,joannes-chrysostomus.in-epistulam-ad-philemonem-homiliae-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam Ad Philemonem (Homiliae 1-3),Late Antique,Christian,41420,193
+ogc002032,joannes-chrysostomus.in-epistulam-ad-titum-homiliae-1-6,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam Ad Titum (Homiliae 1-6),Late Antique,Christian,16246,84
+ogc002033,joannes-chrysostomus.in-epistulam-i-ad-corinthios-homiliae-1-44,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam I Ad Corinthios (Homiliae 1-44),Late Antique,Christian,169025,758
+ogc002034,joannes-chrysostomus.in-epistulam-i-ad-thessalonicenses-homiliae-1-11,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam I Ad Thessalonicenses (Homiliae 1-11),Late Antique,Christian,33768,160
+ogc002036,joannes-chrysostomus.in-epistulam-ii-ad-corinthios-homiliae-1-30,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam Ii Ad Corinthios (Homiliae 1-30),Late Antique,Christian,94712,453
+ogc002038,joannes-chrysostomus.in-epistulam-ii-ad-timotheum-homiliae-1-10,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Epistulam Ii Ad Timotheum (Homiliae 1-10),Late Antique,Christian,20521,93
+ogc002039,joannes-chrysostomus.in-eutropium,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Eutropium,Late Antique,Christian,11812,58
+ogc002040,joannes-chrysostomus.in-genesim-homiliae-1-67,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Genesim (Homiliae 1-67),Late Antique,Christian,265705,1219
+ogc002041,joannes-chrysostomus.in-genesim-sermones-1-9,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Genesim (Sermones 1-9),Late Antique,Christian,21910,103
+ogc002042,joannes-chrysostomus.in-heliam-et-viduam,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Heliam Et Viduam,Late Antique,Christian,6980,34
+ogc002044,joannes-chrysostomus.in-illud-habentes-eundem-spiritum-homiliae-1-3,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Habentes Eundem Spiritum (Homiliae 1-3),Late Antique,Christian,12630,62
+ogc002045,joannes-chrysostomus.in-illud-hoc-scitote-quod-in-novissimis-diebus,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Hoc Scitote Quod In Novissimis Diebus,Late Antique,Christian,3650,22
+ogc002046,joannes-chrysostomus.in-illud-in-faciem-ei-restiti,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: In Faciem Ei Restiti,Late Antique,Christian,948,6
+ogc002047,joannes-chrysostomus.in-illud-isaiae-ego-dominus-deus-feci-lumen,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud Isaiae: Ego Dominus Deus Feci Lumen,Late Antique,Christian,21324,91
+ogc002048,joannes-chrysostomus.in-illud-ne-timueritis-cum-dives-factus-fuerit-homo,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Ne Timueritis Cum Dives Factus Fuerit Homo (Homiliae 1-2),Late Antique,Christian,8285,35
+ogc002049,joannes-chrysostomus.in-illud-pater-meus-usque-modo-operatur,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Pater Meus Usque Modo Operatur,Late Antique,Christian,8580,52
+ogc002050,joannes-chrysostomus.in-illud-pater-si-possibile-est-transeat,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,"In Illud: Pater, Si Possibile Est, Transeat",Late Antique,Christian,12600,57
+ogc002051,joannes-chrysostomus.in-illud-propter-fornicationes-autem-unusquisque-suam-uxorem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Propter Fornicationes Autem Unusquisque Suam Uxorem Habeat,Late Antique,Christian,3892,15
+ogc002052,joannes-chrysostomus.in-illud-salutate-priscillam-et-aquilam-sermones-1-2,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Salutate Priscillam Et Aquilam (Sermones 1-2),Late Antique,Christian,8745,39
+ogc002053,joannes-chrysostomus.in-illud-si-esurierit-inimicus,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Si Esurierit Inimicus,Late Antique,Christian,6465,27
+ogc002054,joannes-chrysostomus.in-illud-utinam-sustineretis-modicum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Utinam Sustineretis Modicum,Late Antique,Christian,4065,19
+ogc002055,joannes-chrysostomus.in-illud-vidi-dominum-homiliae-1-6,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Vidi Dominum (Homiliae 1-6),Late Antique,Christian,19835,94
+ogc002056,joannes-chrysostomus.in-illud-vidua-eligatur,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Illud: Vidua Eligatur,Late Antique,Christian,5297,26
+ogc002057,joannes-chrysostomus.in-isaiam,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Isaiam,Late Antique,Christian,36943,182
+ogc002058,joannes-chrysostomus.in-joannem-homiliae-1-88,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Joannem (Homiliae 1-88),Late Antique,Christian,214981,1023
+ogc002059,joannes-chrysostomus.in-martyres-aegyptios,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Martyres Aegyptios,Late Antique,Christian,1924,8
+ogc002060,joannes-chrysostomus.in-matthaeum-homiliae-1-90,ocr,PD,qwen36-pg57,Joannes Chrysostomus,In Matthaeum (Homiliae 1-90),Late Antique,Christian,321608,1511
+ogc002061,joannes-chrysostomus.in-novam-dominicam-et-in-apostolum-thomam-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Novam Dominicam Et In Apostolum Thomam [Sp.],Late Antique,Christian,4562,22
+ogc002062,joannes-chrysostomus.in-pentecosten-sermo-1-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Pentecosten (Sermo 1) [Sp.],Late Antique,Christian,4563,18
+ogc002063,joannes-chrysostomus.in-pentecosten-sermo-2-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Pentecosten (Sermo 2) [Sp.],Late Antique,Christian,1021,5
+ogc002064,joannes-chrysostomus.in-pentecosten-sermo-3-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Pentecosten (Sermo 3) [Sp.],Late Antique,Christian,1807,6
+ogc002065,joannes-chrysostomus.in-principium-actorum-homiliae-1-4,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Principium Actorum (Homiliae 1-4),Late Antique,Christian,43339,194
+ogc002066,joannes-chrysostomus.in-psalmos-101-107-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Psalmos 101-107 [Sp.],Late Antique,Christian,38833,183
+ogc002067,joannes-chrysostomus.in-psalmum-100-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Psalmum 100 [Sp.],Late Antique,Christian,2989,13
+ogc002068,joannes-chrysostomus.in-psalmum-118-homiliae-1-3-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Psalmum 118 (Homiliae 1-3) [Sp.],Late Antique,Christian,4972,24
+ogc002069,joannes-chrysostomus.in-psalmum-139-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Psalmum 139 [Sp.],Late Antique,Christian,1998,10
+ogc002070,joannes-chrysostomus.in-psalmum-145,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Psalmum 145,Late Antique,Christian,3610,17
+ogc002071,joannes-chrysostomus.in-quatriduanum-lazarum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Quatriduanum Lazarum,Late Antique,Christian,7569,37
+ogc002072,joannes-chrysostomus.in-quatriduanum-lazarum-contra-anomoeos-homilia-9-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,"In Quatriduanum Lazarum (= Contra Anomoeos, Homilia 9) [Sp.]",Late Antique,Christian,1338,6
+ogc002073,joannes-chrysostomus.in-sanctos-petrum-et-heliam-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctos Petrum Et Heliam [Sp.],Late Antique,Christian,4715,24
+ogc002074,joannes-chrysostomus.in-sanctum-barlaam-martyrem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Barlaam Martyrem,Late Antique,Christian,2952,12
+ogc002075,joannes-chrysostomus.in-sanctum-eustathium-antiochenum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Eustathium Antiochenum,Late Antique,Christian,2149,10
+ogc002076,joannes-chrysostomus.in-sanctum-ignatium-martyrem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Ignatium Martyrem,Late Antique,Christian,6836,30
+ogc002077,joannes-chrysostomus.in-sanctum-julianum-martyrem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Julianum Martyrem,Late Antique,Christian,3935,17
+ogc002078,joannes-chrysostomus.in-sanctum-lucianum-martyrem,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Lucianum Martyrem,Late Antique,Christian,2518,12
+ogc002080,joannes-chrysostomus.in-sanctum-romanum-homilia-1,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Sanctum Romanum (Homilia 1),Late Antique,Christian,2531,21
+ogc002081,joannes-chrysostomus.in-triduanam-resurrectionem-domini-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,In Triduanam Resurrectionem Domini [Sp.],Late Antique,Christian,1729,6
+ogc002083,joannes-chrysostomus.laus-diodori-episcopi,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Laus Diodori Episcopi,Late Antique,Christian,976,4
+ogc002084,joannes-chrysostomus.oratio-secunda-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Oratio Secunda [Sp.],Late Antique,Christian,1727,8
+ogc002085,joannes-chrysostomus.peccata-fratrum-non-evulganda,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Peccata Fratrum Non Evulganda,Late Antique,Christian,13120,68
+ogc002086,joannes-chrysostomus.pg048,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,pg048,Late Antique,Christian,35791,171
+ogc002088,joannes-chrysostomus.post-reditum-priore-exsilio-sermo-2,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Post Reditum A Priore Exsilio (Sermo 2),Late Antique,Christian,1942,10
+ogc002089,joannes-chrysostomus.prooemia-in-psalmos-fragmenta-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Prooemia In Psalmos (Fragmenta) [Sp.],Late Antique,Christian,5506,31
+ogc002090,joannes-chrysostomus.quales-ducendae-sint-uxores-encomium-ad-maximum,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Quales Ducendae Sint Uxores (= Encomium Ad Maximum),Late Antique,Christian,8130,35
+ogc002091,joannes-chrysostomus.quod-regulares-feminae-viris-cohabitare-non-debeant,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Quod Regulares Feminae Viris Cohabitare Non Debeant,Late Antique,Christian,9151,46
+ogc002092,joannes-chrysostomus.sermo-antequam-iret-in-exsilium,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Sermo Antequam Iret In Exsilium,Late Antique,Christian,1863,8
+ogc002093,joannes-chrysostomus.sermo-cum-iret-in-exsilium,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Sermo Cum Iret In Exsilium,Late Antique,Christian,833,4
+ogc002094,joannes-chrysostomus.synopsis-scripturae-sacrae-sp,ocr,PD,migne-ocr-qwen36,Joannes Chrysostomus,Synopsis Scripturae Sacrae [Sp.],Late Antique,Christian,38960,179
+ogc003054,procopius-rhetoric.epistulae-1-166,ocr,PD,qwen36-aristaenetus_hercher_epistolographi-ocr,Procopius,Epistulae 1-166,Late Antique,Oratory,24020,189
+ogc003496,timaeus-sophista.lexicon-platonicum,ocr,PD,qwen36-timaeus_lex_platon_ruhnken-masked,Timaeus Sophista,Lexicon Platonicum (e cod. Coislin. 345),Late Antique,Lexicography,33929,353
+ogc000257,anthemius.dupuy-1777,ocr,PD,qwen36-anthemius_dupuy_1777,Anthemius,anthemius_dupuy_1777,Late Antique,,2413,17
+ogc003980,eunapius.vitae-sophistarum-didot-1849,ocr,PD,qwen36-himerius_dubner_didot,Eunapius,"Vitae Sophistarum (Boissonade, Didot 1849)",Late Antique,,16097,100
+ogc001368,flavius-justinianus-imperator.novellae,ocr,PD,qwen36-justinian_novellae_schoell,Flavius Justinianus Imperator,Novellae,Late Antique,,233629,1911
+ogc003655,porphyrius.ei-s-ta-rmonika-ptolemai-ou-u-po-mnhma,ocr,PD,qwen36-porphyry-in-ptol-bub,Porphyrius,Εἰς τὰ ἁρμονικὰ Πτολεμαίου ὑπόμνημα,Late Antique,,64049,437
+ogc003432,theodoretus.commentaria-in-isaiam,ocr,PD,migne-ocr-qwen36,Theodoretus,Commentaria In Isaiam,Late Antique,,44600,394
+ogc003434,theodoretus.epistulae-collectio-sirmondiana-epistulae-1-95,ocr,PD,migne-ocr-qwen36,Theodoretus,Epistulae: Collectio Sirmondiana (Epistulae 1-95),Late Antique,,53550,344
+ogc003435,theodoretus.eranistes,ocr,PD,migne-ocr-qwen36,Theodoretus,Eranistes,Late Antique,,52374,406
+ogc003442,theodoretus.interpretatio-in-ezechielem,ocr,PD,migne-ocr-qwen36,Theodoretus,Interpretatio In Ezechielem,Late Antique,,129673,894
+ogc003443,theodoretus.interpretatio-in-jeremiam,ocr,PD,migne-ocr-qwen36,Theodoretus,Interpretatio In Jeremiam,Late Antique,,47018,404
+ogc003448,theodoretus.quaestiones-in-libros-regnorum-et-paralipomenon,ocr,PD,migne-ocr-qwen36,Theodoretus,Quaestiones In Libros Regnorum Et Paralipomenon,Late Antique,,58180,403
+ogc002523,nicetas-heracleensis.fragmenta-commentariorum-xvi-orationum-gregorii-nazianzeni,ocr,PD,migne-ocr-qwen36,nicetas-heracleensis,Fragmenta commentariorum XVI orationum Gregorii Nazianzeni,Byzantine,Christian,4348,25
+ogc002116,joannes-grammar.ekfrasis-tou-kosmikou-pi-nakos,ocr,PD,qwen36-joannes_geometres_pg106,Joannes,Ἔκφρασις τοῦ κοσμικοῦ πίνακος,Byzantine,Grammar,198994,1791
+ogc003369,stephanus-grammar.ethnica-epitome,ocr,PD,qwen36-stephanus_byz_meineke_1849-masked,Stephanus,Ethnica (Epitome),Byzantine,Grammar,144362,1547
+ogc001541,georgius-choeroboscus.prolegomena-et-scholia-in-theodosii-alexandrini-canones-isagogicos-de,ocr,PD,qwen36-choeroboscus_hilgard_gg4-masked,Georgius Choeroboscus,Prolegomena Et Scholia In Theodosii Alexandrini Canones Isagogicos De Flexione Nominum,Byzantine,Scholia,142225,1281
+ogc003634,eustratius.in-aristotelis-analyticorum-posteriorum-librum-secundum-commentarium,ocr,PD,qwen36-inanalyticorumpo00eust,Eustratius,In Aristotelis Analyticorum Posteriorum Librum Secundum Commentarium,Byzantine,,110701,690
+ogc001542,georgius-monachus.chronicon-breve-lib-1-6-redactio-recentior,ocr,PD,migne-ocr-qwen36,Georgius Monachus,Chronicon Breve (Lib. 1-6) (Redactio Recentior),Byzantine,,239506,1669
+ogc002099,joannes-damascenus.de-duabus-in-christo-voluntatibus,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Duabus In Christo Voluntatibus,Byzantine,,11632,78
+ogc002100,joannes-damascenus.de-immaculato-corpore-sp,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Immaculato Corpore [Sp.],Byzantine,,1281,9
+ogc002101,joannes-damascenus.de-natura-composita-sive-contra-acephalos,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Natura Composita Sive Contra Acephalos,Byzantine,,2273,19
+ogc002102,joannes-damascenus.de-octo-spiritibus-nequitiae-fragmentum-sp,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Octo Spiritibus Nequitiae (Fragmentum) [Sp.],Byzantine,,2340,22
+ogc002103,joannes-damascenus.de-sacris-imaginibus-contra-constantinum-cabalinum-sp,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Sacris Imaginibus Contra Constantinum Cabalinum [Sp.],Byzantine,,12953,92
+ogc002104,joannes-damascenus.de-sacris-jejuniis,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,De Sacris Jejuniis,Byzantine,,2456,13
+ogc002106,joannes-damascenus.disputatio-christiani-et-saraceni-dub,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,Disputatio Christiani Et Saraceni [Dub.],Byzantine,,1413,10
+ogc002107,joannes-damascenus.epistula-de-hymno-trisagio,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,Epistula De Hymno Trisagio,Byzantine,,4285,23
+ogc002108,joannes-damascenus.institutio-elementaris,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,Institutio Elementaris,Byzantine,,1837,15
+ogc002109,joannes-damascenus.oratio-de-his-qui-in-fide-dormierunt-sp,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,Oratio De His Qui In Fide Dormierunt [Sp.],Byzantine,,4979,44
+ogc002111,joannes-damascenus.quid-est-homo-fragmentum-dub,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,Quid Est Homo? (Fragmentum) [Dub.],Byzantine,,1093,7
+ogc002112,joannes-damascenus.sacra-parallela-recensiones-secundum-alphabeti-litteras-dispositae,ocr,PD,migne-ocr-qwen36,Joannes Damascenus,"Sacra Parallela (Recensiones Secundum Alphabeti Litteras Dispositae, Quae Tres Libros Conflant) (Fragmenta E Cod. Vat. Gr. 1236)",Byzantine,,109189,837
+ogc002129,joannes-tzetzes.tzetzes-historiae-kiessling,ocr,PD,qwen36-tzetzes_historiae_kiessling,Joannes Tzetzes,tzetzes_historiae_kiessling,Byzantine,,99525,1190
+ogc002519,nicephorus-blemmydes.aper-xrh-zei-h-parou-sa-kataskeuh-fort-auctore,ocr,PD,qwen36-berthelot_alchimistes_grec,Nicephorus Blemmydes,"Ἅπερ χρῄζει ἡ παροῦσα κατασκευή (Fort. Auctore Nicephoro Blemmyde Alio) (E Cod. Paris. B.N. Gr. 2509, Fol. 139R)",Byzantine,,318,4
+ogc002520,nicephorus-blemmydes.nikhfo-rou-tou-blemmu-dou-peri-th-s-xrusopoii-as-fort,ocr,PD,qwen36-berthelot_alchimistes_grec,Nicephorus Blemmydes,"Νικηφόρου τοῦ Βλεμμύδου περὶ τῆς χρυσοποιίας (Fort. Auctore Nicephoro Blemmyde Alio) (E Cod. Paris. B.N. Gr. 2509, Fol. 137R)",Byzantine,,1581,18
+ogc002690,paulus-silentiarius.descriptio-sanctae-sophiae,ocr,PD,qwen36-paulsilent_descriptio_bekker,Paulus Silentiarius,Descriptio Sanctae Sophiae,Byzantine,,44937,446
+ogc003464,theognostus.canones-sive-de-orthographia,ocr,PD,qwen36-theognostus_canones_cramer-masked,Theognostus,Canones Sive De Orthographia,Byzantine,,138627,1536
+ogc003480,theophylactus-simocatta.epistulae,ocr,PD,migne-ocr-qwen36,Theophylactus Simocatta,Epistulae,Byzantine,,7563,69
+ogc001196,elias-cretensis.commentarii-in-sancti-gregorii-nazianzeni-orationes-xix,ocr,PD,migne-ocr-qwen36,elias-cretensis,Commentarii in sancti Gregorii Nazianzeni orationes xix,Uncertain,Christian,38577,339
+ogc003933,nicolaus-rhetoric.progymnasmata-walz-i-263,ocr,PD,qwen36-walz_rhetores_v1,Nicolaus,"Progymnasmata (paradigmata, Walz I 263-420)",Uncertain,Oratory,36229,210
+ogc003905,anonymi-in-hermogenis-de-ideis.scholia-walz-vii-863,ocr,PD,qwen36-walz_rhetores_v7pt2,anonymi-in-hermogenis-de-ideis,,Uncertain,Scholia,57540,500
+ogc003906,anonymi-in-hermogenis-de-inventione.scholia-walz-vii-697,ocr,PD,qwen36-walz_rhetores_v7pt2,anonymi-in-hermogenis-de-inventione,,Uncertain,Scholia,42921,321
+ogc003848,anonymi-in-hermogenis-de-statibus.scholia-eis-tas-hermogenous-staseis,ocr,PD,migne-ocr-qwen36,anonymi-in-hermogenis-de-statibus,Anonymou scholia eis tas Hermogenous staseis,Uncertain,Scholia,144422,910
+ogc003852,georgius-diaeretes.scholia-eis-to-peri-eureseos-hermogenous,ocr,PD,migne-ocr-qwen36,georgius-diaeretes,,Uncertain,Scholia,8336,58
+ogc003856,joannes-siceliota.scholia-eis-tas-ideas-tou-hermogenous,ocr,PD,migne-ocr-qwen36,joannes-siceliota,,Uncertain,Scholia,104976,756
+ogc003138,scholia-in-aelium-aristidem.scholia-in-aelium-aristidem-scholia-vetera,ocr,PD,qwen36-scholia_aristidem_frommel1826-masked,Scholia In Aelium Aristidem,Scholia In Aelium Aristidem (Scholia Vetera),Uncertain,Scholia,111323,1188
+ogc003139,scholia-in-aeschinem.scholia-in-aeschinem-scholia-vetera,ocr,PD,qwen36-schol_aeschin_dindorf,Scholia In Aeschinem,Scholia In Aeschinem (Scholia Vetera),Uncertain,Scholia,25560,267
+ogc003140,scholia-in-aeschylum.scholia-in-aeschylum-scholia-vetera,ocr,PD,qwen36-scholia_aeschylum_depauw_stanley-singlecol,Scholia In Aeschylum,Scholia In Aeschylum (Scholia Vetera),Uncertain,Scholia,116896,1060
+ogc003141,scholia-in-apollonium-rhodium.scholia-in-apollonii-rhodii-argonautica-scholia-vetera,ocr,PD,qwen36-scholia_apollonius_schaefer-masked,Scholia In Apollonium Rhodium,Scholia In Apollonii Rhodii Argonautica (Scholia Vetera),Uncertain,Scholia,119367,1319
+ogc003950,scholia-in-aristophanem.andronicus-poet-order-dubner-1855,ocr,PD,dubner-1855-collated,Scholia In Aristophanem,Ἀνδρονίκου Περὶ τάξεως ποιητῶν (Dübner 1855 source witness),Uncertain,Scholia,144,1
+ogc003162,scholia-in-hesiodum.scholia-in-opera-et-dies-scholia-vetera,ocr,PD,qwen36-scholia_hesiod_gaisford-masked,Scholia In Hesiodum,Scholia In Opera Et Dies (Scholia Vetera),Uncertain,Scholia,174265,1823
+ogc003167,scholia-in-lycophronem.scholia-in-lycophronem-scholia-vetera-et-recentiora-partim-isaac-et,ocr,PD,qwen36-schol_lycophron_scheer2-masked,Scholia In Lycophronem,Scholia In Lycophronem (Scholia Vetera Et Recentiora Partim Isaac Et Joannis Tzetzae),Uncertain,Scholia,107088,1133
+ogc003170,scholia-in-oppianum.scholia-et-glossae-in-cynegetica-scholia-vetera-et-recentiora,ocr,PD,qwen36-scholia_oppianum_bussemaker_didot-masked,Scholia In Oppianum,Scholia Et Glossae In Cynegetica (Scholia Vetera Et Recentiora),Uncertain,Scholia,5989,72
+ogc003624,scholia-in-oppianum.scholia-et-glossae-in-halieutica-scholia-vetera-et-recentiora,ocr,PD,qwen36-scholia_oppianum_bussemaker_didot-masked,Scholia In Oppianum,Scholia Et Glossae In Halieutica (Scholia Vetera Et Recentiora),Uncertain,Scholia,64952,657
+ogc003173,scholia-in-theocritum.scholia-vetera-et-recentiora,ocr,PD,qwen36-scholia_oppianum_bussemaker_didot-masked,Scholia In Theocritum,Scholia vetera et recentiora,Uncertain,Scholia,90832,839
+ogc003945,alexius-studites.decreta-additamentum,greek_library,CC-BY-SA-4.0,greek-library-ficker-1911,Alexius Studites,Decreta Alexii patriarchae (additamentum),Uncertain,,3495,14
+ogc000199,anacreontea.anacreontea,ocr,PD,bergk-plg3-ocr-frag,Anacreontea,Anacreontea,Uncertain,,5644,37
+ogc003909,anonymi-in-artem-rhetoricam.eisagoge-scholion-eis-ta-prolegomena-tes-hermogenous-rhetorikes,ocr,PD,qwen36-walz_rhetores_v4,anonymi-in-artem-rhetoricam,,Uncertain,,9232,51
+ogc003845,anonymi-in-hermogenis-de-statibus.hetera-prolegomena-ton-staseon,ocr,PD,migne-ocr-qwen36,anonymi-in-hermogenis-de-statibus,,Uncertain,,600,3
+ogc003846,anonymi-in-hermogenis-de-statibus.prolegomena-ton-staseon-walz-i,ocr,PD,migne-ocr-qwen36,anonymi-in-hermogenis-de-statibus,,Uncertain,,7511,46
+ogc003847,anonymi-in-hermogenis-de-statibus.prolegomena-ton-staseon-walz-ii,ocr,PD,migne-ocr-qwen36,anonymi-in-hermogenis-de-statibus,,Uncertain,,3365,16
+ogc003946,anonymous.p-herc-1026,dclp,CC-BY-3.0,dclp63141-35b5e227,Anonymous,Ethical/epistemological fragment from an Epicurean treatise,Uncertain,,283,4
+ogc003963,biographi-anonymi.antiphon-anonymous-westermann,ocr,PD,westermann-1845-source-scoped,Anonymous,Genus Antiphontis (Westermann),Uncertain,,237,2
+ogc003965,biographi-anonymi.aristophanes-anonymous-westermann,ocr,PD,westermann-1845-source-scoped,Anonymous,Vita Aristophanis (Westermann anonymous life),Uncertain,,638,5
+ogc003968,biographi-anonymi.isaeus-anonymous-westermann,ocr,PD,westermann-1845-source-scoped,Anonymous,Genus Isaei (Westermann),Uncertain,,312,2
+ogc003971,biographi-anonymi.thucydides-anonymous-westermann,ocr,PD,westermann-1845-source-scoped,Anonymous,Vita Thucydidis (Westermann anonymous life),Uncertain,,766,4
+ogc000586,atridarum-reditus.fragmentum,ocr,PD,qwen36-antimachus_kinkel_egf1-ocr,Atridarum Reditus,Fragmentum,Uncertain,,5,1
+ogc003866,castor-rhetor.peri-metron-rhetorikon,ocr,PD,migne-ocr-qwen36,castor-rhetor,,Uncertain,,2419,21
+ogc003878,cocondrius.peri-tropon,ocr,PD,migne-ocr-qwen36,cocondrius,,Uncertain,,2478,26
+ogc003972,constantinus-manasses.oppian-manasses-westermann,ocr,PD,westermann-1845-source-scoped,Constantinus Manasses,Genus Oppiani (political verses),Uncertain,,353,4
+ogc000894,cosmas-hieromonachus.ermhnei-th-s-e-pisth-mhs-th-s-xrusopoii-as-i-eromona-xou-tou,ocr,PD,qwen36-berthelot_alchimistes_grec,Cosmas Hieromonachus,"Ἑρμηνεία τῆς ἐπιστήμης τῆς χρυσοποιίας ἱερομονάχου τοῦ Κοσμᾶ (E Cod. Paris. B.N. Gr. 2327, Fol. 159R)",Uncertain,,1176,10
+ogc000927,cypria.cypria-fragmenta,ocr,PD,qwen36-panyassis_kinkel_egf-ocr,Cypria,Cypria (Fragmenta),Uncertain,,2643,30
+ogc001120,diogenes-smyrnaeus.testimonium,ocr,PD,qwen36-nausiphanes_diels_fvs2,Diogenes,Testimonium,Uncertain,,24,1
+ogc003974,eustathius-thessalonicensis.pindar-eustathius-westermann,ocr,PD,westermann-1845-source-scoped,Eustathius,Prologue to the Pindar commentary (excerpt),Uncertain,,1460,10
+ogc001389,fragmenta-alchemica.h-gwgh-e-cod-venet-marc-299-101r,ocr,PD,qwen36-berthelot_alchimistes_grec,Fragmenta Alchemica,"Ἡ ἀγωγή (E Cod. Venet. Marc. 299, 101R)",Uncertain,,27,1
+ogc001418,fragmenta-alchemica.ti-s-h-th-s-koma-rews-su-nqesis-e-cod-venet-marc-299,ocr,PD,qwen36-berthelot_alchimistes_grec,Fragmenta Alchemica,"Τίς ἡ τῆς κομάρεως σύνθεσις (E Cod. Venet. Marc. 299, Fol. 128R)",Uncertain,,28,1
+ogc001419,fragmenta-alchemica.ti-s-h-tou-me-lanos-chri-ou-kataskeuh-e-cod-venet-marc,ocr,PD,qwen36-berthelot_alchimistes_grec,Fragmenta Alchemica,"Τίς ἡ τοῦ μέλανος ξηρίου κατασκευή (E Cod. Venet. Marc. 299, Fol. 128R)",Uncertain,,71,1
+ogc001537,geoponica.geoponica,ocr,PD,qwen36-geoponica_beckh,Geoponica,Geoponica,Uncertain,,120086,1104
+ogc003880,georgius-choeroboscus.peri-tropon-poietikon,ocr,PD,migne-ocr-qwen36,Georgius Choeroboscus,,Uncertain,,3159,30
+ogc003894,georgius-pachymeres.progymnasmata,ocr,PD,qwen36-walz_rhetores_v1,Georgius Pachymeres,,Uncertain,,11026,71
+ogc003853,georgius-gemistus-pletho.syntome-peri-tinon-meron-tes-rhetorikes,ocr,PD,migne-ocr-qwen36,georgius-gemistus-pletho,,Uncertain,,2864,27
+ogc003907,gregorius-corinthius.exegesis-in-peri-methodou-deinotetos,ocr,PD,qwen36-walz_rhetores_v7pt2,gregorius-corinthius,,Uncertain,,60982,468
+ogc001742,hexapla-anonymi.lectiones,ocr,PD,qwen36-field-hexapla-greek,hexapla-anonymi,,Uncertain,,1821,23
+ogc001749,hierotheus-alchemy.ieroqe-ou-peri-th-s-i-era-s-te-xnhs-e-cod-paris-b-n-gr,ocr,PD,qwen36-berthelot_alchimistes_grec,Hierotheus,"Ἱεροθέου περὶ τῆς ἱερᾶς τέχνης (E Cod. Paris. B.N. Gr. 2249, Fol. 94R)",Uncertain,,371,3
+ogc001944,joannes-archiereus.iwa-nnou-rxiere-ws-tou-e-n-ebeigi-peri-th-s-qei-as-te-xnhs,ocr,PD,qwen36-berthelot_alchimistes_grec,Joannes Archiereus,"Ἰωάννου ἀρχιερέως τοῦ ἐν Ἐβειγίᾳ περὶ τῆς θείας τέχνης (E Cod. Paris. B.N. Gr. 2327, Fol. 243R)",Uncertain,,1259,9
+ogc003867,joannes-tzetzes.epitome-rhetorikes,ocr,PD,migne-ocr-qwen36,Joannes Tzetzes,,Uncertain,,3450,34
+ogc003888,joannes-doxopatres.rhetorikai-homiliai-eis-ta-progymnasmata,ocr,PD,migne-ocr-qwen36,joannes-doxopatres,,Uncertain,,121322,650
+ogc003855,joannes-siceliota.exegesis-eis-tas-ideas-prolegomena,ocr,PD,migne-ocr-qwen36,joannes-siceliota,,Uncertain,,6005,33
+ogc003868,josephus-rhacendyta.synopsis-rhetorikes,ocr,PD,migne-ocr-qwen36,josephus-rhacendyta,,Uncertain,,23914,129
+ogc002398,mantissa-proverbiorum.mantissa-proverbiorum,ocr,PD,qwen36-mantissa_proverbiorum_paroemiogr2-masked,Mantissa Proverbiorum,Mantissa Proverbiorum,Uncertain,,167250,1945
+ogc003869,michael-psellus.peri-rhetorikes,ocr,PD,migne-ocr-qwen36,Michael Psellus,,Uncertain,,3564,42
+ogc003903,michael-psellus.synopsis-ton-rhetorikon-meron,ocr,PD,qwen36-walz_rhetores_v5,Michael Psellus,,Uncertain,,1136,5
+ogc003895,nicephorus-basilaces.progymnasmata,ocr,PD,qwen36-walz_rhetores_v1,nicephorus-basilaces,,Uncertain,,25118,143
+ogc003644,pancrates-epigram.fragmenta,ocr,PD,qwen36-oxyrhynchuspapyr08gren,Pancrates,Fragmenta,Uncertain,,157,2
+ogc002687,patrocles.fragmenta,ocr,PD,qwen36-nauck_tgf_1889-ocr,patrocles,Fragmenta,Uncertain,,131,2
+ogc002772,philodamus.paean-in-dionysum,ocr,PD,qwen36-limenius_delphic_fairbanks-ocr,Philodamus,Paean In Dionysum,Uncertain,,658,8
+ogc002780,philosophus-anonymus.anepigra-fou-filoso-fou-kata-kolouqi-xrh-sews-e-mfai-non,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Anonymus,"Ἀνεπιγράφου φιλοσόφου κατὰ ἀκολουθίαν χρήσεως ἐμφαῖνον τὸ τῆς χρυσοποιίας συνεπτυγμένον σὺν θεῷ (E Cod. Venet. Marc. 299, Fol.79R)",Uncertain,,3004,28
+ogc002781,philosophus-anonymus.anepigra-fou-filoso-fou-peri-qei-ou-u-datos-th-s-leukw-sews,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Anonymus,"Ἀνεπιγράφου φιλοσόφου περὶ θείου ὕδατος τῆς λευκώσεως (E Cod. Venet. Marc. 299, Fol. 78R)",Uncertain,,830,7
+ogc002782,philosophus-anonymus.anepigra-fou-filoso-fou-peri-th-s-qei-as-kai-i-era-s-te-xnhs,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Anonymus,"Ἀνεπιγράφου φιλοσόφου περὶ τῆς θείας καὶ ἱερᾶς τέχνης φιλοσόφων (E Codd. Venet. Marc. 299, Fol. 181R Paris. B.N. Gr. 2329,Fol. 180V)",Uncertain,,2857,23
+ogc002783,philosophus-christianus.anti-qesis-le-gousa-o-ti-qei-on-u-dwr-e-n-e-sti-tw-ei-dei,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Ἀντίθεσις λέγουσα ὅτι τὸ θεῖον ὕδωρ ἕν ἐστι τῷ εἴδει καὶ ἡ λύσις αὐτῆς (E Cod. Venet. Marc. 299, Fol. 119R)",Uncertain,,466,4
+ogc002784,philosophus-christianus.apori-e-n-bu-ssaion-u-dwr-e-n-tw-riqmw-deiknu-ein,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Ἀπορία. Τὸ ἓν ἀβύσσαιον ὕδωρ ἐν τῷ ἀριθμῷ δεικνύειν ἐθέλουσα ἡ τούτου ἐπίλυσις (E Cod. Venet. Marc. 299, Fol. 120R)",Uncertain,,431,5
+ogc002785,philosophus-christianus.h-tou-muqikou-u-datos-poi-hsis-e-cod-venet-marc-299,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Ἡ τοῦ μυθικοῦ ὕδατος ποίησις (E Cod. Venet. Marc. 299, Fol. 102R)",Uncertain,,857,7
+ogc002786,philosophus-christianus.oti-tetraxw-s-diairoume-nhs-th-s-u-lhs-dia-foroi-pogi-nontai,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Ὅτι τετραχῶς διαιρουμένης τῆς ὕλης, διάφοροι ἀπογίνονται τῶν ποιήσεων αἱ τάξεις (E Cod. Venet. Marc. 299, Fol. 121V)",Uncertain,,219,3
+ogc002787,philosophus-christianus.po-sai-ei-si-n-ai-kat-ei-dos-kai-ge-nos-diaforai-tw-n-poih-sewn,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Πόσαι εἰσὶν αἱ κατ’ εἶδος καὶ γένος διαφοραὶ τῶν ποιήσεων (E Cod. Venet. Marc. 299, Fol. 122R)",Uncertain,,916,9
+ogc002788,philosophus-christianus.pw-s-dei-noei-n-diafora-s-tw-n-poih-sewn-kai-sxh-masi-gewmetrikoi-s,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Πῶς δεῖ νοεῖν διαφορὰς τῶν ποιήσεων καὶ σχήμασι γεωμετρικοῖς (E Cod. Venet. Marc. 299, Fol. 124R)",Uncertain,,243,2
+ogc002789,philosophus-christianus.ti-s-h-e-n-pokru-fois-tw-n-palaiw-n-e-kdidome-nh-ta-cis-e,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τίς ἡ ἐν ἀποκρύφοις τῶν παλαιῶν ἐκδιδομένη τάξις (E Cod. Venet. Marc. 299, Fol. 124V)",Uncertain,,1408,15
+ogc002790,philosophus-christianus.ti-s-h-kaqo-lou-tou-u-datos-oi-konomi-e-cod-venet,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τίς ἡ καθόλου τοῦ ὕδατος οἰκονομία (E Cod. Venet. Marc. 299, Fol. 102R)",Uncertain,,37,1
+ogc002791,philosophus-christianus.ti-s-h-tw-n-rxai-wn-diafwni-e-cod-venet-marc-299,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τίς ἡ τῶν ἀρχαίων διαφωνία (E Cod. Venet. Marc. 299, Fol. 101V)",Uncertain,,263,3
+ogc002792,philosophus-christianus.tou-xristianou-peri-eu-staqei-as-tou-xrusou-e-cod,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τοῦ Χριστιανοῦ περὶ εὐσταθείας τοῦ χρυσοῦ (E Cod. Venet. Marc. 299, Fol. 110R)",Uncertain,,949,7
+ogc002793,philosophus-christianus.tou-xristianou-peri-tou-qei-ou-u-datos-e-cod-venet,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τοῦ Χριστιανοῦ περὶ τοῦ θείου ὕδατος (E Cod. Venet. Marc. 299, Fol. 101R)",Uncertain,,134,2
+ogc002794,philosophus-christianus.tou-xristianou-su-noyis-ti-s-h-ai-ti-th-s-prokeime-nhs,ocr,PD,qwen36-berthelot_alchimistes_grec,Philosophus Christianus,"Τοῦ Χριστιανοῦ σύνοψις. τίς ἡ αἰτία τῆς προκειμένης συγγραφῆς (E Cod. Venet. Marc. 299, Fol. 121R)",Uncertain,,85,1
+ogc003418,themison.fragmentum,ocr,PD,qwen36-socrates_hist_fhg4,Themison,Fragmentum,Uncertain,,2,1
+ogc003979,thomas-magister.aristophanes-thomas-westermann,ocr,PD,westermann-1845-source-scoped,Thomas Magister,Synopsis vitae Aristophanis,Uncertain,,165,2
+ogc003519,titanomachia.titanomachia-fragmenta,ocr,PD,qwen36-panyassis_kinkel_egf-ocr,Titanomachia,Titanomachia (Fragmenta),Uncertain,,452,6
+ogc003663,tlg1595.tlg120,ocr,PD,qwen36-sitzungsbericht308klasgoog,tlg1595,De morte liber IV,Uncertain,,5107,57
+ogc003664,tlg4049.tlg001,ocr,PD,qwen36-thomaemagistrisi00thomuoft,tlg4049,Ecloga nominum et verborum Atticorum,Uncertain,,77154,829
+ogc003665,tlg4075.tlg001,ocr,PD,qwen36-marinus-bub,tlg4075,Vita Procli,Uncertain,,21480,198
+ogc000829,cogByz.chronikon_tou_moreos,byzantine_vernacular,"Public domain (14th century text, Kalonaros 1940 edition)",kalonaros-1940,Anonymous,Chronicle of the Morea,Byzantine,,73293,878
+ogc000830,cogByz.digenes_akritas_escorial,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,"Digenes Akritas (Escorial manuscript, excerpt)",Byzantine,,801,10
+ogc000831,cogByz.digenes_death,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,Death of Digenes (folk ballads),Byzantine,,393,5
+ogc000833,cogByz.gadarou_lykou_aloupous,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,"Tale of the Donkey, Wolf, and Fox",Byzantine,,4296,52
+ogc000834,cogByz.paidiophrastos,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,Paidiophrastos Diegesis (Tale of the Quadrupeds),Byzantine,,7961,96
+ogc000835,cogByz.peri_gerontos,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,Peri Gerontos (About the Old Man Marrying a Girl),Byzantine,,1627,20
+ogc000836,cogByz.porikologos,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,"Porikologos (Fruit Parliament, two versions)",Byzantine,,1310,10
+ogc000837,cogByz.poulologos,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Anonymous,Poulologos (Bird Parliament),Byzantine,,4969,60
+ogc000828,cogByz.apokopos_bergadi,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Bergadis,Apokopos (Legrand 1881 edition),Byzantine,,4782,57
+ogc000838,cogByz.ptochoprodromika,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Theodore Prodromos,Ptochoprodromika (selection),Byzantine,,371,5
+ogc000832,cogByz.erotokritos,byzantine_vernacular,Public domain / CC BY-SA 4.0 (Wikisource),wikisource,Vitsentzos Kornaros,Erotokritos,Byzantine,,83543,997
