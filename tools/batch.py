@@ -167,18 +167,18 @@ def cmd_assemble(a):
         units += u
     path = zh_path(r["period"], r["author_slug"], a.wid)
     commit = [l.split("=", 1)[1] for l in (ROOT / "source.lock").read_text().splitlines()
-              if l.startswith("commit=")][0][:7]
+              if l.startswith("ogc_commit=" if a.wid.startswith("ogc") else "commit=")][0][:7]
     old_meta, old_units = zh.load(path) if path.exists() else ({}, [])
     if old_units:
         # 已组装（可能已审校）的单元不覆盖，只接上新译的部分
-        last = max(b for _, b, _ in old_units)
-        units = old_units + [u for u in units if u[0] > last]
+        done = {n for x, y, _ in old_units for n in range(x, y + 1)}
+        units = sorted(old_units + [u for u in units if not done.intersection(range(u[0], u[1] + 1))])
     meta = {"eul_wid": a.wid, "title_zh": a.title_zh or old_meta.get("title_zh", ""),
             "author_zh": a.author_zh or old_meta.get("author_zh", ""), "source_commit": commit,
             "status": a.status, "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"
             if a.status == "reviewed" else ""}
     meta = {k: v for k, v in meta.items() if v}
-    if scholia_note(a.wid, "translate"):
+    if scholia_note(a.wid, "translate") or r["domain"] == "Lexicography":
         meta["keep_greek"] = "yes"
     import punct
     units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
@@ -235,9 +235,21 @@ def cmd_review_prompts(a):
     json.dump(res, sys.stdout, ensure_ascii=False, indent=1)
 
 
+# 辞书、语法、集注类作者：保留希腊词头（体例见 tools/prompts/lexicon.md）
+LEXICA = {"taq", "tjc", "tme", "tmo", "uua", "tem", "vdq", "slq", "tqk", "vtk", "uhi", "voa", "rzi", "vtu"}
+
+
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
-    if man(wid)["domain"] != "Scholia" and not wid.startswith("cto-"):
+    if wid.startswith("qnq-"):
+        return "\n" + (ROOT / "tools/prompts/grammar.md").read_text(encoding="utf-8")
+    if wid in ("yem-aa", "xia-aa", "xie-aa", "xib-aa"):
+        return "\n" + (ROOT / "tools/prompts/lexicon-etym.md").read_text(encoding="utf-8")
+    if wid.split("-")[0] in LEXICA:
+        return "\n" + (ROOT / "tools/prompts/lexicon.md").read_text(encoding="utf-8")
+    if man(wid)["domain"] in ("Grammar", "Lexicography"):
+        return "\n词条和被讨论的希腊语词保留原文，只译释义与叙述部分。\n"
+    if man(wid)["domain"] != "Scholia" and not wid.startswith(("cto-", "xpw-")):
         return ""
     t = (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
     return "\n" + t

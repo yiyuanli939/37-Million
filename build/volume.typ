@@ -153,7 +153,14 @@
 + 原文中的整理者符号（如 [ ] 〈 〉 † 等）照录原文，不作改动。
 
 == 底本
+#if data.at("extra_sources", default: none) == none [
 希腊原文取自 Eulogikon 开放语料（#link("https://github.com/eulogikon/ancient-greek-texts")），固定提交 #raw(data.source_commit)。原文为公有领域（Public Domain Mark 1.0），Eulogikon 项目的元数据以 CC0 发布。本卷未改动希腊原文；原文可疑之处见审校记录。
+] else [
+本卷希腊原文取自 Open Greek Corpus 开放语料（#link("https://github.com/open-greek/open-greek-corpus")），固定提交 #raw(data.extra_commit)。原文均为古代或中世纪作品；数字版本按各自许可使用，须署名的在此署名，CC BY-SA 部分的希腊文以同一许可分享。本卷未改动希腊文字，仅合并或切分段落；原文由 OCR 识别的部分可能有误，可疑之处见审校记录。
+
+#for line in data.extra_sources [- #line
+]
+]
 
 == 翻译与审校声明
 本卷译文由人工智能（Claude）直接从希腊原文译出，并由另一独立的人工智能审校流程逐单元复核#if data.human_reviewed [；其中部分内容经过人工校订，已在各篇篇首注明]。#if not data.human_reviewed [本卷*未经人工校订*。] 译文未参照任何受版权保护的现代中译本。欢迎指正：#link("https://github.com/yiyuanli939/37-Million/issues")。

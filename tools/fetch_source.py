@@ -59,6 +59,13 @@ def main():
     ap.add_argument("wids", nargs="*")
     ap.add_argument("--all", action="store_true")
     a = ap.parse_args()
+    extra = [w for w in a.wids if w.startswith("ogc")]
+    if extra:
+        import extra_source
+        extra_source.fetch(extra)
+        a.wids = [w for w in a.wids if not w.startswith("ogc")]
+        if not a.wids and not a.all:
+            return
     commit = lock()
     ensure_clone(commit)
     git("sparse-checkout", "init", "--no-cone")
