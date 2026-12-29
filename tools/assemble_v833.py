@@ -25,6 +25,10 @@ for vid in sys.argv[1:]:
             subprocess.run([sys.executable, str(ROOT / "tools/batch.py"), *cmd], check=True,
                            stdout=subprocess.DEVNULL)
         path = zh_path(man[wid]["period"], man[wid]["author_slug"], wid)
+        if wid in ("ogc003146", "ogc003165", "ogc003166", "ogc003168", "ogc003169"):
+            t = path.read_text(encoding="utf-8")  # 古注：词头与被讨论的希腊词按例保留
+            if "keep_greek: yes" not in t:
+                path.write_text(t.replace("\nstatus:", "\nkeep_greek: yes\nstatus:", 1), encoding="utf-8")
         rv = path.with_name(f"{wid}.review.md")
         text = rv.read_text(encoding="utf-8")
         for p in segs:
