@@ -8,7 +8,11 @@ Claude-Session: https://claude.ai/code/session_01CbntvqGxCs6UNxicvZz2BP'
 git add texts glossary release-notes tools
 git commit -qm "译审：$*$trailer" || true
 git fetch -q origin main
-if ! git merge --no-edit -q origin/main; then echo "合并冲突"; git diff --name-only --diff-filter=U; exit 1; fi
+if ! git merge --no-edit -q origin/main; then
+  python3 tools/union_merge.py
+  if [ -n "$(git diff --name-only --diff-filter=U)" ]; then echo "合并冲突"; git diff --name-only --diff-filter=U; exit 1; fi
+  git commit -qm "合并 main$trailer"
+fi
 for v in "$@"; do grep -qx "$v" releases.txt || echo "$v" >> releases.txt; done
 git add releases.txt
 git commit -qm "$* 排入发布队列$trailer"
