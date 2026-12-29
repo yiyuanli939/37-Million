@@ -132,7 +132,8 @@ def table(refs):
         for a, b, full in merge({n: x[0] for n, x in found[wid].items()}):
             vol = "、".join(v for v, parts in vols if any(w == wid and a <= hi and b >= lo for w, lo, hi in parts))
             branches = sorted(set().union(*(found[wid][n][1] for n in range(a, b + 1))))
-            path = parse_greek.path_for(wid).relative_to(parse_greek.SRC)
+            f = parse_greek.path_for(wid)
+            path = f.relative_to(parse_greek.SRC if f.is_relative_to(parse_greek.SRC) else ROOT)
             rows.append({"volume": vol, "author": meta.get("author_zh", r["author_en"]), "author_en": r["author_en"],
                          "title": meta.get("title_zh", r["work_en"]), "title_grc": r["work_grc"], "eul_wid": wid,
                          "units": units_ref(a, b), "count": b - a + 1,

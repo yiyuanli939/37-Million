@@ -167,7 +167,7 @@ def cmd_assemble(a):
         units += u
     path = zh_path(r["period"], r["author_slug"], a.wid)
     commit = [l.split("=", 1)[1] for l in (ROOT / "source.lock").read_text().splitlines()
-              if l.startswith("commit=")][0][:7]
+              if l.startswith("ogc_commit=" if a.wid.startswith("ogc") else "commit=")][0][:7]
     old_meta, old_units = zh.load(path) if path.exists() else ({}, [])
     if old_units:
         # 已组装（可能已审校）的单元不覆盖，只接上新译的部分
