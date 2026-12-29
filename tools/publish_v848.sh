@@ -9,7 +9,11 @@ Claude-Session: https://claude.ai/code/session_01CbntvtY58kYF5i9o6BQpRv'
 git add texts glossary release-notes tools
 git commit -qm "$msg$trailer" || true
 git fetch -q origin main
-if ! git merge --no-edit -q origin/main; then echo "合并冲突，需手工处理"; exit 1; fi
+if ! git merge --no-edit -q origin/main; then
+  sh tools/merge_main.sh; git add glossary/names.tsv releases.txt
+  [ -z "$(git ls-files -u)" ] || { git ls-files -u; exit 1; }
+  git commit -qm "合并 origin/main$trailer"
+fi
 for v in "$@"; do grep -qx "$v" releases.txt || echo "$v" >> releases.txt; done
 git add releases.txt
 git commit -qm "$* 排入发布队列$trailer"
