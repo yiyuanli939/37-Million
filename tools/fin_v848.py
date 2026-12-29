@@ -19,7 +19,7 @@ for vid in sys.argv[1:]:
         for a, b, t in units_in:
             if "暂缺译文" in t:
                 om.append(f"《{meta['title_zh']}》@{a}（暂缺译文）")
-            elif "从略" in t:
+            elif "本书从略" in t or "〔从略〕" in t or "此处从略" in t:
                 om.append(f"《{meta['title_zh']}》@{a}")
                 body = "\n".join(l for l in t.split("\n") if not l.startswith("> "))
                 if "本书从略。〕" not in body and not any(c[0] == wid and c[1] == a for c in cuts):
