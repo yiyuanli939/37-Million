@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import (GROUP_ZH, MANIFEST, PERIOD_ZH, ROOT, VOLUMES, parse_parts, read_csv, zh_path)
 import omissions
 import parse_greek
+import extra_source
 import pieces
 import zh
 
@@ -1351,6 +1352,10 @@ NUM = "〇一二三四五六七八九十"
 
 
 def zh_num(n):
+    if n >= 100:
+        h, r = divmod(n, 100)
+        tail = "" if not r else ("〇" + NUM[r] if r < 10 else ("一" + zh_num(r) if r < 20 else zh_num(r)))
+        return NUM[h] + "百" + tail
     if n <= 10:
         return NUM[n]
     if n < 20:
@@ -1684,14 +1689,18 @@ def short_label(label):
 
 def volume_titles():
     vols = read_csv(VOLUMES)
+    # 扩充部分（V0713 起）单独编号，不改变已发布各卷的标题
+    ext = lambda v: int(v["volume"][1:]) > 712
     seen, total = {}, {}
     for v in vols:
-        total[(v["period"], v["group"])] = total.get((v["period"], v["group"]), 0) + 1
+        k = (v["period"], v["group"], ext(v))
+        total[k] = total.get(k, 0) + 1
     out = {}
     for v in vols:
-        key = (v["period"], v["group"])
+        key = (v["period"], v["group"], ext(v))
         seen[key] = seen.get(key, 0) + 1
         base = f"{PERIOD_ZH[v['period']]}时期·{GROUP_ZH.get(v['group'], v['group'])}"
+        base += "·扩充" if ext(v) else ""
         auto = base + (f"（{zh_num(seen[key])}）" if total[key] > 1 else "")
         out[v["volume"]] = v["title"] or auto
     return out
@@ -1833,9 +1842,17 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
     index = sorted(entries.values(), key=lambda e: e["zh"].encode("gb18030"))
     for e in index:
         e["grc"] = "、".join(e["grc"][:3])
+    ext = [w["eul_wid"] for w in works if w["eul_wid"].startswith("ogc")]
     data = {"volume": vid, "title": title, "series": SERIES, "period_zh": PERIOD_ZH[v["period"]],
             "source_commit": commit, "license": LICENSE, "works": works,
             "index": index, "human_reviewed": "human-reviewed" in statuses}
+    if ext:
+        meta_x = extra_source.rows()
+        data["extra_commit"] = [l.split("=", 1)[1] for l in (ROOT / "source.lock").read_text().splitlines()
+                                if l.startswith("ogc_commit=")][0]
+        data["extra_sources"] = [
+            f"{w['title_zh']}（{w['title_en']}）：{meta_x[w['eul_wid']]['source']}，版本 {meta_x[w['eul_wid']]['edition']}，"
+            f"{meta_x[w['eul_wid']]['license']}" for w in works if w["eul_wid"] in meta_x]
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     dpath = ROOT / "build" / f".{vid}.json"
