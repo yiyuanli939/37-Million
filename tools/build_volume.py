@@ -1318,21 +1318,27 @@ for _f in sorted(Path(__file__).parent.glob("cuts-*.json")):
 
 
 # 底本里希腊文与古拉丁译文混排的作品：拉丁译文不属希腊原文，排版时滤去（只收原本的希腊语文字）
-GREEK_ONLY = {"ogc002652"}
+GREEK_ONLY = {"ogc002652", "ogc002103", "ogc002104", "ogc002106", "ogc002107", "ogc002108", "ogc002109", "ogc002111",
+              "ogc002112", "ogc002129", "ogc002519", "ogc002520", "ogc002690", "ogc003464", "ogc003480", "ogc001196",
+              "ogc003933", "ogc003905", "ogc003906", "ogc003848", "ogc003852", "ogc003856", "ogc003138", "ogc003139"}
 
 
 def drop_latin(text):
-    """删去不含希腊字母的拉丁词和夹在其间的标点、数字；希腊词原样保留。"""
-    out, skipping = [], False
-    for tok in text.split():
-        if re.search(r"[Ͱ-Ͽἀ-῿]", tok):
-            out.append(tok)
-            skipping = False
-        elif re.search(r"[A-Za-z]", tok):
-            skipping = True
-        elif not skipping:
-            out.append(tok)
-    return " ".join(out)
+    """删去不含希腊字母的拉丁词和夹在其间的标点、数字；希腊词原样保留，分行不变。"""
+    lines, skipping = [], False
+    for line in text.split("\n"):
+        out = []
+        for tok in line.split():
+            if re.search(r"[Ͱ-Ͽἀ-῿]", tok) or "原文从略" in tok:
+                out.append(tok)
+                skipping = False
+            elif re.search(r"[A-Za-z]", tok):
+                skipping = True
+            elif not skipping:
+                out.append(tok)
+        if out:
+            lines.append(" ".join(out))
+    return "\n".join(lines)
 
 
 def greek_of(wid, u):
