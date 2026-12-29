@@ -1312,17 +1312,18 @@ SENTENCE_CUTS = {
 
 # 按字符区间切除的从略处：tools/cuts-*.json 里 [wid, 单元, 起, 止]
 SPAN_CUTS = {}
-for _f in sorted(Path(__file__).parent.glob("cuts-*.json")):
-    for _w, _u, _i, _j in json.loads(_f.read_text(encoding="utf-8")):
-        SPAN_CUTS.setdefault((_w, _u), []).append((_i, _j))
+for _pat, _mark in (("cuts-*.json", "〔原文从略〕 "), ("nongreek-*.json", "〔非希腊文，未收〕 ")):
+    for _f in sorted(Path(__file__).parent.glob(_pat)):
+        for _w, _u, _i, _j in json.loads(_f.read_text(encoding="utf-8")):
+            SPAN_CUTS.setdefault((_w, _u), []).append((_i, _j, _mark))
 
 
 def greek_of(wid, u):
     spans = SPAN_CUTS.get((wid, u.seq))
     if spans:
         text = u.text
-        for i, j in sorted(spans, reverse=True):
-            text = text[:i] + "〔原文从略〕 " + text[j:]
+        for i, j, mark in sorted(spans, reverse=True):
+            text = text[:i] + mark + text[j:]
         return text
     cuts = SENTENCE_CUTS.get((wid, u.seq))
     return cut_text(u.text, cuts) if cuts else u.text
@@ -1850,7 +1851,8 @@ def build(vid, out_dir, allow_partial, only=None, skip_untranslated=False):
               "status_zh": STATUS_ZH.get(status, status), "verse": verse, "rows": rows,
               "omitted": [f"{omissions.span(l)}（{omissions.units_ref(x, y)}{'' if full else '，单元内部分语句'}）从略："
                           f"{omissions.REASON}" for x, y, l, full in spans]
-              + [f"@{u} 有内容从略，原文与译文均不收" for (w, u) in sorted(SPAN_CUTS) if w == wid and lo <= u <= hi]}
+              + [f"@{u} 有内容从略，原文与译文均不收" for (w, u) in sorted(SPAN_CUTS) if w == wid and lo <= u <= hi
+                          and any("从略" in m for _, _, m in SPAN_CUTS[(w, u)])]}
         works.append(wk)
         if spans:
             omitted_works.append((author_zh, work_zh, wid, spans))
