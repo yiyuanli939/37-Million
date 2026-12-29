@@ -5,6 +5,7 @@
 汇总 cuts.json 与发布说明。缺段的卷报错退出。
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -27,6 +28,17 @@ AUTHORS = {
 }
 TITLES = {"ogc000809": "克莱门讲道集（托名）"}
 CUTS = ROOT / "tools" / "cuts-V0713-V0727.json"
+
+
+# 合稿时统一的异译（圣经通行译名如哥林多、亚该亚、安提阿保留，不在此列）
+VARIANTS = {"米诺斯": "弥诺斯", "珀耳修斯": "珀尔修斯", "珀琉斯": "佩琉斯", "盖亚": "盖娅", "俄利根": "奥利金",
+            "凯撒(?!利)": "恺撒", "阿卡迪亚": "阿卡狄亚", "革利免": "克莱门", "耶和华": "主"}
+
+
+def unify(t):
+    for k, v in VARIANTS.items():
+        t = re.sub(k, v, t)
+    return t
 
 
 def seg_files(d, lo, hi, suffix):
@@ -80,7 +92,7 @@ def main(vids):
                                           if l.startswith("ogc_commit="))[:7],
                     "status": "reviewed", "translator": "Claude (AI)", "reviewer": "Claude (AI, 独立审校)"}
             import punct
-            units = [(x, y, punct.fix_quotes(t)) for x, y, t in units]
+            units = [(x, y, unify(punct.fix_quotes(t))) for x, y, t in units]
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(zh.render(meta, units), encoding="utf-8")
             rv = path.with_name(f"{wid}.review.md")
