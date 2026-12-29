@@ -6,7 +6,7 @@ v={r['volume']:r for r in csv.DictReader(open('volumes.csv'))}
 files=[]
 for p in v[vol]['parts'].split(';'):
     w=p.split('@')[0]
-    subprocess.run(['python3','tools/review_split.py','split',w,'--words','6000']+(['--from',sys.argv[3]] if len(sys.argv)>3 else []),check=True,capture_output=True)
+    subprocess.run(['python3','tools/review_split.py','split',w,'--words','6000']+(['--from',sys.argv[3]] if len(sys.argv)>3 else [])+(['--to',sys.argv[4]] if len(sys.argv)>4 else []),check=True,capture_output=True)
     src=parse_greek.load(w).units
     for f in open(f'.work/rvqueue-{w}.txt').read().split():
         s,e=map(int,re.search(r'-(\d+)-(\d+)\.md$',f).groups())
