@@ -1335,8 +1335,33 @@ def drop_latin(text):
     return " ".join(out)
 
 
+# 底本是带大段拉丁文、法文版面校注的识别本：原文栏略去连续的非希腊文校注，原处标明
+FOREIGN_NOTES = {"ogc003496", "ogc000257", "ogc001368"}
+
+
+def drop_foreign(text):
+    """把连续三个以上的非希腊文单词（其间可夹数字、标点、单个字母）换成一处标记。"""
+    out, run = [], []
+
+    def flush():
+        words = sum(1 for t in run if re.search(r"[A-Za-zÀ-ɏſ]{2}", t))
+        out.extend(["〔非希腊文校注略〕"] if words >= 3 else run)
+        run.clear()
+
+    for tok in text.split():
+        if re.search(r"[Ͱ-Ͽἀ-῿〔〕]", tok):
+            flush()
+            out.append(tok)
+        else:
+            run.append(tok)
+    flush()
+    return " ".join(out)
+
+
 def greek_of(wid, u):
     text = _greek_cut(wid, u)
+    if wid in FOREIGN_NOTES:
+        return drop_foreign(text)
     return drop_latin(text) if wid in GREEK_ONLY else text
 
 
