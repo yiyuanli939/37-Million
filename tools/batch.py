@@ -241,9 +241,9 @@ LEXICA = {"taq", "tjc", "tme", "tmo", "uua", "tem", "vdq", "slq", "tqk", "vtk", 
 
 def scholia_note(wid, stage):
     """古注的附加体例（与做 V0093 的线程约定一致）。"""
-    f = ROOT / "tools/titles-V0848-V0862.tsv"
-    if f.exists() and any(l.startswith(wid + "\t") and l.endswith("\tg") for l in f.read_text(encoding="utf-8").split("\n")):
-        return "\n" + (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
+    for f in (ROOT / "tools/titles-V0848-V0862.tsv", ROOT / "tools/titles-V0983-V0997.tsv"):
+        if f.exists() and any(l.startswith(wid + "\t") and l.endswith("\tg") for l in f.read_text(encoding="utf-8").split("\n")):
+            return "\n" + (ROOT / "tools/prompts/scholia.md").read_text(encoding="utf-8")
     if wid.startswith("qnq-"):
         return "\n" + (ROOT / "tools/prompts/grammar.md").read_text(encoding="utf-8")
     if wid in ("yem-aa", "xia-aa", "xie-aa", "xib-aa"):
