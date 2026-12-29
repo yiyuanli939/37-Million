@@ -161,6 +161,9 @@ def cmd_assemble(a):
     r = man(a.wid)
     d = WORK / a.wid
     segs = sorted(d.glob("*.zh.md"), key=lambda p: int(p.name.split("-")[0]))
+    if os.environ.get("REVIEWED_ONLY"):
+        # 跨卷作品：只组装已审校的段
+        segs = [p for p in segs if p.with_name(p.name.replace(".zh.md", ".review.md")).exists()]
     units = []
     for s in segs:
         _, u = zh.parse(s.read_text(encoding="utf-8"))
@@ -188,6 +191,11 @@ def cmd_assemble(a):
     rv = path.with_name(f"{a.wid}.review.md")
     doubts = []
     for mf in sorted(d.glob("*.meta.json"), key=lambda p: int(p.name.split("-")[0])):
+        if os.environ.get("REVIEWED_ONLY"):
+            first = int(mf.name.split("-")[0])
+            if not mf.with_name(mf.name.replace(".meta.json", ".review.md")).exists() \
+                    or any(x <= first <= y for x, y, _ in old_units):
+                continue
         try:
             for x in json.loads(mf.read_text(encoding="utf-8")).get("doubts", []):
                 doubts.append(f"- @{x.get('unit')}：{x.get('note')}")

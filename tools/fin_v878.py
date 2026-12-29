@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """V0878–V0892 收尾：tools/fin_v878.py V0878 …  合译名、组装、并入审校记录、标审校、写发布说明。"""
-import json, subprocess, sys
+import json, os, subprocess, sys
 from pathlib import Path
 T = Path(__file__).parent
+os.environ["REVIEWED_ONLY"] = "1"
 sys.path.insert(0, str(T))
 import zh
 from common import MANIFEST, ROOT, VOLUMES, parse_parts, read_csv, zh_path
