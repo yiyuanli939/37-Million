@@ -10,9 +10,7 @@ git add texts glossary release-notes tools
 git commit -qm "$msg$trailer" || true
 git fetch -q origin main
 if ! git merge --no-edit -q origin/main; then
-  if [ "$(git diff --name-only --diff-filter=U)" = "glossary/names.tsv" ]; then
-    python3 tools/merge_names_v818.py; git add glossary/names.tsv; git commit -q --no-edit
-  else echo "合并冲突，需手工处理"; exit 1; fi
+  python3 tools/merge_resolve_v818.py && git commit -q --no-edit || { echo "合并冲突，需手工处理"; exit 1; }
 fi
 for v in "$@"; do grep -qx "$v" releases.txt || echo "$v" >> releases.txt; done
 git add releases.txt
