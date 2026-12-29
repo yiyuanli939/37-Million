@@ -25,6 +25,7 @@ AUTHORS = {
     "Pseudo-Apollodorus": "伪阿波罗多洛斯", "Amphilochius": "安菲洛基乌斯", "Athanasius": "阿塔纳修",
     "athanasius-of-alexandria": "阿塔纳修", "Basilius": "巴西尔",
 }
+TITLES = {"ogc000809": "克莱门讲道集（托名）"}
 CUTS = ROOT / "tools" / "cuts-V0713-V0727.json"
 
 
@@ -71,7 +72,7 @@ def main(vids):
             if path.exists():  # 跨卷作品：保留另一卷已合的单元
                 units += [u for u in zh.load(path)[1] if u[1] < lo or u[0] > hi]
             units.sort()
-            title = next((m["title_zh"] for m in metas if m.get("title_zh")), r["work_en"])
+            title = TITLES.get(wid) or next((m["title_zh"] for m in metas if m.get("title_zh")), r["work_en"])
             if path.exists():
                 title = zh.load(path)[0].get("title_zh", title)
             meta = {"eul_wid": wid, "title_zh": title, "author_zh": AUTHORS[r["author_en"]],
