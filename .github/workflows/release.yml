@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           short=$(git rev-parse --short HEAD)
-          commit7=$(grep commit= source.lock | cut -c8-14)
+          commit7=$(grep ^commit= source.lock | cut -c8-14)
           # 已有发布只查一次：逐卷查询会用完 GITHUB_TOKEN 每小时的请求额度（HTTP 403）
           while read -r left reset < <(gh api rate_limit -q '.resources.core | "\(.remaining) \(.reset)"'); [ "${left:-999}" -lt 60 ]; do
             echo "请求额度剩 $left，等待重置"; sleep $(( reset - $(date +%s) + 30 ))
@@ -85,7 +85,7 @@ jobs:
             fi
             title=$(python3 -c "import sys; sys.path.insert(0,'tools'); import build_volume as b; print(b.volume_titles()['$vol'])")
             [ -n "$pre" ] && title="$title（试样）"
-            notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。底本 Eulogikon（提交 $commit7）。附对齐数据 JSONL。$redo"
+            notes="《古希腊文献希中对照全译》$vol：$title。希腊文—中文对照，AI 翻译、AI 审校，未经人工校订。$(if [ "${vol#V}" -gt 0712 ] 2>/dev/null; then echo "底本 Open Greek Corpus（许可与版本见卷内“底本”页）。"; else echo "底本 Eulogikon（提交 $commit7）。"; fi)附对齐数据 JSONL。$redo"
             if [ -f "release-notes/$vol.md" ]; then notes="$notes"$'\n\n'"$(cat "release-notes/$vol.md")"; fi
             omitted=$(python3 tools/omissions.py notes "$vol")
             if [ -n "$omitted" ]; then notes="$notes"$'\n\n'"$omitted"; fi

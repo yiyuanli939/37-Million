@@ -100,6 +100,8 @@ _paths = None
 
 def path_for(wid):
     global _paths
+    if wid.startswith("ogc"):
+        return ROOT / ".source" / "extra" / f"{wid}.grc.md"
     if _paths is None:
         _paths = {r["eul_wid"]: SRC / r["grc_md"].lstrip("/")
                   for r in csv.DictReader(open(SRC / "manifest.csv", encoding="utf-8"))}
